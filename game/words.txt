@@ -27,11 +27,8 @@ cobaincard|the price of Kurt Cobain’s unwashed old cardigan at auction
 wutang|the price of the only copy of a secret Wu-Tang Clan album
 smb114|the price of a never-opened Super Mario Bros. at auction
 atomkit|the price of a 1950 kids’ toy that came with real uranium
-sexdoll|the price of a good silicone sex doll, at the cheap end
-vinyld|the price of a cheap blow-up doll, at most
 cryo|the price of freezing your whole body after death
 cryolow|the cheapest price for freezing a dead body
-gardner|the value of the art stolen from one Boston museum in 81 minutes
 ebayl|the price of a broken laser pointer, the first thing ever sold on eBay
 oscarp|the price of a ticket to the first Oscars ceremony
 tampprice|the price of a box of tampons
@@ -58,14 +55,10 @@ jetpep|the price of the fighter jet Pepsi joked you could win with points
 hollys|the cost of building the first Hollywood Sign in 1923
 win95|the cost of the marketing for Windows 95
 pongtv|the price of the TV inside the very first Pong machine
-nakedbk|the fine for riding a bike naked in one US city
 suezday|the value of the goods held up each day a ship blocked the Suez Canal
 stormy|the hush money Donald Trump’s lawyer paid Stormy Daniels
 swiftbonus|the bonuses Taylor Swift gave her tour crew
-twhack|what a teen’s bitcoin scam made from hacked celebrity Twitter accounts
-kasparov|what the world chess champion got for losing to a computer in 1997
 etspiel|what the director of E.T. earned from it in one day
-archie|what one gambler turned a $10,000 loan into before losing it all
 rpsw|the prize for winning the US rock paper scissors championship
 virga|the highest bid someone claimed to get for their virginity
 rpsart|the price of a painting whose auction was decided by rock paper scissors
@@ -95,11 +88,8 @@ sexlast|having sex, on average
 orgasm|a woman’s orgasm, on average
 pee|one pee, for almost any big mammal
 plasticbag|the time a plastic bag gets used before it’s thrown away
-poonlim|a sailor surviving alone on a raft in the Atlantic
-juliane|a 17-year-old alone in the jungle after falling out of a plane
 onoda|a Japanese soldier refusing to believe World War II was over
 queen|Queen Elizabeth II being queen
-silent|a famous song that is nothing but silence
 kiss|the first kiss ever shown in a movie
 yoda|Yoda’s whole life
 omeglelife|the time the chat site Omegle existed
@@ -111,10 +101,8 @@ marriage86|the longest marriage ever, from wedding to death
 hen|the life of the oldest chicken ever
 adxc|a prisoner’s time alone in the cell per day at America’s toughest prison
 bobbitt|surgeons sewing a man’s cut-off penis back on
-bf2vader|the playtime it took to unlock Darth Vader in a Star Wars game
 oscar1|the first Oscars ceremony, from start to finish
 laikaw|Laika, the dog the Soviets sent into space to die
-hangov|a really bad hangover
 blaine|magician David Blaine holding his breath underwater
 awake|a 17-year-old staying awake as long as he could in 1964
 doomsd|the time left to midnight on the 2026 Doomsday Clock
@@ -160,7 +148,6 @@ sahara|the height of the tallest tree alive
 n-subway|the length of a footlong Subway sandwich
 eyeball|the width of a human eyeball
 stache|the length of the longest moustache ever
-babycroc|the length of a baby crocodile
 catlen|the length of a cat, without its tail
 charizh|the height of the Pokémon Charizard
 snorh|the height of the Pokémon Snorlax
@@ -177,14 +164,11 @@ chapot|the length of the tunnel El Chapo escaped prison through
 dartd|the distance you throw darts from
 corset|the smallest waist ever in a corset, all the way around
 ps5h|the height of the first PlayStation 5
-breastw|the width of a small-to-medium breast
 bbhead|the width of a baby’s head on its way out
 echpen|the length of an echidna’s four-headed penis
 anglrm|the length of a male anglerfish, who spends his life stuck to his mate
 clitg|the length of the part of a clitoris you can see
 heels|the height of the tallest shoes women wore in 1430
-guineaw|the length of the worm that slowly crawls out through your skin
-bubble|the width of a big bubble in bubble wrap
 berlwl|the length of the wall around West Berlin
 magicwl|the length of a Magic Wand vibrator
 usmexb|the length of the border between the US and Mexico
@@ -196,8 +180,6 @@ legoman|the height of a LEGO figure
 chewie|the height of Chewbacca
 hairgrow|the length your hair grows in a month
 nailgrow|the length your fingernails grow in a month
-demons|the width of the plutonium ball that killed two scientists by accident
-demonc|the plutonium ball that killed two scientists by accident
 molassh|the height of the wave of syrup that flooded Boston in 1919
 neural|the width of the Neuralink chip in someone’s skull
 atlasr|the height of the robot Atlas from Boston Dynamics
@@ -205,20 +187,17 @@ crabs|the distance a crab louse can walk across your body
 mcup|the length of a normal menstrual cup
 bungeeh|the height of the highest bungee jump, from a helicopter
 ejacd|the farthest distance semen flies, says a famous sex lab
-reichelt|the height a tailor jumped from to test his parachute suit, and died
 # numbers
 tunick|naked people in one giant group photo in Mexico City
 jonest|people who died in the Jonestown cult’s mass suicide
 taipan|grown men one bite from the deadliest snake could kill
 # Plain words: no "at most", "at least", "may", "reportedly", "by one estimate". The card states it, the number is the best one there is.
 -gaydeath
-gbbat|a Game Boy running on four batteries
 labor|active labor for a first-time mom
 pushb|pushing out a first baby
 tortw|the heaviest giant tortoise
 shroom|a magic mushroom trip
 cokeh|a high from snorting cocaine
-vinyld|the price of a cheap blow-up doll
 cannab|people who used cannabis in 2013
 crusadek|children who walked off on the “Children’s Crusade”
 drownt|a person who can’t swim staying above water
@@ -234,7 +213,6 @@ wwone|people killed in World War I
 mhsearch|what the search for lost flight MH370 cost
 goldfish|a goldfish’s memory
 hirod|people killed right away or soon after by the Nagasaki bomb
-spermn|sperm in one normal ejaculation
 tequag|making the oldest kind of tequila
 unit731|people killed in experiments inside Japan’s Unit 731
 gacy|people the “killer clown” John Wayne Gacy murdered
@@ -266,9 +244,7 @@ britsongs|what Britney Spears sold her songs for
 rickpay|what Rick Astley got from YouTube for the Rickroll
 snowden|secret files Edward Snowden copied
 jengar|layers in the tallest Jenga tower ever
-kidsm|children one Russian woman had in the 1700s
 gkhan|men alive who come from Genghis Khan
-winct|building one haunted US mansion, without a break
 guilr|a cut-off head still moving its lips and eyes
 headaw|the time a cut-off head stays awake
 parist|what Paris Hilton got over her sex tape
@@ -276,7 +252,6 @@ airpmon|what Spielberg’s studio paid the man living in an airport for his stor
 teenspv|the cost of Nirvana’s “Smells Like Teen Spirit” video
 nappen|what a collector paid for Napoleon’s penis
 virga|the highest bid for a student’s virginity
-hitman|the price of a hired killer
 zodiack|people the Zodiac Killer killed
 oddsocks|socks one person loses in a lifetime
 upball|balloons it’d take to lift the house in Up
@@ -285,3 +260,83 @@ emuk|emus Australia killed in the Emu War
 ejacd|the farthest distance semen flies
 # Movies & Music: things a normal teenager has not heard of, and dull ones
 -phantoms beygram swiftgr wutang wutangban barney crazyfrog carries babygrey monrhine monrdress munchk holochr exfine pampay baywatch nakaf hotha boyhood mjroyal beatads nevermind teenspv wonderw jaggerk jaggerw greaseb eyesw magicm maxcars passion stairway boratm blairfilm psychob lecter liveaid liveaidt groundhog prettyw bridgc strad apiem apieb euphv alltoow
+# Too vague: nobody can tell which one is meant
+-bubble casinoh casinot raindrop breastb breastw spermn hangov hangbeer vipsex sexdoll vinyld nakedbk spermpay beaniefk lockw kang mukbang fappj gotwig hulah legotowr
+# Says which one is meant
+bf2vader|the playtime it took to unlock Darth Vader in Star Wars Battlefront II
+silent|John Cage’s famous song that is nothing but silence
+poonlim|Poon Lim surviving alone on a raft in the Atlantic after his ship sank
+juliane|the only survivor of a 1971 plane crash alone in the Peruvian jungle
+gardner|the value of the art stolen from Boston’s Gardner Museum in 81 minutes
+locks|love locks on the Pont des Arts bridge in Paris
+lovelocks|love locks cut off the Pont des Arts bridge in Paris
+locksw|the love locks on one fence panel of the Pont des Arts bridge in Paris
+capuch|corpses kept in the Capuchin tunnels in Palermo, Sicily
+sansont|Charles-Henri Sanson’s career as the executioner of Paris
+woodfox|US prisoner Albert Woodfox’s time in solitary confinement
+shipman|patients British family doctor Harold Shipman secretly killed
+hayha|soldiers killed by the “White Death”, Finland’s famous sniper
+blokhin|prisoners Soviet executioner Vasily Blokhin shot in spring 1940
+reichelt|the height a tailor jumped from the Eiffel Tower to test his parachute suit
+bhopal|people hit by toxic gas in the 1984 Bhopal factory disaster in India
+hillsb|football fans crushed to death in England’s Hillsborough disaster
+archie|what gambler Archie Karas turned a $10,000 loan into before losing it all
+archiet|gambler Archie Karas losing most of his $40 million
+duckcol|rubber ducks in the biggest rubber duck collection in 2011
+sexspace|what Pornhub asked for to film sex in space
+topless|what New York paid a woman it arrested for being topless in 2005
+mistre|what a North Carolina wife won by suing her husband’s mistress in 2010
+bunny|what one of its customers paid to buy Nevada’s Moonlite Bunny Ranch brothel
+lolskin|the price of the Faker outfit in League of Legends
+scrabm|the longest game session of Scrabble ever recorded
+tennsv|the fastest tennis serve ever
+beastvid|what MrBeast spent on each of his main videos in 2022
+hitman|the average price of a hired killer
+fursuit|the cheapest price for a full furry costume
+celebp|private celebrity photos leaked in the 2014 iCloud hack
+smsl|characters that fit in one normal text message
+adele25|copies of Adele’s album “25” sold in the US in its first week
+kanye2|what Kanye West spent of his own on his album Late Registration
+centra|the fire that’s been burning under Centralia, a US ghost town
+winct|building the haunted Winchester Mystery House, without a break
+winch|rooms in the haunted Winchester Mystery House
+nyos|people killed when Lake Nyos in Cameroon burped gas in one night
+ranap|workers killed when the Rana Plaza clothes factory in Bangladesh collapsed
+lobogay|lobotomies US doctor Walter Freeman did, many to “cure” gay people
+massin|couples who got married at one mass wedding in India in 2011
+babycroc|the length of a crocodile when it hatches
+n-labubu|the price of the human-sized Labubu sold at auction in 2025
+scrabtile|Scrabble tiles the game’s US factory made per day
+legosea|LEGO pieces the ship Tokio Express lost at sea in 1997
+ducks28|rubber ducks and other bath toys a ship lost at sea in 1992
+rubbook|copies sold of the best-selling book on solving the Rubik’s Cube
+gtamusic|the music Edgar Froese of Tangerine Dream made for GTA V in eight months
+balelost|what Christian Bale lost for the movie The Machinist
+supersize|what the man in Super Size Me gained from 30 days of only McDonald’s
+twhack|what the 2020 Twitter bitcoin scam made from hacked celebrity accounts
+swatt|prison for the 2017 Call of Duty prank call that got a man killed by police
+emojfirst|emojis in Japan’s famous first emoji set from 1999
+kidsm|the most children one woman has ever given birth to
+stalb|bullets Germany’s 6th Army fired in one month at Stalingrad
+demonc|the “demon core”, a plutonium ball that killed two scientists by accident
+demons|the width of the “demon core”, a plutonium ball that killed two scientists
+kasparov|what chess champion Garry Kasparov got for losing to a computer in 1997
+fischerp|the prize for the 1972 chess match between Bobby Fischer and Boris Spassky
+fakers|what Faker, the most famous League of Legends player, earns a year
+footwar|the 1969 “Football War” between Honduras and El Salvador
+speedgdq|what Games Done Quick raised for charity by beating games really fast
+milgv|volts people thought they gave a screaming stranger in the Milgram test
+podkids|calls about young kids eating laundry pods in 2012 and 2013
+rubrob|the MIT robot solving a Rubik’s Cube
+gbbat|the first Game Boy running on four batteries
+gagajerky|what the Rock & Roll Hall of Fame paid to stop Lady Gaga’s meat dress rotting
+guineaw|the length of a Guinea worm, which slowly crawls out through your skin
+nudeb|naked people cycling through Portland on one night in 2019
+piercd|the most piercings one person got in 8 hours
+monoboard|the price of the inventor’s homemade Monopoly board at auction
+antw|what thieves took in the 2003 Antwerp diamond heist
+pirates4|the cost of making Pirates of the Caribbean: On Stranger Tides
+deppp4|what Johnny Depp got for Pirates of the Caribbean: On Stranger Tides
+drakeum|Drake’s 2022 record deal with Universal Music
+grizzly|a grizzly bear at full speed
+hwdia|the price of the Hot Wheels car covered in diamonds

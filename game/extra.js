@@ -4,7 +4,7 @@ const fs = require('fs'), path = require('path');
 const UNITS = { s: 1, min: 60, h: 3600, weeks: 604800, days: 86400, months: 2629800, years: 31557600, g: .001, kg: 1, tonnes: 1000, lb: .45359237, mm: .001, cm: .01, m: 1, km: 1000, in: .0254, ft: .3048, 'km/h': 1, mph: 1.609344 };
 const trim = n => String(+n.toFixed(n < 10 ? 2 : 1));
 const count = n => n >= 1e12 ? trim(n / 1e12) + ' trillion' : n >= 1e9 ? trim(n / 1e9) + ' billion' : n >= 1e6 ? trim(n / 1e6) + ' million' : n >= 1000 ? Math.round(n).toLocaleString('en-US') : trim(n);
-const pretty = t => t.replace(/[\d.]+/g, n => +n >= 1e6 ? count(+n) : +n >= 100 ? Math.round(+n).toLocaleString('en-US') : n);
+const pretty = t => t.replace(/[\d.]+/g, n => +n >= 1e6 ? count(+n) : +n >= 100 ? Math.round(+n).toLocaleString('en-US') : n).replace(/^1 (week|month|year|day)s$/, '1 $1');
 exports.extra = () => ['extra.txt', 'more.txt'].flatMap(f => fs.readFileSync(path.join(__dirname, f), 'utf8').split('\n')).filter(l => l && l[0] !== '#').map(l => {
   const [k, key, topic, name, v, src, url, modes] = l.split('|'), easy = k[0] === '*', hard = k[0] === '!', kind = k.replace(/^[*!]/, ''), unit = !['count', 'money'].includes(kind);
   const value = unit ? [...v.matchAll(/([\d.]+) (\S+)/g)].reduce((a, [, n, u]) => { if (!UNITS[u]) throw Error('Unit? ' + l); return a + n * UNITS[u]; }, 0) : +v;

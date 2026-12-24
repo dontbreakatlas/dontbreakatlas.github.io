@@ -13,6 +13,7 @@
 
 ## What a good card is
 - Fun, specific, absurd, controversial, thought-provoking, relatable, off-putting or niche. Good on its own, next to any other card.
+- Always clear WHICH one: never “a Star Wars game”, “one bridge in Paris”, “a big bubble”, “a good doll”. Name it, or make it the first, the biggest or the average, or leave it out.
 - Understood at first glance: it says who, what and where. About problem solving, not trivia only fans know.
 - Real people and events that are famous. Numbers straight from the page, never worked out or remembered.
 - Not "how many people were at this" or "how many shops". Not the same sentence for every card. No percentages, no chances.

@@ -887,7 +887,7 @@ count|nkcamp|power|people in North Korea’s prison camps, at least|80000|Wikipe
 time|ojrob|crime|O. J. Simpson’s sentence for robbing people of his own stuff|33 years|Wikipedia: O. J. Simpson|https://en.wikipedia.org/w/index.php?oldid=1392797765|
 count|ranap|rights|workers killed when a clothes factory in Bangladesh collapsed|1134|Wikipedia: Rana Plaza collapse|https://en.wikipedia.org/w/index.php?oldid=1388801427|
 *time|mangi|crime|the hunt for Luigi Mangione|5 days|Wikipedia: Luigi Mangione|https://en.wikipedia.org/w/index.php?oldid=1392988678|
-size|usmexb|power|the border between the US and Mexico|3144660 m|Wikipedia: Mexico–United States border wall|https://en.wikipedia.org/w/index.php?oldid=1392773737|
+size|usmexb|power|the border between the US and Mexico|3144.66 km|Wikipedia: Mexico–United States border wall|https://en.wikipedia.org/w/index.php?oldid=1392773737|
 money|jan6m|power|what the attack on the US Capitol cost to fix and secure|30000000|Wikipedia: January 6 United States Capitol attack|https://en.wikipedia.org/w/index.php?oldid=1391795133|
 !count|jan6c|power|police officers attacked at the US Capitol on January 6|174|Wikipedia: January 6 United States Capitol attack|https://en.wikipedia.org/w/index.php?oldid=1391795133|
 money|twhack|online|bitcoin a teen’s scam made from hacked celebrity Twitter accounts|110000|Wikipedia: 2020 Twitter account hijacking|https://en.wikipedia.org/w/index.php?oldid=1387442280|dark
@@ -901,7 +901,7 @@ count|chatrou|online|people on Chatroulette when it blew up in 2010|1500000|Wiki
 !money|duor|tech|what Duolingo made in a year|1040000000|Wikipedia: Duolingo|https://en.wikipedia.org/w/index.php?oldid=1391288139|
 count|emojfirst|online|emojis in one of the first emoji sets ever made|176|Wikipedia: Emoji|https://en.wikipedia.org/w/index.php?oldid=1391720626|
 *count|gifcol|tech|colors a GIF can have|256|Wikipedia: GIF|https://en.wikipedia.org/w/index.php?oldid=1389579367|
-size|streetv|tech|roads and paths Google Street View had photographed by 2017|16093440000 m|Wikipedia: Google Street View|https://en.wikipedia.org/w/index.php?oldid=1392898231|
+size|streetv|tech|roads and paths Google Street View had photographed by 2017|16093440 km|Wikipedia: Google Street View|https://en.wikipedia.org/w/index.php?oldid=1392898231|
 *count|grumpyf|online|likes on Grumpy Cat’s Facebook page|8300000|Wikipedia: Grumpy Cat|https://en.wikipedia.org/w/index.php?oldid=1389130062|
 !money|jetpep|online|the fighter jet Pepsi joked you could win with Pepsi Points|37400000|Wikipedia: Leonard v. Pepsico, Inc.|https://en.wikipedia.org/w/index.php?oldid=1392796608|
 !count|jetpts|online|Pepsi Points a man tried to swap for a real fighter jet|7000000|Wikipedia: Leonard v. Pepsico, Inc.|https://en.wikipedia.org/w/index.php?oldid=1392796608|
@@ -1007,7 +1007,7 @@ count|lolwatch|play|people who watched the League of Legends final at the same m
 !count|aminch|power|children dictator Idi Amin claimed he had|43|Wikipedia: Idi Amin|https://en.wikipedia.org/w/index.php?oldid=1392511841|
 *count|amink|power|people killed under dictator Idi Amin, at least|500000|Wikipedia: Idi Amin|https://en.wikipedia.org/w/index.php?oldid=1392511841|
 *count|iraqciv|power|civilians killed in the Iraq War|183535|Wikipedia: Casualties of the Iraq War|https://en.wikipedia.org/w/index.php?oldid=1390592091|
-!weight|laosb|power|the bombs the US dropped on Laos in nine years|1814369480 kg|Wikipedia: Vietnam War|https://en.wikipedia.org/w/index.php?oldid=1392959850|
+!weight|laosb|power|the bombs the US dropped on Laos in nine years|1814369.48 tonnes|Wikipedia: Vietnam War|https://en.wikipedia.org/w/index.php?oldid=1392959850|
 *time|mandela|power|Nelson Mandela’s time in prison|27 years|Wikipedia: Nelson Mandela|https://en.wikipedia.org/w/index.php?oldid=1392785854|
 *time|rosab|rights|Black people refusing to ride the bus after Rosa Parks was arrested|381 days|Wikipedia: Rosa Parks|https://en.wikipedia.org/w/index.php?oldid=1385733027|
 !count|littles|crime|women serial killer Samuel Little said he killed|93|Wikipedia: Samuel Little|https://en.wikipedia.org/w/index.php?oldid=1392200353|
