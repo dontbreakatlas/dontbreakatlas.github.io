@@ -1,0 +1,111 @@
+# Cards about the funny inside of things most people know. kind | key | topic | card text | number with unit | source | page
+# * = a number many people have a feeling for. ! = hard to picture.
+*count|ikeaeat|food|people who eat at IKEA in a day|1945000|IKEA, 710 million guests a year|https://www.ingka.com/newsroom/plenty-of-food-for-thought-at-ikea/
+count|ikeaballs|food|IKEA meatballs eaten in a year|1000000000|IKEA|https://www.ingka.com/newsroom/plenty-of-food-for-thought-at-ikea/
+count|octmugs|party|beer mugs people tried to steal at one Oktoberfest|96912|The Drinks Business, 2019|https://thedrinksbusiness.com/?p=467290
+*count|octlost|party|things people lost at one Oktoberfest|3800|The Drinks Business, 2019|https://thedrinksbusiness.com/?p=467290
+!count|woodmed|party|times someone needed a medic at Woodstock ’99|5162|Newsweek|https://www.newsweek.com/did-anyone-die-woodstock-99-trainweck-netflix-1730897
+count|riocond|sex|condoms handed out at the 2016 Olympics|450000|SwimSwam|https://swimswam.com/with-intimacy-ban-lifted-paris-2024-distributing-more-than-200k-condoms-to-olympians/
+*count|riocond1|sex|condoms per athlete at the 2016 Olympics|42|New Zealand Herald|https://nzherald.co.nz/sport/olympics/olympics-2024-athletes-condoms-tell-users-to-ensure-they-have-consent-of-partner/7FUQJSCPT5FDXEYC4NTHB76YP4
+count|selfied|death|people who died taking a selfie from 2008 to 2021|379|Slate, Journal of Travel Medicine|https://slate.com/technology/2024/08/selfie-death-cliff-waterfall-hike.html
+count|overboard|travel|people who fall off cruise ships in a year|19|SlashGear, average 2009–2019|https://www.slashgear.com/1924835/how-many-people-fall-off-cruise-ships-each-year
+count|oddsocks|home|socks one person loses in a lifetime, says Samsung|1264|Samsung survey|https://news.samsung.com/za/mystery-of-missing-socks-is-solved
+*count|phonecheck|online|times an American checks their phone in a day|186|Reviews.org survey, 2025|https://natlawreview.com/press-releases/cell-phone-usage-2026-americans-average-186-phone-checks-day
+*count|friendscoffee|screen|cups of coffee drunk in all of Friends|1154|NME, counted by a fan|https://www.nme.com/news/a-friends-fan-has-counted-exactly-how-many-cups-of-coffee-the-gang-drank-2096032
+count|wickdog|screen|people John Wick kills because of one dead puppy|77|The A.V. Club, first movie|https://www.avclub.com/how-many-people-does-john-wick-kill-1850251058
+*count|wickall|screen|people John Wick kills in all four movies|439|BGR|https://www.bgr.com/2103324/john-wick-movie-highest-kill-count
+*count|kenny|screen|times Kenny from South Park has been killed|128|Wikipedia: Kenny McCormick|https://en.wikipedia.org/w/index.php?oldid=1392373380
+*count|rosejack|screen|times Rose says “Jack” in Titanic|80|Movie Mistakes|https://moviemistakes.com/film1299/questions/page4
+!count|wolfwords|screen|F-words in The Wolf of Wall Street|569|Wikipedia: List of films that most frequently use the word fuck|https://en.wikipedia.org/w/index.php?oldid=1392967501
+!count|homerjobs|screen|jobs Homer Simpson has had|188|Wikipedia: Homer Simpson|https://en.wikipedia.org/w/index.php?oldid=1392583641
+!count|barney|screen|women on Barney’s list in How I Met Your Mother|200|Wikipedia: Barney Stinson|https://en.wikipedia.org/wiki/Right_Place,_Right_Time_(How_I_Met_Your_Mother)
+*count|beans|screen|normal episodes of Mr. Bean ever made|14|Wikipedia: Mr. Bean|https://en.wikipedia.org/w/index.php?oldid=1391626350
+!count|password|online|leaked passwords that were just “123456”|7234326|Wikipedia: List of the most common passwords|https://en.wikipedia.org/w/index.php?oldid=1390779909
+count|uberphones|travel|phones forgotten in Ubers in a year|1700000|Uber, 2025|https://www.aol.com/news/uber-reveals-wildest-things-passengers-213056378.html
+count|bagslost|travel|suitcases airlines lost, delayed or broke in a year|24000000|SITA, 2025|https://www.air-journal.fr/en/2026-06-29-in-2025-2500-pieces-of-luggage-will-be-lost-every-day-worldwide-with-europe-lagging-behind-5282843.html
+!count|lovelocks|love|love locks cut off one bridge in Paris|1000000|Guinness World Records|https://www.guinnessworldrecords.com/world-records/723230-most-love-locks-removed-from-a-bridge
+count|parissyn|travel|tourists a year who fall ill because Paris let them down|20|Wikipedia: Paris syndrome|https://en.wikipedia.org/w/index.php?oldid=1391116074
+*count|wiistraps|play|Wii straps Nintendo replaced after remotes went flying|3200000|CBS News|https://www.cbsnews.com/news/nintendo-to-replace-wii-straps/
+*count|woohoo|play|times Sims have had “WooHoo”|1300000000|EA, first 20 years|https://gamingtrend.com/news/its-time-to-woo-hoo-and-party-it-up-as-ea-celebrates-the-sims-20th-anniversary-with-a-new-update-for-the-sims-4
+*count|simsdead|play|Sims that died in the first year of The Sims 4|5000000|PC Gamer|https://pcgamer.com/sims-4-year-one-lots-of-sex-not-much-death
+*count|candylvl|play|levels in Candy Crush|16370|Coop Board Games, 2026|https://coopboardgames.com/online-gaming/candy-crush-saga/
+!count|dinogame|play|games of Chrome’s no-internet dinosaur played in a month|270000000|Wikipedia: Dinosaur Game|https://en.wikipedia.org/w/index.php?oldid=1390056769
+*count|unocards|play|cards in an UNO deck|112|Wikipedia: Uno (card game)|https://en.wikipedia.org/w/index.php?oldid=1388553380
+!count|pacperfect|play|points in a perfect game of Pac-Man|3333360|Wikipedia: Pac-Man|https://en.wikipedia.org/w/index.php?oldid=1388812721
+!count|petrock|play|normal rocks sold as pets|1500000|Wikipedia: Pet Rock (Pet Rocks sold)|https://en.wikipedia.org/w/index.php?oldid=1385610267
+!count|ducks28|travel|bath toys one ship lost at sea in a storm|28800|Wikipedia: Friendly Floatees spill|https://en.wikipedia.org/w/index.php?oldid=1392671045
+!count|suezships|travel|ships stuck waiting while the Ever Given blocked the Suez Canal|369|Wikipedia: 2021 Suez Canal obstruction|https://en.wikipedia.org/w/index.php?oldid=1391402883
+count|dysonfail|home|vacuum cleaners Dyson got wrong before one worked|5126|Wikipedia: James Dyson|https://en.wikipedia.org/w/index.php?oldid=1390904623
+*count|hpreject|books|publishers who said no to Harry Potter|12|Biography|https://www.biography.com/news/jk-rowling-harry-potter-facts
+*count|bigmacs|food|Big Macs Americans buy every second|17|Wikipedia: Big Mac|https://en.wikipedia.org/w/index.php?oldid=1387451100
+*count|farts|body|farts a day doctors still call normal|20|Wikipedia: Flatulence|https://en.wikipedia.org/w/index.php?oldid=1391144663
+!count|sperm|sex|sperm released during sex|250000000|Live Science|https://www.livescience.com/32437-why-are-250-million-sperm-cells-released-during-sex.html
+*count|calman|sex|calories a man burns during sex|101|Time, one study|https://time.com/4891579/how-many-calories-does-sex-burn
+!count|calwoman|sex|calories a woman burns during sex|69|Time, one study|https://time.com/4891579/how-many-calories-does-sex-burn
+*count|cokecal|food|calories in a can of Coke|140|Wikipedia: Coca-Cola|https://en.wikipedia.org/w/index.php?oldid=1392760887
+count|pizzabtc|crypto|bitcoins someone paid for two pizzas|10000|Wikipedia: Bitcoin|https://en.wikipedia.org/w/index.php?oldid=1391263927
+!count|netshare|screen|homes that used someone else’s Netflix password|100000000|Variety, 2022|https://au.variety.com/2022/digital/news/netflix-sharing-password-100-million-1831/
+*money|swoosh|brands|what Nike paid for its logo|35|Wikipedia: Swoosh|https://en.wikipedia.org/w/index.php?oldid=1387336028
+money|wayne|tech|what Apple’s third founder got for giving up any claim to Apple|1500|Wikipedia: Ronald Wayne|https://en.wikipedia.org/w/index.php?oldid=1390977383
+money|pepsijet|brands|the check a student sent Pepsi for a fighter jet|700008|Wikipedia: Leonard v. Pepsico, Inc.|https://en.wikipedia.org/w/index.php?oldid=1392796608
+!money|sexcom|sex|what the web address sex.com sold for|13000000|Wikipedia: Sex.com|https://en.wikipedia.org/w/index.php?oldid=1390405888
+money|mattdamon|screen|the cost of rescuing Matt Damon in all his movies|900000000000|Time, a fan’s estimate|https://time.com/4162254/cost-of-rescuing-matt-damon
+*money|squidprize|screen|the prize in Squid Game|31500000|Time|https://time.com/7203902/squid-game-prize-money/
+*money|homealone|screen|the family’s flights to Paris in Home Alone, today|55650|NBC News|https://www.nbcnews.com/business/personal-finance/cost-live-home-alone-family-today-according-financial-advisors-rcna185369
+money|subpad|death|the game controller that steered the lost Titanic sub|30|Neowin|https://www.neowin.net/news/the-missing-titanic-submarine-allegedly-used-a-30-logitech-controller-for-steering/
+*money|subseat|death|one seat on the sub that never came back from the Titanic|250000|NBC News|https://www.nbcnews.com/news/world/titanic-tour-company-offered-close-experience-250000-rcna90092
+money|fyrefraud|crime|what the Fyre Festival founder scammed investors out of|26000000|Yahoo News|https://uk.news.yahoo.com/fyre-festival-did-billy-mcfarland-155200840.html
+money|trevi|travel|the coins tourists throw in Rome’s Trevi Fountain in a day|3250|Lonely Planet|https://www.lonelyplanet.com/italy/lazio/attractions/trevi-fountain/a/poi-sig/389099/359904
+!money|blockbust|screen|what Blockbuster could have bought Netflix for|50000000|Wikipedia: Blockbuster|https://en.wikipedia.org/w/index.php?oldid=1392385820
+!money|rickpay|music|what Rick Astley reportedly got from YouTube for the Rickroll|12|American Songwriter|https://americansongwriter.com/?p=13179
+money|suezday|travel|the goods held up each day the Ever Given blocked the Suez Canal|9600000000|Wikipedia: 2021 Suez Canal obstruction|https://en.wikipedia.org/w/index.php?oldid=1391402883
+*money|friendspay|screen|what each star of Friends got per episode at the end|1000000|Wikipedia: Friends|https://en.wikipedia.org/w/index.php?oldid=1392421893
+*time|snooze|home|one snooze on your alarm|9 min|Wikipedia: Snooze button|https://en.wikipedia.org/w/index.php?oldid=1386025682
+*time|vine6|online|a Vine|6 s|Wikipedia: Vine|https://en.wikipedia.org/w/index.php?oldid=1392575591
+*time|sinking|travel|the Titanic sinking|2 h 40 min|Wikipedia: Sinking of the Titanic|https://en.wikipedia.org/w/index.php?oldid=1392510215
+*time|mineday|play|a day and night in Minecraft|20 min|Wikipedia: Minecraft|https://en.wikipedia.org/w/index.php?oldid=1391271613
+*time|gtaday|play|a day and night in GTA V|48 min|PowerPyx|https://www.powerpyx.com/gta-6-how-long-is-1-day-in-game-time/
+*time|obsidian|play|breaking obsidian in Minecraft with your bare hands|250 s|Minecraft Wiki|https://minecraft.fandom.com/wiki/Obsidian
+*time|groundhog|screen|Bill Murray’s time stuck in Groundhog Day, by a fan’s count|33 years 350 days|SlashFilm|https://www.slashfilm.com/513671/groundhog-day-long-phil-connors-stuck-time-loop/
+*time|gump|screen|Forrest Gump’s run|3 years 75 days|Marathon Handbook|https://marathonhandbook.com/forrest-gump-running/
+*time|lecter|screen|Hannibal Lecter’s screen time in his Oscar-winning role|16 min|The A.V. Club|https://www.avclub.com/why-hannibal-lecter-is-the-ultimate-movie-villain-1850797594
+*time|vader|screen|Darth Vader’s screen time in the first Star Wars|12 min|No Film School|https://nofilmschool.com/darth-vader-screen-time-impact
+*time|brody|screen|the longest Oscars speech ever|5 min 36 s|Guinness World Records|https://guinnessworldrecords.com/world-records/69853-longest-speech-accepting-an-oscar-award
+*time|monopol|play|the longest game of Monopoly|70 days|Wikipedia: Monopoly (game)|https://en.wikipedia.org/w/index.php?oldid=1392979644
+!time|paintdry|screen|the movie that only shows paint drying|10 h 7 min|Wikipedia: Paint Drying|https://en.wikipedia.org/w/index.php?oldid=1392702924
+time|mallow|life|the wait kids had to survive in the famous marshmallow test|15 min|Wikipedia: Stanford marshmallow experiment|https://en.wikipedia.org/w/index.php?oldid=1391304746
+*time|airport18|travel|the time a man lived in a Paris airport|18 years|Wikipedia: Mehran Karimi Nasseri|https://en.wikipedia.org/w/index.php?oldid=1375996232
+time|suezdays|travel|the Ever Given’s time stuck in the Suez Canal|6 days|Wikipedia: 2021 Suez Canal obstruction|https://en.wikipedia.org/w/index.php?oldid=1391402883
+time|goldfish|animals|a goldfish’s memory, at least|3 months|Wikipedia: Goldfish|https://en.wikipedia.org/w/index.php?oldid=1387133612
+*time|ily|love|waiting to say “I love you”, on average|144 days|Bustle, survey|https://www.bustle.com/wellness/when-to-say-i-love-you
+!time|captchaday|online|the time humanity wastes on CAPTCHAs in one day|500 years|Cloudflare estimate, 2021|https://blog.cloudflare.com/introducing-cryptographic-attestation-of-personhood
+time|toiletphone|online|an American’s phone time on the toilet in a year|49 h|QS Supplies survey, 2025|https://www.audacy.com/kdawn/news/americans-spend-49-hours-a-year-on-phones-on-the-toilet
+*time|phubvisit|sex|the average visit to Pornhub|9 min 54 s|MobileSyrup|https://mobilesyrup.com/2022/12/13/pornhubs-year-in-review-breaks-down-this-years-canadian-stats-and-demographics/
+*time|dreams|body|your dreaming in one night|2 h|Wikipedia: Dream|https://en.wikipedia.org/w/index.php?oldid=1390253474
+time|interst|screen|the time lost by landing on the water planet in Interstellar|23 years|Wikipedia: Interstellar|https://en.wikipedia.org/w/index.php?oldid=1392981517
+*time|yoda|screen|Yoda’s life|900 years|Wikipedia: Yoda|https://en.wikipedia.org/w/index.php?oldid=1391990481
+*time|deathrow|crime|the average wait on US death row before the execution|27 years|The Marshall Project, 2025|https://www.themarshallproject.org/2026/06/22/death-penalty-50th-gregg-georgia-executions
+*time|kissrec|love|the longest kiss ever|58 h 35 min|Guinness World Records|https://www.guinnessworldrecords.com/news/2023/7/why-did-we-deactivate-the-longest-kiss-world-record-754853
+!time|marriage86|love|the longest marriage ever|86 years 290 days|Guinness World Records|https://www.guinnessworldrecords.com/news/2017/2/valentines-day-10-romantic-guinness-world-records-titles-that-will-make-your-he
+*time|cuberec|play|the world record for solving a Rubik’s Cube|2.51 s|Wikipedia: Speedcubing|https://en.wikipedia.org/w/index.php?oldid=1392680736
+time|billy|home|the wait until IKEA sells another Billy bookcase|5 s|Wikipedia: IKEA Billy|https://en.wikipedia.org/wiki/IKEA_Billy
+*weight|nokia|tech|the Nokia 3310, the phone that never breaks|133 g|Wikipedia: Nokia 3310|https://en.wikipedia.org/w/index.php?oldid=1389603871
+*weight|snorlax|play|Snorlax|460 kg|Pokémon Database|https://pokemondb.net/pokedex/snorlax
+*weight|pikaw|play|Pikachu|6 kg|Pokémon Database|https://pokemondb.net/pokedex/stats/height-weight
+*weight|charizw|play|Charizard|90.5 kg|Pokémon Database|https://pokemondb.net/pokedex/stats/height-weight
+*weight|ps5w|play|the first PlayStation 5|4.5 kg|Wikipedia: PlayStation 5|https://en.wikipedia.org/w/index.php?oldid=1391629018
+*weight|lockw|love|the love locks taken off two bridges in Paris|45 tonnes|Guinness World Records|https://www.guinnessworldrecords.com/world-records/723230-most-love-locks-removed-from-a-bridge
+weight|treviw|travel|the coins fished out of the Trevi Fountain in a year|33 tonnes|Caritas Roma, 2022|https://www.wantedinrome.com/news/what-does-rome-do-with-all-the-trevi-fountain-coins.html
+weight|supersize|food|what a man gained from 30 days of only McDonald’s|11 kg|Wikipedia: Super Size Me|https://en.wikipedia.org/w/index.php?oldid=1390897006
+weight|homerw|screen|Homer Simpson at his lightest|108 kg|Wikipedia: Homer Simpson|https://en.wikipedia.org/w/index.php?oldid=1392583641
+*size|manneken|travel|Brussels’ famous statue of a peeing boy|55.5 cm|Wikipedia: Manneken Pis|https://en.wikipedia.org/w/index.php?oldid=1389079090
+*size|legoman|play|a LEGO figure|4 cm|Wikipedia: Lego minifigure|https://en.wikipedia.org/w/index.php?oldid=1392706469
+*size|chewie|screen|Chewbacca|2.29 m|Wikipedia: Chewbacca|https://en.wikipedia.org/w/index.php?oldid=1392820072
+*size|charizh|play|Charizard|1.7 m|Pokémon Database|https://pokemondb.net/pokedex/stats/height-weight
+*size|snorh|play|Snorlax|2.1 m|Pokémon Database|https://pokemondb.net/pokedex/snorlax
+*size|evergiven|travel|the ship that got stuck in the Suez Canal|399.94 m|Wikipedia: Ever Given|https://en.wikipedia.org/wiki/Ever_Given
+*size|hollyw|screen|one letter of the Hollywood Sign|13.7 m|Wikipedia: Hollywood Sign|https://en.wikipedia.org/w/index.php?oldid=1390621621
+*size|mariojump|play|Super Mario’s jump, if he was real|3.5 m|PBS Space Time|https://www.pbs.org/video/pbs-space-time-what-planet-super-mario-world
+*speed|cork|food|a champagne cork to the face|80 km/h|American Academy of Ophthalmology|https://aao.org/eye-health/drugs/injuries-champagne
+speed|santa|life|Santa on Christmas Eve, by Irish scientists’ math|45000000 km/h|NSAI|https://nsai.ie/about/news/scientists-crack-the-code-to-reveal-how-santa-delivers-presents-to-the-worl
+money|kidney|body|William Shatner’s kidney stone, sold online|25000|Wikipedia: William Shatner|https://en.wikipedia.org/w/index.php?oldid=1392481854

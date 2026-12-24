@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <color name="icon">#3d2018</color>
+  <color name="dark">#120a12</color>
+  <style name="Game" parent="@android:style/Theme.Material.NoActionBar">
+    <item name="android:windowBackground">@color/dark</item>
+    <item name="android:statusBarColor">@color/dark</item>
+    <item name="android:navigationBarColor">@color/dark</item>
+  </style>
+</resources>

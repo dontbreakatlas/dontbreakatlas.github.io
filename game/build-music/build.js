@@ -1,0 +1,11 @@
+// Turns synth.js into ../music-start.js (needed first) and ../music-rest.js. Run: node build.js   (needs playwright and ffmpeg)
+const {chromium}=require('playwright'),fs=require('fs'),os=require('os'),path=require('path'),{execFileSync}=require('child_process');
+const BAR=4*60/94, L={intro:13,short:6.5,rise:6.5,win:21,heaven:4*4.4+4,spot:19,game:32*BAR+3.2,hope:15,lose:9}, LOOP={heaven:4,game:32}, START=['intro','short'], tmp=fs.mkdtempSync(path.join(os.tmpdir(),'music-'));
+const ONLY=process.argv.slice(2);
+(async()=>{const b=await chromium.launch(),out={},todo=Object.keys(L).filter(n=>!ONLY.length||ONLY.includes(n)).sort((a,b)=>L[b]-L[a]); // node build.js win rise: only these are made again
+if(ONLY.length)for(const f of ['music-start.js','music-rest.js'])new Function('Music',fs.readFileSync(path.join(__dirname,'..',f),'utf8'))({add:x=>Object.assign(out,x)});
+await Promise.all([0,1,2].map(async()=>{let n;while(n=todo.shift()){const p=await b.newPage();await p.addScriptTag({path:__dirname+'/synth.js'});
+const s=await p.evaluate(async([n,len,bars])=>{const ac=new OfflineAudioContext(2,Math.ceil(len*44100),44100);
+ const real=window.setInterval;window.setInterval=()=>0;const P=Music.start(ac,n,0,bars);window.setInterval=real;const r=await ac.startRendering(),c=[r.getChannelData(0),r.getChannelData(1)],N=r.length,top=Math.max(...c.map(d=>d.reduce((a,b)=>Math.max(a,Math.abs(b)),0))),vol=Math.min(1,.88/top),o=new Int16Array(N*2),F=44100*.4;for(let i=0;i<N;i++)for(let k=0;k<2;k++)o[2*i+k]=Math.max(-1,Math.min(1,c[k][i]*vol*Math.min(1,(N-i)/F)))*32767;const u=new Uint8Array(o.buffer);let s='';for(let i=0;i<u.length;i+=32768)s+=String.fromCharCode(...u.subarray(i,i+32768));return btoa(s)},[n,L[n],LOOP[n]]);
+await p.close();const raw=path.join(tmp,n+'.raw'),mp3=path.join(tmp,n+'.mp3');fs.writeFileSync(raw,Buffer.from(s,'base64'));execFileSync('ffmpeg',['-v','error','-y','-f','s16le','-ar','44100','-ac','2','-i',raw,'-c:a','libmp3lame','-b:a','72k','-joint_stereo','1',mp3]);out[n]=fs.readFileSync(mp3).toString('base64');console.log(n,Math.round(out[n].length/1024)+' KB')}}));
+const put=(f,k)=>fs.writeFileSync(path.join(__dirname,'..',f),`Music.add({\n${k.map(n=>`${n}: "${out[n]}"`).join(',\n')}\n});\n`);put('music-start.js',START);put('music-rest.js',Object.keys(L).filter(n=>!START.includes(n)));await b.close();console.log(tmp)})();

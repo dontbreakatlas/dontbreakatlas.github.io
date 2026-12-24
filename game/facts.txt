@@ -1,0 +1,1306 @@
+# Every number in the game that is not in a live table, with where it came from. build-data.js checks each one.
+# Rules: worldwide only, nothing that is easier for people from one country or group.
+# Two facts with the same topic are never put against each other.
+# * = a well-known figure (two of those are never put together). ! = hard to picture, only for medium and hard games.
+# key | topic | card text | number | page | words on that page that contain the number (~ the number, if the page spells it out)
+@count How many…
+tinderpay|dating|people paying for Tinder|9e6|Tinder (app)|9 million paying users
+*onlyfans|sex|OnlyFans accounts|370e6|OnlyFans|370 million registered users
+final|sport|people who watched the 2022 World Cup final on TV|1.5e9|2022 FIFA World Cup final|1.5 billion people watching
+*christians|faith|Christians alive|2.3e9|Major religious groups|2.3 billion representing 28.8%
+*muslims|faith|Muslims alive|2e9|Major religious groups|2 billion Muslims
+*none|faith|people with no religion|1.9e9|Major religious groups|1.9 billion Religiously unaffiliated
+*jews|faith|Jewish people alive|14.8e6|Judaism|14.8 million
+gay|rights|people living in places where same-sex marriage is legal|1.5e9|Same-sex marriage|1.5 billion people
+poor|hardship|people living in extreme poverty|831e6|Extreme poverty|831 million
+outdoors|hardship|people with no toilet to use|420e6|Open defecation|420 million people
+*smokers|health|people who smoke cigarettes|1.1e9|Electronic cigarette|1.1 billion cigarette smokers|2020 figure
+vapers|health|people who vape|82e6|Electronic cigarette|82 million e-cigarette users|2021 figure
+migraine|health|people who get a migraine in a year|1.16e9|Migraine|1.16 billion
+space|space|people who have been to space|781|Astronaut|781 people
+billionaires|wealth|billionaires alive|3428|List of countries by number of billionaires|3,428
+*chickens|animals|chickens on Earth|26.5e9|Chicken|26.5 billion
+*cats|animals|pet cats on Earth|600e6|Cat|600 million domestic cats
+bibles|faith|Bibles ever printed|5e9|Bible|five billion copies~5
+*cards|play|Pokémon cards ever printed|85e9|Pokémon|85 billion cards
+*emoji|tech|different emoji that exist|3972|Emoji|3,972 emoji
+*bolts|nature|lightning strikes in a day|8e6|Lightning strike|8 million strikes every day
+ivf|health|babies born through IVF|12e6|In vitro fertilisation|twelve million children~12
+gays38|rights|countries where same-sex marriage is legal|38|Same-sex marriage|38 countries
+bones|body|bones in a newborn baby’s body|270|Human skeleton|270 bones
+*gta6|play|copies of GTA VI sold before it came out|32.5e6|Grand Theft Auto VI|32.5 million copies before release
+*nukes|history|nuclear bombs tested since 1945|2000|Nuclear weapons testing|Over 2,000 nuclear weapons tests
+blonde|body|hairs on the average blonde person’s head|150000|Hair|blonde person has 150,000
+ginger|body|hairs on the average redhead’s head|90000|Hair|redhead has 90,000
+*snaps|online|Snaps sent in a day|4e9|Snapchat|four billion Snaps~4|2020 figure
+*births|body|babies born in a year|132e6|Childbirth|132 million human births|2023 figure
+abortion67|rights|countries where abortion is legal on request|67|Abortion law|67 countries
+*btccap|crypto|bitcoins that can ever be created|21e6|Bitcoin|₿21 million
+redbulls|food|cans of Red Bull ever sold|100e9|Red Bull|100 billion cans
+*homeless|hardship|people without a home|330e6|Homelessness|330 million people|2025 figure
+deaf|health|people with disabling hearing loss|466e6|Hearing loss|466 million people
+bomb|history|people who worked on the first atomic bomb|130000|Manhattan Project|130,000 people
+*cigs|health|cigarettes made in a year|5.4e12|Cigarette|5.4 trillion cigarettes|2017 figure
+rolls|bathroom|toilet rolls made in a day|83e6|Toilet paper|83 million rolls
+*tampons|bathroom|tampons one person might use in a lifetime|11400|Tampon|11,400 tampons
+reels|online|times Reels are watched on Instagram in a day|150e9|Instagram|150 billion views a day
+costco|food|hot dogs sold at Costco food courts in a year|135e6|Hot dog|135 million hot dogs
+*pigsd|farm|pigs eaten in a year|1.5e9|Pig|1.5 billion pigs are slaughtered
+horsesd|farm|horses eaten in a year|5e6|Horse|5 million horses are slaughtered
+*cowsd|farm|cows eaten in a year|300e6|Cattle|300 million cattle
+!shrimpd|farm|farmed shrimp eaten in a year|440e9|Shrimp|440 billion farmed shrimp
+*chickd|farm|chickens eaten in a year|50e9|Chicken|50 billion birds slaughtered annually
+*trump|power|tweets Donald Trump sent before his ban|57000|Social media use by Donald Trump|57,000 times
+*abortions|rights|abortions in a year|73e6|Abortion|73 million abortions
+*swipes|dating|swipes on Tinder in a day|1.6e9|Online dating|1.6 billion swipes|2018 figure
+*matches|dating|matches made on Tinder in a day|26e6|Online dating|26 million result in matches|2018 figure
+*phub|sex|visits to Pornhub in a day|115e6|Pornhub|115 million visits per day|2019 figure
+ofcreators|sex|people selling on OnlyFans|4.6e6|Pornography|4.6 million creators|2024 figure
+!jets|power|private jets in the world|22368|Business jet|22,368 business jets|2017 figure
+moonwatch|space|people who watched the Moon landing live|500e6|Moon landing|500 million people
+spacedays|space|days the record-holding astronaut has spent in space|1111|International Space Station|1,111 days
+hundred|body|people aged 100 or older alive|316600|Human|316,600 living centenarians|2012 figure
+*rickroll|music|times the Rickroll video has been watched|1.7e9|Never Gonna Give You Up|1.7 billion views
+skibidi|screen|views on the Skibidi Toilet videos|65e9|Skibidi Toilet|65 billion views|2023 figure
+guns|power|guns owned by ordinary people, not armies or police|857e6|Gun ownership|857 million
+bonnie|sex|men OnlyFans star Bonnie Blue says she slept with in 12 hours|1057|Bonnie Blue|Blue claimed she had sex with 1,057 men in 12 hours
+wilt|sex|women basketball star Wilt Chamberlain claimed he slept with|20000|Wilt Chamberlain|he claimed to have had sex with 20,000 women. According to
+ismail|power|children the Moroccan sultan Moulay Ismail had|800|Ismail Ibn Sharif|of over 500 women with more than 800 confirmed biological
+solomon|love|wives King Solomon had in the Bible|700|Solomon|text-align: left; ¦ title = 700 wives of royal birth
+!clit|sex|nerve endings in a clitoris|10000|Clitoris|is estimated to have more than 10,000 nerve endings. Sometimes in
+prosti|sex|prostitutes in the world|42e6|Prostitution (new)|Scelles there are about 42 million prostitutes in|2011 figure
+*pill|health|women on the birth control pill|100e6|Combined oral contraceptive pill|They are used by more than 100 million women worldwide
+herpes|health|people with genital herpes|846e6|Genital herpes|= ¦ prognosis = ¦ frequency = 846 million (2015) ¦ deaths|2015 figure
+acne|health|people with acne|633e6|Acne|¦ prognosis = ¦ frequency = 633 million affected (2015)|2015 figure
+playboy|sex|copies Playboy sold at its peak|7.2e6|Playboy|= 200,000 (2018)<br />7.2 million (peak, 1972) ¦
+grind|dating|people on Grindr every month|13.5e6|Grindr (new)|2023, Grindr has approximately 13.5 million monthly active|2023 figure
+!ashley|dating|accounts on Ashley Madison, the cheating site|60e6|Ashley Madison|Turkish, Ukrainian ¦ num_users = 60 million ({{as|2019 figure
+!replika|dating|people who signed up for the AI partner app Replika|40e6|Replika|and Replika’s user base exceeded 40 million. In February
+*murders|crime|murders in the world in a year|464000|Homicide|July 2019 documented that nearly 464,000 people around|2017 figure
+*sharkatt|animals|shark attacks on humans in a year|80|Shark attack|a human. Every year, around 80 unprovoked attacks are
+*mosq|death|people killed by mosquitoes in a year|1e6|Mosquito|cause the deaths of over one million people each year. ==~1
+drown|death|people who drown in a year|300000|Drowning|= 4.5 million (2015) ¦ deaths = 300,000 (2024) ¦ alt =
+chicks|farm|baby male chicks killed in a year by the egg industry|7e9|Chick culling|As of 2015, approximately 7 billion male chicks were|2015 figure
+*refugees|hardship|refugees in the world|43.7e6|Refugee|* 8 million seeking asylum * 43.7 million refugees, of
+deathpen|crime|countries with the death penalty|53|Capital punishment|repression. As of 2026, 53 countries retain
+hotdogs|food|hot dogs Joey Chestnut ate in his record 10 minutes|83|Joey Chestnut|a new world record by consuming 83 HDB in 10 minutes.
+*lightn|nature|times record holder Roy Sullivan was struck by lightning|7|Roy Sullivan|= Getting struck by lightning seven times }} Roy Cleveland~7
+!muskids|power|children Elon Musk is known to have|14|Elon Musk (new)|Musk has fathered at least 14 children, one of whom
+*sexyear|sex|times a young American with a partner has sex in a year|112|Human sexual activity|for individuals with partners is 112 times per year (age
+!rplace|online|people who drew on Reddit’s giant canvas r/place|1e6|R/place|was conceived by Josh Wardle. Over a million users edited the~1
+area51|online|people who said they would storm Area 51|2e6|Storm Area 51|be concealed inside. More than 2 million people responded
+*area51b|online|people who really showed up to storm Area 51|150|Storm Area 51|the day of the event, only about 150 people were reported to
+!marsh|play|players at Marshmello’s concert inside Fortnite|10e6|Fortnite Battle Royale (new)|2019, which attracted over 10 million players. Subsequent
+!rewind|online|dislikes on YouTube’s own 2018 Rewind video|20e6|YouTube Rewind 2018: Everyone Controls Rewind|The video further achieved 20 million dislikes before dislike
+!eadown|online|downvotes on the most hated Reddit comment ever|667000|Star Wars Battlefront II (2017 video game)|a comment score of more than -667,000 (as of August
+!buttonr|online|people who pressed a button on Reddit that did nothing else|1008316|The Button (Reddit)|label3 = Participants ¦ data3 = 1,008,316 accounts ¦
+!kaisubs|online|paying subscribers Kai Cenat got during one livestream|1e6|Kai Cenat|and repeating the feat with 1,000,000 subscribers during his
+ao3|books|fan fiction works on Archive of Our Own|19.1e6|Archive of Our Own|Archive of Our Own hosts over 19,100,000 works in over
+psl|drink|pumpkin spice lattes Starbucks has sold|424e6|Pumpkin spice latte|with worldwide sales of around 424 million. In 2024,|2019 figure
+snus|health|nicotine pouches sold in a year|20.1e9|Nicotine pouch|estimated 292 million units to 20.1 billion units, with|2023 figure
+*beastcount|online|the number MrBeast counted up to in one video|100000|MrBeast (new)|after his video "I Counted to 100,000!" drew tens of
+*charliev|online|views on the video “Charlie bit my finger”|889e6|Charlie Bit My Finger|the video has received over 889 million views.
+!streisand|online|people who looked up a photo Barbra Streisand tried to ban|420000|Streisand effect|of the case led to more than 420,000 people visiting
+furries|play|people at the biggest furry convention in Pittsburgh|20618|Anthrocon|¦ attendance = {{increase}} 20,618 (2026) ¦ website
+*life360|tech|people sharing their location on Life360|100e6|Life360|¦ num_users = {{increase}} 100 million monthly active
+jakepaul|sport|people who watched Jake Paul fight Mike Tyson live|65e6|Jake Paul vs. Mike Tyson|globally on Netflix, with 65 million concurrent
+!eraswords|music|words in Eminem’s Rap God|1560|Rap God|to other rappers' conduct. With 1,560 words, the song
+*beygram|music|Grammys Beyoncé has won|35|Beyoncé|she is the recipient of a record 35 Grammy Awards, 30 MTV
+*simpsons|screen|Simpsons episodes|821|The Simpsons|= 38 ¦ num_episodes = 821 ¦ list_episodes =
+*barbied|play|Barbie dolls sold|1e9|Barbie|its launch. Mattel has sold over a billion Barbie dolls,~1
+!rbx|play|people playing Steal a Brainrot on Roblox at the same moment|25e6|Steal a Brainrot|Roblox game to have surpassed 25 million concurrent users
+*pokemons|play|different Pokémon that exist|1025|Pokémon (new)|games; as of early 2026, 1,025 Pokémon species
+*warheads|power|nuclear bombs in the world|12187|List of states with nuclear weapons|Scientists (FAS), there are 12,187 nuclear warheads
+rats|animals|rats in New York|3e6|Rats in New York City|that there are approximately 3 million rats in New York,
+*depress|health|people living with depression|280e6|Depression (mood)|the global population, or about 280 million people|2020 figure
+*smoke7|death|people killed by smoking in a year|7e6|Smoking|Smoking is estimated to kill more than seven million people worldwide~7|2023 figure
+*titanicd|death|people who died on the Titanic|1500|Titanic|and crew aboard, approximately 1,500 died (estimates
+*everestd|death|people who have died on Mount Everest|340|Mount Everest|Khumbu Icefall. As of May 2024, 340 people have died on
+*bodies|death|dead bodies still lying on Mount Everest|200|Mount Everest|have died on Everest. Over 200 bodies remain on the
+*n-cocaine|crime|people who used cocaine in a year|20e6|Cocaine (new)|cocaine was used by an estimated 20 million people (0.4% of adults|2019 figure
+beat|body|times your heart beats in a minute|72|Heart|beats at a resting rate close to 72 beats per
+hairloss|body|hairs you lose in a day|40|Hair loss (new)|the cycle again. Normally, about 40 (0–78 in men)
+!legoways|play|ways to put six LEGO bricks together|915103765|Lego (new)|Six bricks of 2 × 4 studs can be combined in 915,103,765 ways
+sharkkill|animals|sharks killed by people in a year|100e6|Shark|nearly 100 million sharks were being killed by people every year|2008 figure
+moon12|space|people who have been on the Moon|12|Moon landing|twelve astronauts have landed on the Moon~12
+*lifeboats|death|lifeboats on the Titanic|20|Lifeboats of the Titanic|had been supplied with 20 lifeboats
+moonhoax|space|people who’d have to keep the secret if the Moon landing was fake|400000|Moon landing conspiracy theories|would have to involve more than 400,000 people
+pullup|sport|pull-ups in the world record for doing them without a break|88|Pull-up|record for pull-ups with no breaks is 88
+pushup|sport|push-ups in the world record for 24 hours|46001|Push-up|push-ups in 24 hours is 46,001
+nug42|food|chicken nuggets in the world record for three minutes|42|Chicken nugget|(746 grams, or approximately 42 chicken nuggets)
+!nugtweet|online|retweets on a tweet begging for free chicken nuggets|3.5e6|Chicken nugget|The tweet generated over 3.5 million retweets
+booktok|books|views on #BookTok videos|309e9|BookTok|viewed over 309 billion times|2024 figure
+roganv|online|views on Joe Rogan’s Trump interview in one day|26e6|The Joe Rogan Experience|over 26 million views in its first 24 hours
+!climate|power|people who joined the climate strike on 20 September 2019|4e6|Fridays for Future|over 4 million people participated in strikes worldwide
+adhd|health|people with ADHD|84.7e6|Attention deficit hyperactivity disorder|estimated to affect 84.7 million people globally
+anx|health|people with an anxiety disorder|273e6|Anxiety disorder|approximately 273 million (4.5% of the population)|2010 figure
+!backr|online|views on the video that made the Backrooms famous|90e6|The Backrooms|The video has over 90 million views
+@share The percentage of…
+mps|rights|politicians in the world’s parliaments who are women|27.4|Women in government|27.4%
+lactose|health|adults who can’t digest milk properly|65|Lactose intolerance|65% of adults
+cbmen|health|men who are colour-blind|8|Color blindness|8% males
+cbwomen|health|women who are colour-blind|0.5|Color blindness|0.5% females
+nose|gross|people who pick their nose|91|Nose picking|91% said
+baldm|body|men who are balding by age 50|50|Hair loss|50% of males
+baldw|body|women who lose hair by age 50|25|Hair loss|25% of females
+evo|science|scientists who accept evolution|98|Level of support for evolution|around 98%
+*atheist|faith|people on Earth who are atheists|2|Atheism|atheists about 2.0%
+!cousin|body|marriages worldwide that are between cousins|10|Cousin marriage|more than 10% of marriages
+spam|online|emails that were spam in 2014|90|Email spam|around 90%
+sea|nature|Earth’s surface that is under water|70.8|Earth|70.8%
+righty|body|people who are right-handed|90|Handedness|about 90% of people
+menlike|dating|men’s dating-app likes that turn into a match|0.6|Online dating|0.6% of the time
+womenlike|dating|women’s dating-app likes that turn into a match|10|Online dating|10% of the time
+*muslim|faith|people on Earth who are Muslim|25.6|Major religious groups|25.6%
+*hindu|faith|people on Earth who are Hindu|14.9|Major religious groups|14.9%
+migr|health|people who get migraines|14|Migraine|14%
+legal|rights|people living in places where same-sex marriage is legal|20|Same-sex marriage|20% of the world's population
+married|dating|people who get married before 49|89|Marriage|89% of all people
+abortion|rights|people living in places where abortion is broadly legal|60|Abortion law|60% of the world's population
+ice|nature|Earth’s fresh water that is frozen in Antarctica|70|Antarctica|70% of the world's freshwater
+brainw|body|your body weight that comes from your brain|2|Human brain|about 2% of the total body weight
+bodywater|body|the average man’s body that is water|60|Human body|about 60% total body water
+*christian|faith|people on Earth who are Christian|28.8|Major religious groups|28.8%
+*nones|faith|people on Earth with no religion|24.2|Major religious groups|24.2%
+*buddhist|faith|people on Earth who are Buddhist|4.1|Major religious groups|4.1%
+obese|health|people on Earth who are obese|12.5|Obesity|12.5% (2022)
+poorest|hardship|people on Earth in extreme poverty|10|Extreme poverty|10% remained
+shortsight|health|people on Earth who are short-sighted|22|Myopia|22% of the world population
+toilet|hardship|people on Earth with no toilet to use|5.25|Open defecation|5.25% of the global population
+fossil|nature|the world’s energy that comes from fossil fuels|80|Climate change|80% of the world's energy use
+gptshare|online|AI chatbot use that goes to ChatGPT|79|ChatGPT|estimated 79% of the market share
+sameage|online|people on Earth with a mobile phone|90|Mobile phone|over 90% of the world population
+bond|screen|people on Earth who have seen a James Bond film|20|James Bond|20% of the world's population
+islands|nature|people on Earth who live on an island|10|Island|10% of the world's population
+muscle|body|the average man’s body that is muscle|42|Muscle|42% of skeletal muscle
+farmwater|nature|the fresh water people use that goes to farming|70|Agriculture|70% of freshwater use
+bats|animals|mammal species that are bats|20|Bat|20% of all classified mammal species
+!tornado|nature|tornadoes that spin the opposite way to most|1|Tornado|1 percent of tornadoes
+hangxiety|drink|people who feel anxious when hungover|12|Hangover|12% of people
+nohangover|drink|heavy drinkers who say they never get hangovers|25|Hangover|25% of heavy drinkers
+dateman|dating|women who say yes to the average man at speed dating|34|Speed dating|34% of the women
+influencer|online|influencers who make over $100,000 a year|4|Influencer|4% of all influencers
+cowmilk|food|all the milk in the world that comes from cows|85|Milk|85% of all milk worldwide
+!nutella|food|all the world’s hazelnuts bought by the makers of Nutella|25|Nutella|25 percent of the global supply of hazelnuts
+!lostbtc|crypto|bitcoins that are lost forever|20|Bitcoin|20% of all bitcoins are lost
+!steel|transport|the world’s greenhouse gases that come from making steel|8|Steel|8% of global emissions
+salmon|animals|salmon eggs that survive to become young fish|10|Salmon|10% of all salmon eggs
+fakephones|tech|phones sold worldwide that are fake|19|Counterfeit consumer good|19%
+recycled|nature|all plastic ever made that has been recycled|9|Plastic pollution|9% has been recycled
+unplanned|health|pregnancies that were not planned|44|Pregnancy|44% of pregnancies are unplanned
+left|transport|the world’s roads where people drive on the left|28|Road|28% drive on the left
+csecs|health|babies born by C-section in 2018|21|Caesarean section|to reach 21%
+green|body|people with green eyes|2|Eye color|2% of all people worldwide
+brown|body|people with brown eyes|79|Eye color|79% of people in the world
+!zips|fashion|the world’s zippers made by one company, YKK|45|YKK|45%
+fastfash|fashion|all clothes bought that are fast fashion|36|Fast fashion|36% of clothing purchases
+!publicbf|rights|mothers who have breastfed in public|63|Breastfeeding|63% of mothers worldwide
+nonews|books|people who avoid the news|39|Doomscrolling|39% of people worldwide
+meat|food|people who eat meat|87|Meat|87% of people include meat
+!acpower|home|the world’s electricity that goes to air conditioning|7|Air conditioning|7% of global electricity
+!datapower|online|the world’s electricity that goes to data centers|1.5|Data center|1.5% of global electricity
+!goldmedal|sport|the metal in an Olympic gold medal that is actually silver|98.8|2024 Summer Olympics|98.8 percent silver
+sloth|animals|a sloth’s life that it spends not moving|90|Sloth|90 percent of their time motionless
+spit|bathroom|your spit that is water|99.5|Saliva|99.5% water
+poop|bathroom|poop that is just water|75|Human feces|75% water
+gamblers|gambling|Las Vegas visitors who gambled in 2019|81|Las Vegas Strip|81%
+googlead|money|Google’s income that comes from ads|73|Google|73% of its revenues
+guncivil|power|the world’s guns owned by ordinary people|85|Gun ownership|85 percent
+women|farm|farm workers worldwide who are women|40|Farmer|40% of agricultural employees
+brainenergy|body|your body’s energy that your brain uses|20|Human brain|20% of the energy used by the human body
+candypay|play|Candy Crush players who ever paid money|4|Candy Crush Saga|4%
+datewoman|dating|men who say yes to the average woman at speed dating|49|Speed dating|49% of the men
+ground|nature|lightning bolts that actually hit the ground|25|Lightning|25% of all total lightning
+!toblerone|food|all Toblerone in the world made in one single factory|90|Toblerone|90 percent of Toblerone
+!wsopw|gambling|World Series of Poker players who are women|5|World Series of Poker|5% of the field
+bulbs|home|the energy an old light bulb wastes as heat|95|Electric light|95% is lost as heat
+sexdreams|sleep|dreams that are about sex|8|Dream|8% of both men's and women's dreams
+spotifypay|music|Spotify’s income that goes to the music industry|70|Spotify|70% of its total revenue
+cocaine|power|adults who used cocaine in 2019|0.4|Cocaine|0.4% of adults
+@money How much money is…
+*ronaldo|sport|what Ronaldo earned in a year|300e6|Forbes list of the world's highest-paid athletes|$300 million
+*messi|sport|what Messi earned in a year|140e6|Forbes list of the world's highest-paid athletes|$140 million
+*titanic|screen|the cost of making the movie Titanic|200e6|Titanic (1997 film)|$200 million
+!squid|screen|the cost of making Squid Game season 1|21.4e6|Squid Game|21.4 million
+leo|art|the price of the most expensive painting ever sold|450.3e6|List of most expensive paintings|450.3
+*of|sex|what OnlyFans earns in a year|1.55e9|OnlyFans|US$1.55 billion|2025 figure
+*gta6m|play|what GTA VI earned on its first day|3.79e9|Grand Theft Auto VI|3.79 billion
+nft|art|the price of the most expensive NFT ever sold|69.3e6|Everydays: the First 5000 Days|$69.3 million
+jordans|fashion|the price of sneakers Michael Jordan wore in the 1998 NBA Finals|2.2e6|Sneakers|2.2 million dollars
+!sextoys|sex|what the world’s sex toy industry is worth|35.2e9|Sex toy|$35.2 billion|2023 figure
+*jackpot|gambling|the biggest lottery jackpot ever|2.04e9|Lottery|$2.04 billion
+!flappy|play|what the game Flappy Bird earned in a day|50000|Flappy Bird|$50,000 a day
+doge|crypto|what all Dogecoin together was worth at its peak|85e9|Dogecoin|US$85 billion
+tuna|food|the price of the most expensive tuna fish ever sold|3e6|Overfishing|US$3 million
+*superbowl|sport|the cost of a 30-second Super Bowl ad|8e6|Super Bowl commercials|$8,000,000 in 2026|2026 figure
+gpt4|tech|the cost of training the AI model GPT-4|100e6|GPT-4|$100 million
+*beastvid|online|what MrBeast spends on one big video|1e6|MrBeast|$1 million on each flagship video|2022 figure
+pele|sport|what Puma paid football star Pelé to tie his shoes|120000|Puma (brand)|$120,000|1970 figure
+!pikachu|play|the price of Logan Paul’s rare Pikachu card|16.5e6|Pokémon Trading Card Game|$16.5 million
+*cube|play|the value of a Rubik’s Cube made of diamonds|2.5e6|Rubik's Cube|$2.5 million cube
+birkin|fashion|the price of the very first Birkin handbag|10.1e6|Birkin bag|$10.1 million
+tequila|drink|the price of the most expensive bottle of tequila|225000|Tequila|$225,000
+tito|space|what the first space tourist paid for the trip|20e6|Space tourism|$20 million for his trip
+friends|screen|what the TV show Friends earns from reruns in a year|1e9|Friends|$1 billion each year|2015 figure
+!sora|tech|the daily cost of running OpenAI’s video app Sora|1e6|Sora (text-to-video model)|$1 million per day
+!sexwork|sex|what prostitution earns worldwide in a year|100e9|Prostitution|$100 billion
+*ofavg|sex|what the average OnlyFans creator earns in a year|1300|OnlyFans|$1,300
+trophy|sport|the value of the gold in the World Cup trophy|713000|FIFA World Cup Trophy|US$713,000
+mukbang|food|what a top star who eats on camera (mukbang) earns in a month|10000|Mukbang|$10,000 a month
+footballer|sport|what the average Premier League footballer earns in a year|3e6|Football player|$3 million per year
+muskvote|power|what Elon Musk spent on the 2024 US election|291e6|Elon Musk|$291 million|2024 figure
+
+metgala|fashion|the price of one Met Gala ticket|100000|Met Gala|gala, contribution of $100,000 per seat to
+*hitman|crime|the average price of a hired killer|15000|Contract killing|per killing, with an average of $15,000, and that the
+*escobar|crime|what drug lord Pablo Escobar was worth|30e9|Pablo Escobar|an estimated net worth of US$30 billion by his death,
+!n-cats|screen|what the movie Cats made in cinemas|78.4e6|Cats (2019 film)|= $80–100 million ¦ gross = $78.4 million }} Cats is a
+morbius|screen|what the movie Morbius made in cinemas|167.5e6|Morbius (film)|= $75–83 million ¦ gross = $167.5 million }} Morbius is a
+!sharknado|screen|the cost of making the movie Sharknado|2e6|Sharknado|/>Syfy Films ¦ budget = $2 million ¦ network = Syfy
+!n-labubu|art|the price of a 1.2-metre-tall Labubu at auction|170000|Labubu|mint-green Labubu was sold for $170,000 at the first
+*bezos|wealth|what Jeff Bezos is worth|284e9|Jeff Bezos|net worth was approximately US$284 billion. He is commonly
+*musk|wealth|what Elon Musk is worth|919e9|Elon Musk (new)|estimates his net worth to be $919 billion. Born into the
+mackenzie|wealth|what Jeff Bezos’ ex-wife has given away|26.3e9|MacKenzie Scott|2025, Scott had given a total of $26.3 billion to over 1,600
+exwife|love|what Jeff Bezos’ ex-wife got in the divorce|35.6e9|MacKenzie Scott|divorce in 2019 left Scott with $35.6 billion in Amazon stock,
+*twitterb|online|what Elon Musk paid for Twitter|44e9|X (social network)|of Twitter by Elon Musk for US$44 billion. Musk stated
+!vineb|online|what Twitter paid for Vine|30e6|Vine (service)|(now X), four months later for $30 million. Vine launched
+!cpenguin|play|what Disney paid for Club Penguin|350.93e6|Club Penguin|company to Disney for the sum of $350.93 million. In addition,
+!theranos|crime|what investors lost on the fake blood test company Theranos|700e6|Theranos|Theranos raised more than US$700 million from venture
+!madoffm|crime|the size of Bernie Madoff’s fraud|65e9|Bernie Madoff|in history, worth an estimated $65 billion. He was at one
+mayweather|sport|what Floyd Mayweather earned for fighting McGregor|280e6|Floyd Mayweather Jr. vs. Conor McGregor|Mayweather reportedly earning $280 million from the fight
+!miakh|sex|what Mia Khalifa says she earned from porn in total|12000|Mia Khalifa|Khalifa stated that she made $12,000 working in porn
+!viagram|sex|what Viagra earned in its best year|1.934e9|Sildenafil|of Viagra peaked in 2008 at US$1.934 billion.{{globalise-inlin
+shein|fashion|what Shein earned in a year|38e9|Shein|}} ¦ revenue = {{Increase}} US$38 billion ¦ revenue_year =|2024 figure
+saffron|food|the price of a kilo of saffron|5000|Saffron|saffron regularly exceeds US$5,000 per kilogram,
+hawk|crypto|what the Terra Luna crypto crash wiped out in a week|45e9|Terra (blockchain)|an event that wiped out almost $45 billion in market
+banana|art|the price of a banana taped to a wall, sold as art|6.2e6|Comedian (artwork)|Justin Sun for {{US dollar¦6.2 million}} at Sotheby's
+shredded|art|the price of the Banksy that shredded itself|25327452|Love Is in the Bin|(then equivalent to US$25,327,452 or €{{To
+balloond|art|the price of Jeff Koons’ giant shiny balloon dog|58.4e6|Balloon Dog|(Orange) sold at Christie's for $58.4 million. As of January
+doge4|crypto|the price of the original Doge meme as an NFT|4e6|Doge (meme)|(NFT) depicting the meme for US$4 million. In 2022, during
+charlienft|online|the price of “Charlie bit my finger” as an NFT|700000|Charlie Bit My Finger|as an NFT at auction for over $700,000. The Charlie Bit
+!disaster|online|what “Disaster Girl” got for selling her meme|486716|Disaster Girl|the NFT for 180 Ether, or US$486,716 to a collector
+!nyan|online|the price of Nyan Cat as an NFT|587000|Nyan Cat|300 ether, the equivalent of US$587,000 at the time of
+bape|crypto|the most expensive Bored Ape picture|24e6|Bored Ape|the most expensive for over $24 million. By April 2024,
+!sheen|screen|what Charlie Sheen earned per episode at his peak|1.8e6|Charlie Sheen|actor on television, earning US$1.8 million per episode of Two and a
+!hefgrave|love|what Hugh Hefner paid to be buried next to Marilyn Monroe|75000|Hugh Hefner|Park Cemetery in 1992 for $75,000.) Esquire
+!whitney|music|what Kanye West paid for a photo of Whitney Houston’s bathroom|85000|Kanye West|bathroom that West paid $85,000 to
+yeezy|fashion|what Yeezy shoes earned Adidas in a year|2e9|Adidas Yeezy|announcement. Yeezy generated $2 billion in annual sales
+fursuit|play|the price of a simple furry costume|1000|Furry fandom|range in price from about $1,000 for a simple design to
+!surro|body|the cost of having a baby through a surrogate in the US|100000|Surrogacy|surrogacy usually exceed US$100,000 per pregnancy.
+olive|food|what American Airlines saved a year by dropping one olive per meal|40000|Airline meal|saved the company up to $40,000 a year just by
+!army|power|what all the world’s armies cost in a year|2.718e12|Military budget|expenditure amounted to US$2.718 trillion. It increased
+!rewardbl|crime|the reward for finding Osama bin Laden|25e6|Osama bin Laden|bin Laden, who was listed at $25 million. The Airline
+iceb|health|what the Ice Bucket Challenge raised|220e6|Ice Bucket Challenge|Ice Bucket Challenge raised over $220m worldwide. Its~220
+civet|drink|a kilo of coffee beans that a wild civet pooped out|500|Kopi luwak|by wild civets, is sold at US$500 per kilogram. Most
+!pornind|sex|what the world’s porn industry is worth|172e9|Pornography (new)|market value stood at over US$172 billion. The legality of|2023 figure
+*ringus|love|the average American engagement ring|4000|Engagement ring|the average cost of an engagement ring in the US as reported by the industry was US$4,000|2012 figure
+*toothfairy|body|what American kids get from the Tooth Fairy per tooth|3.7|Tooth fairy|American children receive $3.70 per tooth on average|2013 survey
+*iphone1|tech|the first iPhone when it came out|499|IPhone (1st generation)|at the price of $499 for the 4 GB model
+!cokeform|crime|what thieves wanted from Pepsi for Coca-Cola’s secret recipe|1.5e6|Coca-Cola formula|to Pepsi for $1.5 million USD
+trumpw|wealth|what Donald Trump is worth|6.9e9|Wealth of Donald Trump|currently estimating it at $6.9 billion
+*potus|power|what the US president gets paid in a year|400000|President of the United States|$400,000 per year
+!bathw|sex|a jar of Belle Delphine’s used bath water|30|Belle Delphine|priced at $30 (£24)
+!drakefirst|music|what Drake got for his first mixtape|304.04|Drake (musician)|received $304.04 in royalties
+oldtown|music|what Lil Nas X paid for the “Old Town Road” beat|30|Old Town Road|the beat from YoungKio for $30
+*mariah|music|what “All I Want for Christmas Is You” had earned on Spotify|2e6|All I Want for Christmas Is You|earned more than $2 million in royalties|2019 figure
+!kpoptrain|music|the cost of training one K-pop star|3e6|K-pop|training one Korean idol under SM Entertainment averaged US$3 million
+!britsongs|music|what Britney Spears reportedly sold her songs for|200e6|Britney Spears|sold her music catalogue for a reported $200 million
+roganp|online|what Spotify paid to get Joe Rogan’s podcast|200e6|The Joe Rogan Experience|worth an estimated $200 million
+*ytbuy|online|what Google paid for YouTube|1.65e9|YouTube (new)|acquired YouTube for $1.65 billion
+myspbuy|online|what Myspace was sold for in 2005|580e6|Myspace|News Corporation for $580 million
+!fb75|online|what Mark Zuckerberg offered to sell Facebook for in 2005|75e6|Myspace|to sell Facebook to him for $75 million
+!minebuy|play|what Microsoft paid for Minecraft|2.5e9|Minecraft|announced a $2.5 billion acquisition of Mojang
+lipkit|fashion|what Kylie Jenner paid for her first batch of lip kits|250000|Kylie Cosmetics|funded by Jenner at a cost of $250,000
+rhode|fashion|what Hailey Bieber’s brand Rhode was sold for|1e9|Hailey Bieber|it was sold to e.l.f. for $1 billion
+kenfyre|online|what Kendall Jenner got for one post about Fyre Festival|275000|Kendall Jenner|paid $275,000 for an Instagram post
+bieberhair|body|a lock of Justin Bieber’s hair on eBay|40000|Justin Bieber|His hair sold on eBay for more than $40,000
+doghouse|animals|the house Paris Hilton built for her dogs|325000|Paris Hilton|an estimated cost of US$325,000
+!officep|screen|what Steve Carell got per episode of The Office|175000|The Office (American TV series)|paid $175,000 per episode
+!snowlost|screen|what Disney lost on its 2025 Snow White remake|170e6|Snow White (2025 film)|losing the studio $170 million
+!roomc|screen|the cost of The Room, the “best worst movie ever”|6e6|The Room|budget = $6 million
+sponge|screen|what SpongeBob toys and other merch have earned|16e9|SpongeBob SquarePants|over $16 billion in merchandising revenue
+mcgreg|sport|what Conor McGregor earned in his best year|180e6|Conor McGregor|earning a reported $180 million
+earbite|sport|what biting off part of an ear cost Mike Tyson|3e6|Mike Tyson|US$3 million was immediately withheld
+ufcb|sport|what the UFC was sold for in 2001|2e6|Ultimate Fighting Championship|bought the UFC for $2 million
+messish|sport|the shirts Messi wore at the 2022 World Cup|7.8e6|Lionel Messi|sold at auction for $7.8 million
+juulw|health|what the vape brand Juul was worth at its peak|38e9|Juul|valued Juul Labs at $38 billion
+@time How long is…
+*sexlast|sex|sex, on average|7 minutes|Sexual intercourse|intercourse (coitus) was 7 minutes and that 1 to 2
+*orgasm|sex|a woman’s orgasm|20 seconds|Orgasm|to last on average approximately 20 seconds and to consist
+pee|bathroom|a pee, for almost any big mammal|21 seconds|Urination|dispersed around an average of 21 seconds (standard
+*captcha|online|solving a CAPTCHA|32 seconds|CAPTCHA|the average person approximately 32 seconds to complete a
+plasticbag|home|the time a plastic bag gets used|12 minutes|Plastic bag|plastic bags have a lifetime of 12 minutes. Approximately
+*shortwar|history|the shortest war ever|38 minutes|Anglo-Zanzibar War|(local mean time)<br>(≈38 minutes) ¦ location =
+hiccup|body|the longest case of hiccups|68 years|Hiccup|(1893/1894–1991) had hiccups for 68 years, from 1922 to
+*pregnant|body|a pregnancy|40 weeks|Pregnancy (new)|40 weeks from the last
+elepreg|animals|an elephant’s pregnancy|21 months|Pregnancy (mammals)|elephant's takes nearly 2 years (21 months). However,
+*oldest|body|the longest human life ever|122 years|Jeanne Calment|with a documented lifespan of 122 years and 164 days.
+sharkvirgin|animals|the wait before a Greenland shark can have sex|150 years|Greenland shark|reach sexual maturity around 150 years of age and their
+blaine|play|magician David Blaine’s longest breath hold|17 min 4 s|David Blaine|in holding his breath for 17 minutes 4 seconds, setting a new
+awake|body|a 17-year-old’s record for staying awake in 1964|11 days|Randy Gardner sleep deprivation experiment|Gardner stayed awake for 11 days and 25 minutes
+awakesleep|body|a 17-year-old’s sleep after 11 days awake|14 h 46 min|Randy Gardner sleep deprivation experiment|his record, Gardner slept for 14 hours and 46 minutes, awoke naturally
+*cremate|death|cremating a body|90 minutes|Cremation|to body, with the average being 90 minutes for an adult
+*titaniclong|screen|the movie Titanic|195 minutes|Titanic (1997 film) (new)|States}} ¦runtime = 195 minutes ¦country =
+*shrek|screen|the movie Shrek|90 minutes|Shrek|States¦ref1=}} ¦ runtime = 90 minutes ¦ country =
+*beemovie|screen|the whole Bee Movie|90 minutes|Bee Movie|States}} ¦ runtime = 90 minutes ¦ country =
+silent|music|John Cage’s famous song that is pure silence|4 min 33 s|4′33″|musical composition ¦ name = 4′33″ ¦ type =
+honnold|sport|climbing the 884 m cliff El Capitan with no rope|3 h 56 min|Alex Honnold|route, Freerider (5.13a VI), in 3 hours and 56 minutes. The climb,
+*beermile|drink|the record for running a mile and drinking 4 beers|4 min 27 s|Beer mile|Corey Bellemore with a time of 4:27 set in Lisbon in
+*kiss|love|the first kiss in a movie|18 seconds|The Kiss (1896 film)|date¦1896¦04}} ¦ runtime = 18 seconds ¦ country =
+*queen|power|Queen Elizabeth II’s reign|70 years|Elizabeth II|at her death. Her reign of 70 years and 214 days is
+madoff|crime|Bernie Madoff’s prison sentence for fraud|150 years|Bernie Madoff|Madoff (niece) ¦ penalty = *150 years in federal
+sbf|crime|crypto scammer Sam Bankman-Fried’s prison sentence|25 years|Sam Bankman-Fried|P. Fried (aunt) ¦ penalty = 25 years in prison ¦
+*willsmith|screen|Will Smith’s Oscars ban for the slap|10 years|Will Smith–Chris Rock slapping incident|¦ outcome = * Smith is given a 10-year ban from all
+truss|power|Liz Truss’s time as UK prime minister|49 days|Liz Truss|story of Liz Truss's chaotic 49 days in No 10". Times
+louvrejob|crime|the 2025 Louvre robbery|8 minutes|2025 Louvre heist|The robbery took less than eight minutes, of which the~8
+n-sloth|animals|a sloth’s sleep per day|9.6 hours|Sloth (new)|sloths sleep on average 9.6 hours a day. Two-toed
+*bolt|sport|Usain Bolt running 100 metres|9.58 seconds|Usain Bolt|¦100 yd: 9.14 (2011) ¦100 m: 9.58 (2009, WR) ¦150
+lofi|online|the longest Lofi Girl livestream|13000 hours|Lofi Girl|was stopped by the take-down was 13,000 hours long, making it
+!subathon|online|streamer Ludwig’s non-stop livestream|30 days|Ludwig Ahgren|held a subathon that ran for 30 days, ending on April
+*britney|love|Britney Spears’ Las Vegas marriage|55 hours|Britney Spears|The marriage was annulled 55 hours later, following
+poonlim|death|sailor Poon Lim’s survival alone on a raft in the Atlantic|133 days|Poon Lim|for surviving 133 days on a raft in the
+juliane|death|the 1971 plane crash survivor’s time alone in the jungle|11 days|Juliane Koepcke|torn knee ligament. She survived 11 days alone in the
+*cave|history|the Thai boys’ time trapped in a cave|18 days|Tham Luang cave rescue|= 23 June – 10 July 2018<br />(18 days) ¦ time = ¦
+*miners|history|33 miners trapped underground in Chile|69 days|2010 Copiapó mining accident|entrance. They were all rescued 69 days later. Although
+monalook|art|the look you get at the Mona Lisa|30 seconds|Mona Lisa (new)|the queue, a group has about 30 seconds to see the
+*viagra|sex|Viagra kicking in|20 minutes|Sildenafil|potency for PDE<sub>5</sub>) ¦ onset = 20 minutes ¦
+*zoomfree|online|a free Zoom call before it cuts you off|40 minutes|Zoom (software)|concurrent participants, with a 40-minute time limit.
+*charlie|online|the video “Charlie bit my finger”|56 seconds|Charlie Bit My Finger|¦ runtime = 56 seconds ¦ country =
+mayfly|animals|the adult life of the shortest-lived mayfly|5 minutes|Mayfly|the species live for less than five minutes. thumb¦Mayflies~5
+pyramidbuild|building|building the Great Pyramid|26 years|Great Pyramid of Giza (new)|BC}} over a period of about 26 years.{{sfn¦Tallet¦2017
+*tiktokday|online|the average user’s time on TikTok per day|1 h 25 min|TikTok|user, daily, was spending 1 hour and 25 minutes on the app and|2022, US figure
+onoda|history|soldier Hiroo Onoda’s refusal to believe WWII was over|29 years|Hiroo Onoda|continued fighting for nearly 29 years after the war's
+sunlight|space|sunlight’s trip to Earth|8.3 minutes|Sunlight|irradiance. Sunlight takes about 8.3 minutes to reach Earth
+tinderday|love|the average Tinder user’s swiping per day|90 minutes|Tinder (app) (new)|user generally spent about 90 minutes a day on the|2014 figure
+*kimk|love|Kim Kardashian’s marriage to Kris Humphries|72 days|Kris Humphries|married to Kim Kardashian for 72 days before they
+shower|bathroom|the average American shower|8.2 minutes|Shower|and lasts for 8.2 minutes at an average
+*mario|play|the fastest anyone has finished Super Mario Bros.|4 min 54.299 s|Super Mario Bros.|The current world record is 4:54.299 seconds,
+yawn|body|a yawn|6 seconds|Yawn|Usually 6 seconds
+wash|bathroom|washing your hands the way doctors want|20 seconds|Hand washing|recommends washing hands for at least 20 seconds
+bloodtrip|body|one trip of your blood around your body|60 seconds|Red blood cell|take on average 60 seconds to complete one cycle of circulation
+beeflife|farm|the life of a cow raised for beef|18 months|Cattle|Beef cattle go to slaughter at about 18 months
+hen|animals|the life of the oldest chicken ever|16 years|Chicken|oldest known chicken lived for 16 years
+*lotrlong|screen|all three Lord of the Rings movies in a row|558 minutes|The Lord of the Rings (film series)|558 minutes (theatrical)
+avotoast|food|buying a house with the money you’d save on avocado toast|500 years|Avocado toast|over 500 years to save for a house in Ireland|estimate for Ireland
+planko|sport|the longest plank ever held|9 h 38 min 47 s|Plank (exercise)|9 hours, 38 minutes and 47 seconds
+hwork|school|an American teenager’s homework on a school day|50 minutes|Homework|average of 50 minutes of homework each weekday|2003 figure
+studsleep|school|a college student’s sleep per night|5.8 hours|Sleep deprivation|college students average 5.8 hours of sleep per night|one US study
+@weight How heavy is…
+testicle|sex|one testicle of a right whale|500 kg|Testicle|any animal, each weighing around 500 kg (1,100 lb).
+wheart|animals|a blue whale’s heart|180 kg|Blue whale|Atlantic blue whale was {{cvt¦180¦kg¦lb¦abbr=on¦sp=}},
+n-poop|bathroom|the poop one person makes in a day|128 g|Human feces (new)|healthy humans eliminate 128 g of fresh feces
+tongue|body|a human tongue|99 g|Tongue|human tongue from adult males is 99g and for adult
+*ashes|death|the ashes of a cremated person|2.4 kg|Cremation|behind an average of {{cvt¦2.4¦kg¦lb}} of
+heaviest|body|the heaviest person ever|635 kg|Jon Brower Minnoch|person ever recorded ({{cvt¦1400¦lb¦kg~=1400 lb
+*liberty|building|the Statue of Liberty|204.1 tonnes|Statue of Liberty|¦¦ 204.1 tonnes ¦- ¦
+pyramidw|building|the Great Pyramid|6000000 tonnes|Great Pyramid of Giza (new)|million large blocks, weighing 6 million tonnes in total. The~6
+melon|food|the heaviest watermelon ever|159 kg|Watermelon|watermelon, weighing {{convert¦159¦kg¦lb¦abbr=on}}. It
+hubble|space|the Hubble telescope|11110 kg|Hubble Space Telescope|}} ¦ launch_mass = {{cvt¦11110¦kg}} ¦
+wasted|food|the food one person wastes in a year|121 kg|Food loss and waste|million tonnes annually (about 121 kg per person)
+harambe|online|the gorilla Harambe|200 kg|Harambe|= ¦ offspring = ¦ weight = {{cvt¦440¦lb}} ¦ height = ¦~=440 lb
+worldcup|sport|the FIFA World Cup trophy|6.175 kg|FIFA World Cup Trophy (new)|high and weighs {{convert¦6.175¦kg}}. The trophy
+*oscar|screen|an Oscar statue|3.856 kg|Academy Awards (new)|tall, weighs {{Convert¦8.5¦lb¦kg¦abbr=on}} and~=8.5 lb
+deadlift|sport|the heaviest lift by The Mountain from Game of Thrones|510 kg|Hafþór Júlíus Björnsson|world record holder at {{convert¦510¦kg¦lb¦abbr=on¦2¦}}.
+*mountain|sport|The Mountain from Game of Thrones|205 kg|Hafþór Júlíus Björnsson|¦ weight = {{convert¦205¦kg¦lb¦0}}{{efn¦This
+*shaq|sport|basketball star Shaquille O’Neal|147 kg|Shaquille O'Neal|U.S. ¦ height = 7 ft 1 in ¦ weight = 325 lb ¦ high_school =~=325 lb
+capybara|animals|an average capybara|48.9 kg|Capybara|Venezuelan Llanos of {{convert¦48.9¦kg¦lb¦abbr=on}}.
+babyorca|animals|a newborn killer whale|180 kg|Orca|of over {{cvt¦7.5¦t}}. Calves at birth weigh about {{cvt¦180¦kg}} and are
+*newborn|body|a newborn baby|3.4 kg|Infant|is approximately {{convert¦3.4¦kg¦lb¦frac=2¦abbr=on
+*adult|body|the average adult on Earth|62 kg|Human body weight|¦¦ 63.3% ¦¦ ¦- ¦ World ¦¦ 4,630 ¦¦ {{convert¦62.0¦kg¦abbr=on¦1}}
+tsar|power|the biggest nuclear bomb ever|27000 kg|Tsar Bomba|= yes ¦ weight = {{cvt¦27000¦kg}} ¦ detonation =
+littleboy|history|the atomic bomb dropped on Hiroshima|4400 kg|Little Boy|+ 5 (Cold War) ¦ weight = {{cvt¦9700¦lb¦kg}} ¦ length =~=9700 lb
+sumo|sport|the average top sumo wrestler in 1991|150 kg|Sumo|{{convert¦125¦kg}} in 1969 to over {{convert¦150¦kg}} by 1991,
+beehum|animals|the smallest bird on Earth|2.6 g|Bee hummingbird|bird. Females weigh {{convert¦2.6¦g¦oz¦abbr=on}} and
+macbook|tech|the first mobile phone you could buy|790 g|DynaTAC|by the FCC weighed 28 ounces (790 g) and was 10
+f35|power|an AK-47 without its bullets|3.47 kg|AK-47|Without magazine:<br />{{convert¦3.47¦kg¦lb¦abbr=on}}<b
+gold|money|all the gold humans have dug up|201296 tonnes|Gold|of¦2020}}, a total of around 201,296 tonnes of gold|2020 figure
+issw|space|the International Space Station, fully loaded|450000 kg|International Space Station (new)|empty ¦ ≈{{cvt¦450,000¦kg}} with docked
+liver|body|your liver|1.5 kg|Liver|A human liver normally weighs approximately {{convert¦1.5¦kg
+lungs|body|both of your lungs|1.3 kg|Lung|The lungs together weigh approximately 1.3 kilograms
+chick|animals|a chick on the day it hatches|37 g|Chicken|weigh the same, about {{cvt¦37¦g
+penny|money|an American penny|2.5 g|Penny (United States coin)|issued since 1982 weighs 2.5 grams
+goldb|money|a gold bar like the ones in bank vaults|12.4 kg|Gold bar|Good Delivery gold bar weighing {{convert¦12.4¦kg
+bighorse|animals|the biggest horse ever|1524 kg|Horse|peak weight was estimated at {{convert¦1524¦kg
+benchp|sport|the heaviest bench press ever, in a special shirt|635 kg|Bench press|shirt-equipped record of {{convert¦635¦kg
+benchraw|sport|the heaviest bench press ever, with no help|355 kg|Bench press|raw record of {{convert¦355¦kg
+bignug|food|the biggest chicken nugget ever made|23.2 kg|Chicken nugget|largest recorded chicken nugget weighed {{convert¦51.1¦lb~=51.1 lb
+@size How long or tall is…
+*humanp|sex|the average erect human penis|13.12 cm|Human penis size|an average erect length of {{cvt¦13.12¦cm}}, and average
+whalep|sex|a blue whale’s penis|3 m|Blue whale|male blue whale has the largest penis in the animal kingdom, at around {{convert¦3¦m¦ft¦abbr=on}}
+*duckp|sex|the longest duck penis|42.5 cm|Lake duck|had a penis measuring {{convert¦42.5¦cm¦in}}. It also
+tonguel|body|a human tongue|10 cm|Tongue|the oropharynx to the tip is 10 cm. The average
+girtongue|animals|a giraffe’s tongue|45 cm|Giraffe|giraffe's tongue is about {{cvt¦45¦cm}} long. It is
+intest|body|your small intestine|6.5 m|Small intestine|intestine is about {{Convert¦6.5¦m¦abbr=off}} long
+shortest|body|the shortest man ever|54.6 cm|Chandra Bahadur Dangi|¦ height = {{convert¦54.6¦cm¦ftin¦frac=8¦ab
+nails|fashion|the longest thumbnail on a woman|76.4 cm|Lee Redmond|¦bgcolor="#d7e8ff" align=right¦76.4 cm
+*eiffel|building|the Eiffel Tower|330 m|Eiffel Tower|¦ tip = {{convert¦330¦m¦ft¦0¦abbr=on}} ¦
+*pyramidh|building|the Great Pyramid when it was new|146.6 m|Great Pyramid of Giza (new)|¦height=Original: {{convert¦146.6¦m¦ft¦0¦abbr=on}}
+*greatwall|building|the Great Wall of China|21196.18 km|Great Wall of China|¦ year = 1987 }} ¦ size = {{cvt¦21196.18¦km¦mi}} ¦
+*everest|nature|Mount Everest|8848.86 m|Mount Everest|Chinese authorities as {{convert¦8,848.86¦m¦ftin¦frac=2¦abb
+*bluewhale|animals|the longest blue whale measured|29.9 m|Blue whale|confirmed length of {{cvt¦29.9¦–¦30.5¦m}} and
+titanol|animals|the biggest snake that ever lived|12.8 m|Titanoboa|to grow up to {{convert¦12.8¦m¦abbr=on}} or
+tardi|animals|a tardigrade, the animal that survives space|0.5 mm|Tardigrade|are usually about {{cvt¦0.5¦mm¦sigfig=1}} long
+titanicship|transport|the Titanic|269 m|Titanic|52,310 tonnes ¦ length = *{{cvt¦882¦ft¦9¦in¦m¦1¦abbr=on}~=882 ft 9 in
+*n-barbie|play|a Barbie doll|29.2 cm|Barbie|Barbie doll is {{convert¦11.5¦in¦cm}} tall,~=11.5 in
+*oscarh|screen|an Oscar statue|34.3 cm|Academy Awards (new)|metal base, it is {{Convert¦13.5¦in¦cm¦1¦abbr=on}}~=13.5 in
+davidst|art|Michelangelo’s naked statue David|5.17 m|David (Michelangelo)|With a height of {{convert¦5.17¦m¦ftin}}, the
+deathstar|screen|the first Death Star|160 km|Death Star|superlaser ¦ width = {{convert¦160¦km¦abbr=on}} (Death
+*godzilla|screen|Godzilla in the first movie|50 m|Godzilla|in the 1954 Japanese film was 50 m tall. In other
+everestfall|death|the highest fall anyone survived without a parachute|10160 m|Vesna Vulović|without a parachute: {{convert¦10160¦m¦ft
+baum|sport|Felix Baumgartner’s jump from the edge of space|39 km|Felix Baumgartner|skydiving an estimated {{convert¦39¦km¦mi¦abbr=on}},
+moond|space|the trip to the Moon|384399 km|Moon|¦ semimajor = {{val ¦384399 ¦u=km}}{{nbsp
+n-gorilla|sex|a gorilla’s erect penis|4.5 cm|Penis|erect penis is about {{convert¦4.5¦cm¦in¦abbr=on}} in
+tallest|body|the tallest man ever|272 cm|Robert Wadlow|Wadlow's height was {{cvt¦8¦ft¦11.1¦in¦sigfig=3}} while~=8 ft 11.1 in
+trex|animals|the most complete T. rex skeleton|12.3 m|Tyrannosaurus|complete specimen measures {{cvt¦12.3¦-¦12.4¦m}} in
+*napoleon|power|Napoleon|167 cm|Napoleon complex|measures), which equals around 1.67 metres or just under
+azzam|wealth|the longest superyacht|180.6 m|Superyacht|(2013 yacht)¦Azzam, at {{convert¦592.5¦ft¦m¦order=flip}}~=592.5 ft
+*minew|play|a walk from the middle to the edge of a Minecraft world|30000 km|Minecraft (new)|impassable barrier located 30 million blocks away in each
+titansub|death|the way down to the Titanic wreck|3810 m|Wreck of the Titanic|= Depth ¦ data6 = {{convert¦12500¦ft¦fathom~=12500 ft
+issalt|space|the way up to the International Space Station|400 km|International Space Station (new)|at an altitude of about {{cvt¦400¦km}}, between 51.6°
+mariana|nature|the way down to the deepest point in the ocean|10935 m|Challenger Deep|= Earth ¦ max_depth = {{cvt¦10935¦±¦6¦m¦ft¦0}}
+sahara|nature|the tallest tree alive|116.22 m|Hyperion (tree)|sempervirens ¦ height = {{cvt¦116.22¦m¦ft}} (2026) ¦
+n-subway|food|a footlong Subway sandwich|30.5 cm|Subway (restaurant) (new)|in advertisements for its 12-inch sandwiches.~=12 in
+eyeball|body|a human eyeball|24 mm|Human eye|its diameter is typically about {{cvt¦24¦mm
+stache|body|the longest moustache ever|4.29 m|Moustache|The longest moustache measures {{convert¦4.29¦m
+paperpl|play|the farthest throw of a paper plane|98.43 m|Paper plane|threw a paper airplane {{convert¦98.43¦m
+babycroc|animals|a baby crocodile|20 cm|Crocodile|crocodiles start their lives at around {{convert¦20¦cm
+catlen|animals|a cat, without its tail|46 cm|Cat|It averages about {{cvt¦46¦cm
+hairgrow|body|the hair you grow in a month|1 cm|Human hair growth|hair grows about 1 cm per month on average
+nailgrow|body|the fingernail you grow in a month|3.5 mm|Nail (anatomy)|average rate of approx. {{convert¦3.5¦mm
+@speed How fast is…
+sneeze|body|a sneeze|16.2 km/h|Sneeze|sneeze velocity derived was 4.5m/s (about 10mph).~=4.5 m/s
+*cheetah|animals|a cheetah at full speed|104 km/h|Cheetah|capable of running at {{cvt¦93–104¦km/h¦mph¦}}; it has
+falcon|animals|a diving peregrine falcon|389 km/h|Peregrine falcon|at a top speed of {{convert¦389¦km/h¦mi/h¦0¦abbr=on}
+*walk|body|a person walking|5 km/h|Walking|speed at crosswalks is about 5.0 kilometres per
+kang|animals|a kangaroo|50 km/h|Kangaroo (new)|reach speeds of around {{convert¦50¦km/h¦mph¦abbr=on}}
+skydive|sport|a skydiver falling|200 km/h|Parachuting|velocity of about {{convert¦200¦km/h¦mph¦abbr=on}};
+tsunami|nature|a tsunami in the deep ocean|800 km/h|Tsunami|travels at well over {{convert¦800¦km/h¦mph}}, but
+thrust|transport|the fastest car ever|1228 km/h|ThrustSSC|it achieved a speed of {{convert¦1228¦km/h¦mph¦0¦abbr=o
+*sound|science|sound|1236 km/h|Speed of sound|(= {{val¦1126.0¦u=ft/s}} = {{val¦1236¦u=km/h}} =
+issv|space|the International Space Station|28164 km/h|International Space Station (new)|= 51.63° ¦ speed = {{convert¦17,500¦mph¦order=flip¦abbr~=17500 mph
+parker|space|the fastest thing humans ever built|692018 km/h|Parker Solar Probe|to the Sun was {{convert¦430000¦mph¦kph¦abbr=on¦ord~=430000 mph
+earth|space|you, right now, flying around the Sun|107218 km/h|Earth (new)|¦ avg_speed = {{val¦29.7827¦u=km/s}} ¦~=29.7827 km/s
+*boltv|sport|Usain Bolt at his fastest|44.72 km/h|Footspeed|of speed== The record is 44.72 km/h (27.78 mph),
+chiron|transport|a Bugatti Chiron at its fastest|490.484 km/h|Bugatti Chiron|achieved a speed of {{cvt¦490.484¦kph¦mph¦abbr=on}}
+baumv|sport|Felix Baumgartner falling from the edge of space|1357.64 km/h|Felix Baumgartner|estimated top speed of {{convert¦1357.64¦km/h¦mph¦1¦abbr=o
+desertbus|play|the bus in the boring video game Desert Bus|72 km/h|Penn & Teller's Smoke and Mirrors|on. At a top speed of {{convert¦45¦mph¦km/h}} and a~=45 mph
+bullet|power|a bullet from an AK-47|2574 km/h|AK-47|¦ velocity = {{convert¦715¦m/s¦abbr=on}} ¦~=715 m/s
+hurricane|nature|the wind in the worst kind of hurricane|252 km/h|Saffir–Simpson scale|of at least 157 mph (137 kn, 252 km/h). The
+snail|sport|Archie, the record-holding racing snail|0.0097 km/h|Snail racing|a snail named Archie (speed of 0.006 mph). The 2007~=0.006 mph
+usainboat|animals|a sloth climbing|0.24 km/h|Sloth (new)|at an average speed of {{cvt¦4¦m}} per minute but can move at~=4 m/min
+rollercoaster|play|the fastest roller coaster on Earth|250 km/h|Falcons Flight|= 4250 ¦ sigfig_length = 6 ¦ speed_km/h = 250 ¦ sigfig_speed =
+raindrop|nature|a big raindrop falling|28.8 km/h|Drop (liquid)|velocity of approximately 8 m/s. Drops smaller~=8 m/s
+tornadow|nature|the wind in the strongest tornadoes|483 km/h|Tornado (new)|speeds of more than {{convert¦300¦mph¦km/h¦sigfig=2¦ord~=300 mph
+crocrun|animals|the fastest crocodile on land|17 km/h|Crocodile|land speed record for a crocodile is {{convert¦17¦km/h
+grizzly|animals|a grizzly bear running|48 km/h|Grizzly bear|reliably recorded at Yellowstone is {{cvt¦48¦km/h
+lionrun|animals|a lion at full speed|74.1 km/h|Lion|running at a top speed of {{cvt¦74.1¦km/h
+elerun|animals|an elephant at full speed|25 km/h|Elephant|can reach a top speed of {{convert¦25¦km/h
+@pages the exact version of each page that was read
+2020 Summer Olympics|1389500652
+2022 FIFA World Cup final|1388111039
+2024 Summer Olympics|1391483712
+2026 FIFA World Cup|1391102607
+ATM|1392682715
+Abortion|1391733681
+Abortion law|1390362891
+Academy Awards|1392622734
+Agriculture|1391458829
+Air conditioning|1392336333
+Airbnb|1390485776
+Airline|1388625797
+Airplane|1390303567
+Amazon Prime|1392615713
+Amazon rainforest|1390585779
+Android (operating system)|1392152848
+Animal testing|1392688309
+Antarctica|1391602206
+App Store (Apple)|1391263270
+Apple Inc.|1392771532
+Association football|1389067222
+Astronaut|1391481638
+Atheism|1388582329
+Bali|1392030187
+Bamboo|1390101490
+Bangkok|1392216529
+Bat|1392763604
+Bee|1385869661
+Beetle|1392010602
+Bible|1391734715
+Bic Cristal|1389731498
+Bicycle-sharing system|1388843567
+Birkin bag|1390330290
+Bitcoin|1391263927
+Blackpink|1392223588
+Blood donation|1391772202
+Bob Marley|1392213735
+Boeing 737|1392650873
+Boeing 747|1392049230
+Breastfeeding|1390114037
+Business jet|1384583647
+Caesarean section|1391451703
+Candy Crush Saga|1388587396
+Cannibalism|1383675250
+Car|1391264416
+Cat|1392603044
+Cattle|1392768247
+Cell (biology)|1392587839
+Champagne|1392020385
+ChatGPT|1392748487
+Chewing gum|1391264864
+Chicken|1390277493
+Childbirth|1391960417
+Chinese characters|1386170335
+Cigarette|1392559455
+Clash of Clans|1388215888
+Climate change|1391401593
+Coca-Cola|1392760887
+Cocaine|1392641309
+Cockroach|1390760623
+Coffee|1392147729
+Color blindness|1391466213
+Contact lens|1385901312
+Coral|1391823181
+Counterfeit consumer good|1391919358
+Cousin marriage|1392537159
+Credit card|1390998982
+Crocs|1390482869
+Cruise ship|1389890834
+Cryptocurrency|1392651365
+Data center|1392159428
+Deepfake|1391436082
+Deforestation|1390585946
+Denim|1388401794
+Diaper|1390967906
+Dinosaur|1391132332
+Disneyland|1389137958
+Dog|1391485245
+Dogecoin|1387634476
+Doomscrolling|1392654165
+Doritos|1389100607
+Dream|1390253474
+Duck|1384920100
+Duolingo|1391288139
+Earth|1392514723
+Earthquake|1391300961
+Electric car|1392510869
+Electric light|1391463752
+Electronic cigarette|1391453780
+Elon Musk|1392765735
+Email spam|1386299411
+Emoji|1391720626
+Emperor penguin|1391702559
+Energy drink|1389737770
+Escape room|1388265629
+Ever Given|1373511495
+Everydays: the First 5000 Days|1308182085
+Extreme poverty|1390301771
+Eye color|1389578648
+FIFA (video game series)|1387398140
+FIFA World Cup Trophy|1392381832
+Farmer|1387444887
+Fast fashion|1392653398
+Fifty Shades of Grey|1387840598
+Flappy Bird|1390644447
+Flatulence|1391144663
+Food delivery|1386422929
+Football player|1389252523
+Forbes list of the world's highest-paid athletes|1392240921
+Forbidden City|1392476252
+Fortnite Battle Royale|1392249393
+Friends|1392421893
+Frozen (2013 film)|1392547841
+GPT-4|1392343058
+Gambling|1392127530
+Game Boy|1390387982
+Game of Thrones|1391202897
+Gmail|1388534697
+Go (game)|1391980824
+GoFundMe|1391676803
+Goat|1387275493
+Google|1391268231
+Google Chrome|1390778374
+Google Search|1392526027
+Grand Bazaar, Istanbul|1362117203
+Grand Theft Auto VI|1392779460
+Great Pyramid of Giza|1392670139
+Grindr|1390819968
+Gucci|1391167587
+Gun ownership|1387397145
+H&M|1390497635
+Hair|1387689862
+Hair loss|1385669999
+Hajj|1392415207
+Handedness|1388632864
+Hangover|1392323760
+Happy Birthday to You|1392713625
+Haribo|1392438016
+Harvard University|1389574589
+Hearing loss|1390823036
+Homelessness|1392413471
+Honey bee|1392722362
+Horse|1387623215
+Horse racing|1391016410
+Hot dog|1390695854
+Human|1392776241
+Human Genome Project|1390643028
+Human body|1391120223
+Human brain|1389690436
+Human feces|1363654150
+Human genome|1391754503
+Human skeleton|1382934825
+IKEA Billy|1388539124
+IPhone|1392223666
+Icon of the Seas|1387043342
+In vitro fertilisation|1392671008
+Influencer|1391730396
+Influencer marketing|1391630419
+Insects as food|1389130496
+Instagram|1392548599
+Instant noodles|1392628762
+International Space Station|1392135363
+Island|1387692037
+James Bond|1390089423
+James Webb Space Telescope|1390692397
+Jenga|1392270262
+Joker (2019 film)|1392672645
+Judaism|1391758522
+KFC|1390388289
+KPop Demon Hunters|1391994279
+Kangaroo|1391347664
+Kinder Surprise|1388103405
+KitKat|1392239221
+Lactose intolerance|1391510316
+Language|1389915125
+Large Hadron Collider|1392727954
+Las Vegas Strip|1389725095
+League of Legends|1390316689
+Leaning Tower of Pisa|1384372588
+Lego|1392030302
+Level of support for evolution|1388595513
+Library of Congress|1392654102
+Lightning|1391270428
+Lightning strike|1391201271
+List of animals by number of neurons|1391426475
+List of best-selling books|1391733481
+List of countries by number of billionaires|1379654892
+List of highest-grossing films|1392750909
+List of languages by total number of speakers|1388352436
+List of most expensive paintings|1391784816
+List of most popular social platforms|1386640978
+Lost luggage|1388060248
+Lottery|1387981506
+Louvre|1392722967
+Major religious groups|1390897655
+Manhattan Project|1391406466
+Marriage|1390111401
+McDonald's|1392026217
+Meat|1389538601
+Mensa International|1391154467
+Meteorite|1391420483
+Migraine|1392663931
+Milk|1392201501
+Minecraft|1391271613
+Mobile phone|1392645682
+Mona Lisa|1391794247
+Monopoly (game)|1392756914
+Moon landing|1392658830
+Moon rock|1389669613
+Moss|1387425847
+Motorcycle|1392414906
+Mount Vesuvius|1389311957
+MrBeast|1392351581
+Mukbang|1390313269
+Muscle|1390717687
+Museum of Broken Relationships|1388129198
+Mushroom|1391875979
+Music of the Spheres World Tour|1392647139
+Myopia|1389999859
+Netflix|1392712495
+Never Gonna Give You Up|1390567208
+Newspaper|1392348849
+Niagara Falls|1392307298
+Nintendo DS|1392746722
+Nintendo Switch 2|1390672218
+Nose picking|1389053790
+Notre-Dame de Paris|1392221637
+Nuclear weapons testing|1381118097
+Nutella|1392148211
+Nvidia|1392337675
+Obesity|1392700792
+Oktoberfest|1385860604
+One Piece|1390029644
+Online dating|1391272482
+OnlyFans|1391899625
+Open defecation|1392692835
+Orangutan|1392664230
+Oreo|1392166741
+Overfishing|1391398151
+Pablo Picasso|1391119034
+Paranormal Activity|1390395208
+Parasite (2019 film)|1388956396
+Parrot|1389638272
+Pencil|1392735599
+Pet|1391331178
+Pet food|1390249092
+Petra|1391548249
+Phonograph record|1392593469
+Pig|1390651636
+Piracy|1392428438
+Plastic pollution|1392035486
+Play-Doh|1391664907
+PlayStation 2|1390046683
+PlayStation 5|1391629018
+Pokémon|1391715353
+Pokémon Go|1392719849
+Pokémon Trading Card Game|1391740526
+Pornhub|1392371755
+Pornography|1392548309
+Potato|1392462280
+Pregnancy|1391021123
+Prostitution|1392094251
+Puma (brand)|1390436746
+Ransomware|1392098065
+Red Bull|1391251710
+Red blood cell|1380241183
+Religion|1388372760
+Rio Carnival|1391681178
+Road|1390142464
+Roblox|1390778212
+Rolex|1390415802
+Roller coaster|1391552442
+Romance scam|1392649568
+Rubik's Cube|1390991142
+Saliva|1391672082
+Salmon|1390659840
+Same-sex marriage|1390258438
+Santa Claus|1392756832
+Sex toy|1388603535
+Shibuya Crossing|1390896225
+Shinjuku Station|1392298425
+Shipping container|1375293233
+Shoe|1383563629
+Shoplifting|1392502736
+Shrimp|1391199717
+Signal (software)|1392336269
+Skateboarding|1389897515
+Skibidi Toilet|1392242920
+Sloth|1389570207
+Smartphone|1391982306
+Snake|1389950316
+Snapchat|1389467784
+Sneakers|1392656439
+Social media use by Donald Trump|1390678080
+Sock|1376736436
+Sora (text-to-video model)|1392513821
+Space tourism|1390204264
+Speed dating|1390204581
+Spider|1389897693
+Spotify|1391590065
+Squid Game|1392763896
+Stanley (drinkware company)|1391126201
+Star Wars|1391194482
+Starbucks|1392240326
+Starlink|1392685556
+Steam (service)|1391166009
+Steel|1390769447
+Street food|1391713700
+Subway (restaurant)|1390390278
+Suez Canal|1391507466
+Super Bowl commercials|1391741054
+Tamagotchi|1387957160
+Tampon|1392273095
+Taylor Swift|1392292350
+Tennis ball|1391708062
+Tequila|1372454846
+Termite|1392711559
+Tesla, Inc.|1391710760
+Tetris|1386321529
+The Beatles|1392584433
+The Lion King|1392556026
+The Lord of the Rings|1392269235
+Thriller (album)|1392687768
+Ticketmaster|1390423332
+Times Square|1391860009
+Tinder (app)|1391276045
+Tire|1392140757
+Titanic (1997 film)|1392560300
+Toblerone|1387651311
+Toilet paper|1392193706
+Tomorrowland (festival)|1392214779
+Tornado|1391956000
+Tourism|1391635174
+Toyota Corolla|1392237145
+Tree|1390401056
+Tumblr|1391994246
+Tutankhamun|1391762005
+Twilight (novel series)|1388438780
+Uber|1392657095
+Unidentified flying object|1389842775
+United Nations|1392438265
+Video game|1392425292
+Virus|1389978822
+Walt Disney World|1392293792
+Women in government|1392628101
+Wordle|1392608465
+World Heritage Site|1390860120
+World Series of Poker|1392585503
+YKK|1390400129
+Yellowstone National Park|1391414961
+YouTube|1392746309
+Sexual intercourse|1390483959
+Orgasm|1392125937
+Urination|1386503592
+CAPTCHA|1386327687
+Plastic bag|1385296616
+Anglo-Zanzibar War|1392743966
+Hundred Years' War|1392668319
+Hiccup|1392080574
+Pregnancy (mammals)|1390439463
+Jeanne Calment|1391080671
+Greenland shark|1392633686
+Longest tennis match records|1380276722
+David Blaine|1388564213
+Randy Gardner sleep deprivation experiment|1392799225
+Cremation|1392466244
+Shrek|1392685131
+Bee Movie|1388936665
+Oppenheimer (film)|1391449913
+Bohemian Rhapsody|1392131957
+4′33″|1390104613
+As Slow as Possible|1386376915
+Alex Honnold|1392076901
+Beer mile|1378467879
+The Kiss (1896 film)|1369324701
+Elizabeth II|1390322126
+Bernie Madoff|1389618208
+Sam Bankman-Fried|1392702779
+Will Smith–Chris Rock slapping incident|1392510338
+Liz Truss|1388893384
+2025 Louvre heist|1391031487
+Usain Bolt|1391590102
+Lofi Girl|1388226435
+Ludwig Ahgren|1392642908
+Hollow Knight: Silksong|1392726174
+Twitch Plays Pokémon|1390468502
+Eve Online|1390264943
+Britney Spears|1392824878
+Poon Lim|1381177705
+Juliane Koepcke|1385848418
+Tham Luang cave rescue|1391982366
+2010 Copiapó mining accident|1390156339
+The Eras Tour|1392469417
+Sildenafil|1390699404
+Zoom (software)|1391160611
+Charlie Bit My Finger|1388964328
+Mayfly|1388905011
+TikTok|1392075794
+Terry Wallis|1373215789
+Hiroo Onoda|1391158653
+Bed bug|1391606632
+Sunlight|1386024524
+Concord (video game)|1392754102
+Kris Humphries|1387159887
+2021 Suez Canal obstruction|1391402883
+Shower|1379910332
+Pope John Paul I|1392001616
+Super Mario Bros.|1387097818
+Plutonium|1389728231
+Testicle|1390807832
+Blue whale|1392663898
+Tongue|1392657803
+Jon Brower Minnoch|1387512687
+Giraffe|1389112097
+Formula One car|1391643104
+Statue of Liberty|1392614019
+Watermelon|1385318453
+Komodo dragon|1388106998
+Coconut|1392240999
+Hubble Space Telescope|1392461383
+Food loss and waste|1390082458
+Harambe|1387401983
+Cullinan Diamond|1379337466
+Hafþór Júlíus Björnsson|1389190180
+Shaquille O'Neal|1392777367
+Capybara|1387274661
+Kiwi (bird)|1390292389
+Orca|1392545212
+Infant|1392570118
+Human body weight|1382047097
+Tsar Bomba|1389732359
+Little Boy|1392392481
+Laika|1384602357
+Moai|1391118310
+Sumo|1392766487
+Artist's Shit|1375394141
+Bee hummingbird|1392220201
+Hippopotamus|1392586698
+Hammer throw|1390434290
+Guillotine|1391414457
+Goliath frog|1388099156
+DynaTAC|1391700791
+AK-47|1390582906
+Colossal squid|1390245056
+Gold|1390615706
+Human penis size|1392101898
+Lake duck|1348650525
+Small intestine|1387527267
+Eucestoda|1383586301
+Chandra Bahadur Dangi|1391724314
+Lee Redmond|1388355647
+Foot binding|1392537322
+Burj Khalifa|1388464673
+Eiffel Tower|1392556899
+Great Wall of China|1392165127
+Mount Everest|1392692180
+Tour de France|1388123900
+Marathon|1392031972
+Penalty kick (association football)|1390636704
+Olympic-size swimming pool|1347174103
+Titanoboa|1390818040
+Tardigrade|1390857444
+Titanic|1392802597
+Airbus A380|1390348651
+Barbie|1391868014
+David (Michelangelo)|1391902826
+Christ the Redeemer (statue)|1392618407
+Statue of Unity|1387757932
+Death Star|1391801943
+Godzilla|1392748229
+Vesna Vulović|1392482859
+Felix Baumgartner|1392288383
+Moon|1392798574
+Penis|1390465896
+Robert Wadlow|1389880674
+Tyrannosaurus|1392837789
+Napoleon complex|1390194827
+Superyacht|1391877232
+Wreck of the Titanic|1391448883
+Challenger Deep|1391653775
+Hyperion (tree)|1383326233
+Sneeze|1387333409
+Cheetah|1392612616
+Peregrine falcon|1392294443
+Walking|1389228341
+Greyhound|1392661761
+Black mamba|1389052393
+Humpback whale|1392638966
+Parachuting|1381658384
+Tsunami|1390430881
+ThrustSSC|1392077552
+Speed of sound|1392486279
+Shinkansen|1392141324
+Parker Solar Probe|1389748616
+Footspeed|1388591248
+Fastest recorded tennis serves|1388146578
+Badminton|1387994215
+Bugatti Chiron|1382983269
+Mantis shrimp|1392683749
+Odontomachus|1346998265
+Nerve conduction velocity|1370306640
+Ostrich|1390000908
+Penn & Teller's Smoke and Mirrors|1391041829
+Saffir–Simpson scale|1391129590
+Snail racing|1391088118
+Concorde|1392592216
+Formula One|1391908992
+Falcons Flight|1389689358
+Drop (liquid)|1392822943
+Bonnie Blue|1390798492
+Wilt Chamberlain|1392557621
+Ismail Ibn Sharif|1390178934
+Solomon|1388312580
+Clitoris|1391228601
+Homosexual behavior in animals|1387842842
+Combined oral contraceptive pill|1390210774
+Genital herpes|1378968370
+Acne|1384813390
+Tooth decay|1392587682
+Playboy|1392801767
+Hinge (app)|1389527496
+Ashley Madison|1390239063
+Replika|1388598185
+Homicide|1386538503
+Shark attack|1392554294
+Mosquito|1388213418
+Drowning|1390643353
+Chick culling|1391008504
+Fur farming|1390222865
+Scientology|1391617887
+Vatican City|1392080571
+Jedi census phenomenon|1388421281
+The Satanic Temple|1391417339
+Refugee|1389488031
+Capital punishment|1392098886
+Joey Chestnut|1389867430
+Roy Sullivan|1391779794
+Emu War|1386571001
+Blinking|1389999568
+Human sexual activity|1387799369
+R/place|1383189434
+Storm Area 51|1390512599
+Let Me Solo Her|1389570873
+YouTube Rewind 2018: Everyone Controls Rewind|1388885666
+Star Wars Battlefront II (2017 video game)|1392689584
+R/wallstreetbets|1386207563
+The Button (Reddit)|1386208233
+Kai Cenat|1392022492
+My Immortal (fan fiction)|1388390643
+Archive of Our Own|1392056704
+Pumpkin spice latte|1389709416
+Nicotine pouch|1392551407
+Sephora|1390464545
+Streisand effect|1391275451
+Anthrocon|1392214226
+San Diego Comic-Con|1392805838
+Letterboxd|1391696208
+Goodreads|1392656847
+Crunchyroll|1392723384
+BeReal|1391894334
+Vine (service)|1392575591
+Myspace|1392746150
+Club Penguin|1392818345
+Life360|1389887027
+IShowSpeed|1392088198
+Jake Paul vs. Mike Tyson|1392153234
+Rap God|1391910353
+Beyoncé|1392666917
+The Simpsons|1392603183
+Squishmallows|1391947930
+Hot Wheels|1392068372
+AirPods|1392737813
+The Sims|1389337655
+Among Us|1392262476
+Steal a Brainrot|1392839596
+World of Warcraft|1392458436
+Domino's|1391727230
+Burger King|1392030640
+Taco Bell|1392168403
+Apple Store|1392280169
+IKEA|1392230013
+Indomie|1387589329
+Plastic bottle|1389659062
+Heinz Tomato Ketchup|1387056315
+Amazon (company)|1392589249
+Burning Man|1390188905
+Glastonbury Festival|1392541165
+List of states with nuclear weapons|1391422581
+Uncontacted peoples|1392328782
+American bison|1392691118
+Rats in New York City|1388372089
+Monaco|1392753212
+Tuvalu|1392782467
+Space debris|1392123538
+Volkswagen Beetle|1392175785
+Ferrari|1392420087
+Lamborghini|1392682223
+Depression (mood)|1392628468
+Smoking|1392559556
+Titin|1388549494
+Quran|1392834903
+Meatball|1391560372
+Chopsticks|1391316404
+Kiss|1389974086
+Heart|1392354788
+List of most-followed TikTok accounts|1391871154
+Blessing ceremony of the Unification Church|1388585321
+Imelda Marcos|1389090128
+Met Gala|1392540760
+Contract killing|1390507477
+Pablo Escobar|1392759474
+Cats (2019 film)|1386955929
+The Emoji Movie|1389780205
+Morbius (film)|1382055852
+A Minecraft Movie|1392300472
+Sharknado|1392239347
+Labubu|1390692981
+Skims|1390987477
+Jeff Bezos|1391269569
+MacKenzie Scott|1391942803
+X (social network)|1391276988
+Neopets|1392818383
+Theranos|1392125543
+Floyd Mayweather Jr. vs. Conor McGregor|1387888086
+Mia Khalifa|1392550010
+Shein|1390984233
+Saffron|1392554213
+Genshin Impact|1392460730
+Grand Theft Auto V|1392521331
+Star Citizen|1392131117
+Drunk Elephant|1390997877
+Terra (blockchain)|1390064121
+Comedian (artwork)|1392753279
+Love Is in the Bin|1362876691
+Balloon Dog|1376729818
+Doge (meme)|1388669803
+Disaster Girl|1391901669
+Nyan Cat|1392206056
+Bored Ape|1389989750
+Charlie Sheen|1392355963
+Hugh Hefner|1391718195
+Kanye West|1392604708
+Adidas Yeezy|1392309379
+Furry fandom|1391932537
+Halloween|1391593800
+Surrogacy|1390590514
+Airline meal|1392683845
+Sphere (venue)|1392744024
+Military budget|1371354414
+Isabella Stewart Gardner Museum theft|1392372169
+Osama bin Laden|1392746704
+Coachella|1390829912
+Ice Bucket Challenge|1391249533
+Wedding|1391276768
+Quibi|1390719455
+Celsius Holdings|1391040745
+Kopi luwak|1391555190
+Rare Beauty|1390979084
+Pregnancy (new)|1391021123
+Titanic (1997 film) (new)|1392560300
+International Space Station (new)|1392822878
+Sloth (new)|1389570207
+Tomorrowland (festival) (new)|1392214779
+Mona Lisa (new)|1391794247
+Great Pyramid of Giza (new)|1392670139
+Tinder (app) (new)|1391276045
+Plastic pollution (new)|1392035486
+Human feces (new)|1363654150
+FIFA World Cup Trophy (new)|1392381832
+Academy Awards (new)|1392622734
+Niagara Falls (new)|1392307298
+Icon of the Seas (new)|1387043342
+Minecraft (new)|1391271613
+Subway (restaurant) (new)|1390390278
+Kangaroo (new)|1391347664
+Earth (new)|1392794855
+Tornado (new)|1391956000
+Prostitution (new)|1392094251
+Grindr (new)|1390819968
+Elon Musk (new)|1392838358
+Fortnite Battle Royale (new)|1392249393
+MrBeast (new)|1392351581
+Pokémon (new)|1391715353
+Antarctica (new)|1391602206
+Cocaine (new)|1392641309
+Hair loss (new)|1385669999
+Candy Crush Saga (new)|1388587396
+Pornography (new)|1392548309
+Lego (new)|1392812408
+Shark tooth|1391024396
+Shark|1392634849
+Lifeboats of the Titanic|1392746620
+Housefly|1388382407
+Crocodile|1391182467
+Octopus|1392643354
+Tattoo|1391981828
+Umbrella|1391209165
+Hot dog (new)|1392830669
+Toothbrush|1392138960
+Elevator|1392355711
+Engagement ring|1391550121
+Tooth fairy|1392618082
+IPhone (1st generation)|1389728284
+Coca-Cola formula|1392654155
+Potato chips|1389420725
+Chocolate|1390883309
+Lingerie|1389288078
+Cosmetics|1388010938
+Valentine's Day|1388084553
+Wealth of Donald Trump|1392868121
+President of the United States|1392347949
+Harry Potter|1392569681
+Home Alone|1392901635
+Finding Nemo|1392419036
+Ice cream|1390807828
+Yawn|1387244013
+Sleep|1391768194
+Hand washing|1390888577
+Taste bud|1390853824
+Commuting|1384608601
+Solar eclipse|1392485222
+Pluto|1391273064
+Jupiter|1392275269
+Mars|1392803379
+Arctica islandica|1390639895
+Boxing|1390591859
+The Lord of the Rings (film series)|1392861347
+Avengers: Endgame|1392558966
+United States one-dollar bill|1392204845
+Liver|1390355956
+Lung|1384668034
+Penny (United States coin)|1392512474
+Piano|1391677303
+African bush elephant|1391128713
+Gold bar|1389845858
+Honey|1388886009
+Human eye|1389962469
+Moustache|1390796322
+Paper plane|1385099754
+Baguette|1392647658
+Human hair growth|1382451519
+Nail (anatomy)|1385827399
+Grizzly bear|1389422734
+Lion|1391909302
+Elephant|1390351498
+Moon landing conspiracy theories|1389666121
+Discord|1392248737
+Telegram (software)|1391558687
+Rockstar Games|1390412220
+Valve Corporation|1391429161
+OpenAI|1392738959
+Wikimedia Foundation|1392807128
+Body piercing|1391679636
+Earring|1384979255
+Pull-up|1381924723
+Push-up|1392716491
+Chicken nugget|1388316221
+BookTok|1392652025
+ASMR|1388906394
+Podcast|1392104776
+The Joe Rogan Experience|1391543673
+Wattpad|1392742254
+Demon Slayer: Kimetsu no Yaiba|1391711868
+Attack on Titan|1392165153
+Death Note|1389257697
+Diary of a Wimpy Kid|1391551095
+Percy Jackson & the Olympians|1391446314
+Yu-Gi-Oh! Trading Card Game|1392522016
+Fridays for Future|1391101610
+Attention deficit hyperactivity disorder|1392642031
+Anxiety disorder|1392652551
+The Backrooms|1392570861
+Belle Delphine|1391941877
+Drake (musician)|1391968415
+Old Town Road|1390867030
+All I Want for Christmas Is You|1392878069
+K-pop|1387398259
+YouTube (new)|1392794840
+WhatsApp|1392223718
+Dota 2|1390564702
+Beats (brand)|1390826213
+Kylie Cosmetics|1391066606
+Hailey Bieber|1392757799
+Sneaker collecting|1384418242
+Kim Kardashian|1392395346
+Kendall Jenner|1390365602
+Justin Bieber|1392909016
+Paris Hilton|1391738203
+The Office (American TV series)|1391194826
+Snow White (2025 film)|1392650492
+The Room|1392453626
+Minions (film)|1392058273
+SpongeBob SquarePants|1392551204
+Euphoria (American TV series)|1392661687
+Anime|1392708725
+Hollywood Sign|1390621621
+Conor McGregor|1392115495
+Mike Tyson|1391717412
+Ultimate Fighting Championship|1391745048
+Lionel Messi|1391741001
+Juul|1391613016
+Meta Platforms|1392741865
+The Coca-Cola Company|1392618240
+Avocado toast|1387450190
+Plank (exercise)|1348549215
+Homework|1389948614
+Sleep deprivation|1390725510
+Student debt|1387120265
+Bench press|1386680865

@@ -1,0 +1,287 @@
+# Changes to cards, used every time data.js is made.  -key key key = taken out.  key|new text = said better.
+# Taken out: festivals and town events
+-octmugs octlost oktov oktob kenfyre fyrefraud woodtick woodmed woodppl burnc burnm coach17 glasto tomorrl tomatf tomatn bullrun cheeser streakn
+# games and toys that not everybody knows
+-operg puttyd puttys easybr easyb etch lawnd viewm trivs trivia catan cluedo gijoe gijoeid cabbag gpkm eter1 rockbd starcit concordc concord dotahat ti10 diabim goldeb hotcofm atarisold atarib bafflb pachim pinban desertb desertbus actionb actionh actiond actionl magicy magicc clawtw donkeygw goosegm ddrt sonicl legotreet legotree treesfs airfs arcjp tickle tickletop ausahoop dominous marbles bowlers mitbj
+# places, firms and people that not everybody knows
+-vegass caesarr chucke costco craigs collyer centrap halifx halifi donner marcosm turkm mswat palacea bayp falkt falkd trianw triang purdue pintof radiumg comet gitmob asbest jailus baseba catsl hawk madoffm madoff sbf theranos ftxhole quibi juicero1 limewire equifm equif redransom shkref shkrep kidney lking liz lizpay pingp taylord hopemail zsa zsaf annawon annan jenna jennan lovel deepthroat sheenh sheenfo sheen clintj stormyf successr myspaceloss hefall hefmom hefraise sexspacr virgb wiltp bobbittm etpup cleo scarlett waterw roomc interv brokes brokebud sharons mashad seinfin seinno rdjmil rotkb slowposs flightr lolita kinsey ronj joyw jeopep washlot nightcr flyep storm40 subathon truss crisprj
+# money: every card says price, cost, or who got it
+ps3p|the price of the bigger PlayStation 3 when it came out
+ps1p|the price of the first PlayStation when it came out in the US
+ps5us|the price of a PlayStation 5 when it came out
+xbox1|the price of the first Xbox when it came out
+iphone1|the price of the first iPhone when it came out
+kinec|the price of the Xbox Kinect camera when it came out
+glass|the price of Google Glass when it came out
+segw|the price of a Segway when it came out
+gmeshare|the price of one GameStop share at the top of the Reddit frenzy
+messish|the price of the shirts Messi wore at the 2022 World Cup
+doghouse|the cost of the house Paris Hilton built for her dogs
+subseat|the price of one seat on the sub that never came back from the Titanic
+homealone|what the family’s flights to Paris in Home Alone would cost today
+slippers|the price of Dorothy’s ruby slippers from The Wizard of Oz
+thrilljack|the price of Michael Jackson’s red Thriller jacket at auction
+strad|the price of the most expensive violin ever sold at auction
+elvisgt|the price of Elvis’s first real guitar
+cobaincard|the price of Kurt Cobain’s unwashed old cardigan at auction
+wutang|the price of the only copy of a secret Wu-Tang Clan album
+smb114|the price of a never-opened Super Mario Bros. at auction
+atomkit|the price of a 1950 kids’ toy that came with real uranium
+sexdoll|the price of a good silicone sex doll, at the cheap end
+vinyld|the price of a cheap blow-up doll, at most
+cryo|the price of freezing your whole body after death
+cryolow|the cheapest price for freezing a dead body
+gardner|the value of the art stolen from one Boston museum in 81 minutes
+ebayl|the price of a broken laser pointer, the first thing ever sold on eBay
+oscarp|the price of a ticket to the first Oscars ceremony
+tampprice|the price of a box of tampons
+hawkd|what the Hawk Tuah meme coin was worth after it crashed
+hawkm|what the Hawk Tuah Girl’s merch sold for after she went viral
+ringus|the price of the average American engagement ring
+wedus|the cost of the average US wedding
+birthus|the cost of having a baby in the US, on average
+birthcs|the cost of having a baby by C-section in the US
+vasrev|the cost of undoing a vasectomy in the US
+ivfc|the cost of one round of IVF in the US
+bezhou|the price of Jeff Bezos’s Los Angeles house
+bezyac|the price of Jeff Bezos’s yacht
+sweeh|the price of the house Sydney Sweeney bought herself at 23
+bathw|the price of a jar of Belle Delphine’s used bath water
+bieberhair|the price of a lock of Justin Bieber’s hair on eBay
+subpad|the price of the game controller that steered the lost Titanic sub
+loganrent|one month’s rent for Logan Paul’s mansion
+civet|the price of a kilo of coffee beans that a wild cat pooped out
+gotlast|the cost of one episode of Game of Thrones’ last season
+southpm|the cost of one episode of South Park in the early days
+mjcoffin|the price of the coffin model Michael Jackson was buried in, at most
+jetpep|the price of the fighter jet Pepsi joked you could win with points
+hollys|the cost of building the first Hollywood Sign in 1923
+win95|the cost of the marketing for Windows 95
+pongtv|the price of the TV inside the very first Pong machine
+nakedbk|the fine for riding a bike naked in one US city
+suezday|the value of the goods held up each day a ship blocked the Suez Canal
+stormy|the hush money Donald Trump’s lawyer paid Stormy Daniels
+swiftbonus|the bonuses Taylor Swift gave her tour crew
+twhack|what a teen’s bitcoin scam made from hacked celebrity Twitter accounts
+kasparov|what the world chess champion got for losing to a computer in 1997
+etspiel|what the director of E.T. earned from it in one day
+archie|what one gambler turned a $10,000 loan into before losing it all
+rpsw|the prize for winning the US rock paper scissors championship
+virga|the highest bid someone claimed to get for their virginity
+rpsart|the price of a painting whose auction was decided by rock paper scissors
+# time: every card says what is being timed
+titaniclong|watching the movie Titanic
+shrek|watching the movie Shrek
+beemovie|watching the whole Bee Movie
+endgamer|watching the movie Avengers: Endgame
+exorc|watching the movie The Exorcist
+blairfilm|watching the movie The Blair Witch Project
+lotrlong|watching all three Lord of the Rings movies in a row
+charlie|watching the YouTube video “Charlie bit my finger”
+zoo19|watching the first YouTube video ever
+thrillvid|watching Michael Jackson’s Thriller video
+bohem|listening to Bohemian Rhapsody
+stairway|listening to Stairway to Heaven
+alltoow|listening to the short version of Taylor Swift’s “All Too Well”
+blueyl|watching one episode of Bluey
+flylen|watching the Breaking Bad episode where Walter just chases a fly
+paintdry|watching the movie that only shows paint drying
+vine6|watching one Vine
+harlems|watching a normal Harlem Shake video
+heyjude|the part of Hey Jude where the Beatles just sing “na na na”
+liveaidt|the charity concert Live Aid, from first song to last
+eraslen|one night of Taylor Swift’s Eras Tour, from first song to last
+sexlast|having sex, on average
+orgasm|a woman’s orgasm, on average
+pee|one pee, for almost any big mammal
+plasticbag|the time a plastic bag gets used before it’s thrown away
+poonlim|a sailor surviving alone on a raft in the Atlantic
+juliane|a 17-year-old alone in the jungle after falling out of a plane
+onoda|a Japanese soldier refusing to believe World War II was over
+queen|Queen Elizabeth II being queen
+silent|a famous song that is nothing but silence
+kiss|the first kiss ever shown in a movie
+yoda|Yoda’s whole life
+omeglelife|the time the chat site Omegle existed
+mario|finishing Super Mario Bros. as fast as anyone ever has
+beermile|running a mile and drinking 4 beers, world record
+cuberec|solving a Rubik’s Cube, world record
+planko|holding a plank, world record
+marriage86|the longest marriage ever, from wedding to death
+hen|the life of the oldest chicken ever
+adxc|a prisoner’s time alone in the cell per day at America’s toughest prison
+bobbitt|surgeons sewing a man’s cut-off penis back on
+bf2vader|the playtime it took to unlock Darth Vader in a Star Wars game
+oscar1|the first Oscars ceremony, from start to finish
+laikaw|Laika, the dog the Soviets sent into space to die
+hangov|a really bad hangover
+blaine|magician David Blaine holding his breath underwater
+awake|a 17-year-old staying awake as long as he could in 1964
+doomsd|the time left to midnight on the 2026 Doomsday Clock
+pointn|the way to land from the loneliest spot in the ocean
+louvrejob|the whole 2025 Louvre robbery
+# length: every card says height, length, width or distance
+humanp|the length of the average erect human penis
+flacc|the length of the average soft human penis
+whalep|the length of a blue whale’s penis
+duckp|the length of the longest duck penis
+n-gorilla|the length of a gorilla’s erect penis
+penism|the length of the biggest penis in Iceland’s penis museum
+penisms|the length of the smallest penis in Iceland’s penis museum
+tonguel|the length of a human tongue
+girtongue|the length of a giraffe’s tongue
+intest|the length of your small intestine
+shortest|the height of the shortest man ever
+tallest|the height of the tallest man ever
+nails|the length of the longest thumbnail on a woman
+eiffel|the height of the Eiffel Tower
+pyramidh|the height of the Great Pyramid when it was new
+greatwall|the length of the Great Wall of China
+everest|the height of Mount Everest
+bluewhale|the length of the longest blue whale measured
+titanol|the length of the biggest snake that ever lived
+tardi|the length of a tardigrade, the tiny animal that survives space
+titanicship|the length of the Titanic
+n-barbie|the height of a Barbie doll
+oscarh|the height of an Oscar statue
+davidst|the height of Michelangelo’s naked statue David
+deathstar|the width of the first Death Star
+godzilla|the height of Godzilla in the first movie
+everestfall|the highest fall anyone survived without a parachute
+moond|the distance to the Moon
+trex|the length of the most complete T. rex skeleton
+napoleon|the height of Napoleon
+azzam|the length of the longest superyacht
+minew|the distance from the middle to the edge of a Minecraft world
+titansub|the depth of the Titanic wreck
+issalt|the height the International Space Station flies at
+mariana|the depth of the deepest point in the ocean
+sahara|the height of the tallest tree alive
+n-subway|the length of a footlong Subway sandwich
+eyeball|the width of a human eyeball
+stache|the length of the longest moustache ever
+babycroc|the length of a baby crocodile
+catlen|the length of a cat, without its tail
+charizh|the height of the Pokémon Charizard
+snorh|the height of the Pokémon Snorlax
+snorlax|the Pokémon Snorlax
+pikaw|the Pokémon Pikachu
+charizw|the Pokémon Charizard
+evergiven|the length of the ship that got stuck in the Suez Canal
+hollyw|the height of one letter of the Hollywood Sign
+jptrexl|the length of the T. rex robot in Jurassic Park
+mariojump|the height of Super Mario’s jump, if he was real
+dianad|the length of the train on Princess Diana’s wedding dress
+guilh|the height of a guillotine
+chapot|the length of the tunnel El Chapo escaped prison through
+dartd|the distance you throw darts from
+corset|the smallest waist ever in a corset, all the way around
+ps5h|the height of the first PlayStation 5
+breastw|the width of a small-to-medium breast
+bbhead|the width of a baby’s head on its way out
+echpen|the length of an echidna’s four-headed penis
+anglrm|the length of a male anglerfish, who spends his life stuck to his mate
+clitg|the length of the part of a clitoris you can see
+heels|the height of the tallest shoes women wore in 1430
+guineaw|the length of the worm that slowly crawls out through your skin
+bubble|the width of a big bubble in bubble wrap
+berlwl|the length of the wall around West Berlin
+magicwl|the length of a Magic Wand vibrator
+usmexb|the length of the border between the US and Mexico
+streetv|the roads and paths Google Street View had photographed by 2017, end to end
+polew|the thickness of a stripper pole
+baum|the height of Felix Baumgartner’s jump from the edge of space
+manneken|the height of Brussels’ famous statue of a peeing boy
+legoman|the height of a LEGO figure
+chewie|the height of Chewbacca
+hairgrow|the length your hair grows in a month
+nailgrow|the length your fingernails grow in a month
+demons|the width of the plutonium ball that killed two scientists by accident
+demonc|the plutonium ball that killed two scientists by accident
+molassh|the height of the wave of syrup that flooded Boston in 1919
+neural|the width of the Neuralink chip in someone’s skull
+atlasr|the height of the robot Atlas from Boston Dynamics
+crabs|the distance a crab louse can walk across your body
+mcup|the length of a normal menstrual cup
+bungeeh|the height of the highest bungee jump, from a helicopter
+ejacd|the farthest distance semen flies, says a famous sex lab
+reichelt|the height a tailor jumped from to test his parachute suit, and died
+# numbers
+tunick|naked people in one giant group photo in Mexico City
+jonest|people who died in the Jonestown cult’s mass suicide
+taipan|grown men one bite from the deadliest snake could kill
+# Plain words: no "at most", "at least", "may", "reportedly", "by one estimate". The card states it, the number is the best one there is.
+-gaydeath
+gbbat|a Game Boy running on four batteries
+labor|active labor for a first-time mom
+pushb|pushing out a first baby
+tortw|the heaviest giant tortoise
+shroom|a magic mushroom trip
+cokeh|a high from snorting cocaine
+vinyld|the price of a cheap blow-up doll
+cannab|people who used cannabis in 2013
+crusadek|children who walked off on the “Children’s Crusade”
+drownt|a person who can’t swim staying above water
+mjcoffin|the price of the coffin model Michael Jackson was buried in
+tiantro|soldiers China sent to stop the Tiananmen protests
+snakeb|people bitten by a snake in a year
+snaked|people killed by snakebites in a year
+slavev|Africans who died on slave ships on the way to the Americas
+sacost|the cost of making GTA San Andreas
+rocketl|the cost of making Rocket League
+edible|the wait before a weed edible hits
+wwone|people killed in World War I
+mhsearch|what the search for lost flight MH370 cost
+goldfish|a goldfish’s memory
+hirod|people killed right away or soon after by the Nagasaki bomb
+spermn|sperm in one normal ejaculation
+tequag|making the oldest kind of tequila
+unit731|people killed in experiments inside Japan’s Unit 731
+gacy|people the “killer clown” John Wayne Gacy murdered
+warterr|people killed directly in the US wars after 9/11
+stalinp|people executed in Stalin’s Great Purge
+berlkill|people killed trying to cross the Berlin Wall
+kkkm|members of the Ku Klux Klan in the 1920s
+chinaex|people executed in China in a year
+sbowlv|Americans watching the Super Bowl at any moment
+polpot|people killed in Cambodia under Pol Pot
+nkcamp|people in North Korea’s prison camps
+mailbr|women who offered themselves as mail-order brides in 2002
+amink|people killed under dictator Idi Amin
+iraqciv|civilians killed in the Iraq War
+violinf|people lining the road for the funeral of the Titanic’s violinist
+holodo|Ukrainians killed by the famine under Stalin
+maofam|people killed by China’s famine under Mao
+rwanda|people killed in the Rwandan genocide
+nixonf|people watching Nixon talk about Watergate on TV
+doomsb|the cost of making Avengers: Doomsday
+lolchamp|unlocking one League of Legends hero for free
+attract|the time it takes to feel attracted to a stranger
+coviddead|people killed by COVID-19
+slavnow|people living as slaves today
+chapokill|people drug lord El Chapo is blamed for killing
+tampons|tampons one person uses in a lifetime
+muskids|children Elon Musk has
+britsongs|what Britney Spears sold her songs for
+rickpay|what Rick Astley got from YouTube for the Rickroll
+snowden|secret files Edward Snowden copied
+jengar|layers in the tallest Jenga tower ever
+kidsm|children one Russian woman had in the 1700s
+gkhan|men alive who come from Genghis Khan
+winct|building one haunted US mansion, without a break
+guilr|a cut-off head still moving its lips and eyes
+headaw|the time a cut-off head stays awake
+parist|what Paris Hilton got over her sex tape
+airpmon|what Spielberg’s studio paid the man living in an airport for his story
+teenspv|the cost of Nirvana’s “Smells Like Teen Spirit” video
+nappen|what a collector paid for Napoleon’s penis
+virga|the highest bid for a student’s virginity
+hitman|the price of a hired killer
+zodiack|people the Zodiac Killer killed
+oddsocks|socks one person loses in a lifetime
+upball|balloons it’d take to lift the house in Up
+cubak|times the US tried to kill Fidel Castro
+emuk|emus Australia killed in the Emu War
+ejacd|the farthest distance semen flies
+# Movies & Music: things a normal teenager has not heard of, and dull ones
+-phantoms beygram swiftgr wutang wutangban barney crazyfrog carries babygrey monrhine monrdress munchk holochr exfine pampay baywatch nakaf hotha boyhood mjroyal beatads nevermind teenspv wonderw jaggerk jaggerw greaseb eyesw magicm maxcars passion stairway boratm blairfilm psychob lecter liveaid liveaidt groundhog prettyw bridgc strad apiem apieb euphv alltoow

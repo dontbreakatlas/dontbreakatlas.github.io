@@ -1,0 +1,3 @@
+#getapp{width:100%;height:60px;font:15px/1 Arcade,monospace;color:#ffe9b0;text-shadow:0 3px #120a12;border:solid #0000;border-width:0;border-image:url(img/btn.png) 6 fill/18px stretch;margin-top:8px}
+#getapp:hover{filter:brightness(1.12)}#getapp:active{transform:translateY(3px)}
+#legal{margin-top:22px}#legal a{color:inherit;text-underline-offset:3px;display:inline-block;padding:10px 0}

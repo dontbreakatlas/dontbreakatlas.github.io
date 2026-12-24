@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Don’t Break Atlas</title>
+<meta name="claude:search" content="Don’t Break Atlas is a daily guessing game drawn like an 80s retro video game, in square pixels: an old gold balance scale stands on a marble altar in a great temple hall under a single beam of light. Two unrelated things sit on its pans and the player moves a slider to guess how many times bigger one is. After each guess the view pulls back from the hall to the temple, the mountain, the world and Atlas, who carries it all; every miss cracks him and makes him lean until he breaks. A perfect guess lifts letters out of a line on the altar to spell SPOT ON. New questions every day; a trivia game like Wordle or higher-or-lower.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#5a3312">
+<meta name="description" content="Two random things. One scale. Guess the ratio before Atlas breaks.">
+<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABSElEQVR42mNkIBEIcQn9xyf/7ts7RlLMY2IYYMBIqo/f3qhgYGBgYKi+44Oi7sKVRwwMDAwMJyqiSAqRAQ8BFmJ9DAciIRD6zg8Un8PAtWUaKHytqBv/8YXI4EsDsBDAFdcwkPcphSSLtKJuDPIQgPk8Y8sRvBpgcT5Prokkiy4de8HAwMDAEDHlA0pIDL5cQCufD95ygFDco+dzdJD0qA6FDwshXD5fkSMATQsM/wd3GkD3Oa64RxfH5fOyVwVoIg2DtC4gFOekpnZ0n787c2iQ1oawsj2JoY6q+RyXzwdvXQCrz9HzNzooeJKFVx4W9+g+/3Jv3xCtC2Dg2blbEB8yQHzYJTaBpDgfvG1CWJzA2nAWHdh9TghsO/YNqzh63A/eVjEMwNr3cmENJPl83QcbrD4fPj0j9BDBlc+HTM+IkVQNw653DACSaqZPIslQGwAAAABJRU5ErkJggg==">
+<link rel="preload" href="fonts/pixel.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/arcade.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="zoom">
+<canvas id="sky" aria-hidden="true"></canvas>
+<main id="game">
+  <header>
+    <button type="button" id="pause" aria-label="Menu" aria-haspopup="dialog"><i></i><i></i></button>
+    <p id="tilt"><span>Atlas’s strength: <b id="deg">100%</b></span><i id="meter"></i></p>
+    <b id="count"></b>
+  </header>
+  <div id="view">
+    <p id="ask"></p>
+    <p id="who"></p>
+    <div id="stage">
+      <div id="scale">
+        <i id="sign" aria-hidden="true"></i>
+        <div class="weight" id="A"><p class="name"></p><button type="button" class="value"></button></div>
+        <div class="weight" id="B"><p class="name"></p><button type="button" class="value"></button></div>
+      </div>
+    </div>
+    <div id="ctl">
+      <div id="row"><b id="nA">1</b><b id="nB">1</b></div>
+      <div id="rail"><i id="fill"></i><i id="mid"></i><b id="you" hidden>you</b><b id="knob"></b></div>
+      <p id="ends"><span>1000×</span><span>same</span><span>1000×</span></p>
+      <input id="slider" type="range" min="-300" max="300" step="any" value="0" aria-label="Your guess">
+      <div id="grab"></div>
+    </div>
+    <p id="note"></p>
+    <p id="src"></p>
+    <div id="result" hidden><h2 id="verdict"></h2><p id="tally"></p><p id="key"></p><p id="means"></p><p id="fate"></p></div>
+  </div>
+  <button type="button" id="lock">Lock in</button>
+  <button type="button" id="side" hidden></button>
+  <button type="button" id="again" hidden>Change mode</button>
+  <blockquote id="quote">The <s>s</s>un <s>p</s><s>o</s>urs i<s>t</s>s g<s>o</s>ld eve<s>n</s>ly.</blockquote>
+</main>
+</div>
+<h1 id="title"><span>Don’t break</span> <b>Atlas</b></h1>
+<p id="shout" aria-hidden="true"></p>
+<div id="modes" role="group" aria-label="Choose your mode" hidden></div>
+<button type="button" id="tune" aria-label="Music"></button>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div id="air" aria-hidden="true"></div>
+<div id="menu" role="dialog" aria-modal="true" aria-label="Menu" hidden>
+  <div id="panel">
+    <button type="button" id="resume">Continue</button>
+    <button type="button" id="anew">Restart</button>
+    <button type="button" id="restart">Change mode</button>
+    <h2>Difficulty</h2><div class="seg" id="level" role="group" aria-label="Difficulty"></div>
+    <h2>Questions</h2><div class="seg" id="howmany" role="group" aria-label="How many questions"></div>
+    <p class="small">A new length starts a new game.</p>
+    <h2>Adult questions</h2><div class="seg" id="adult" role="group" aria-label="Adult questions"></div>
+    <h2>Music</h2><div class="seg" id="music" role="group" aria-label="Music"></div>
+    <h2>Sound effects</h2><div class="seg" id="sound" role="group" aria-label="Sound effects"></div>
+    <h2>Real numbers after each guess</h2><div class="seg" id="answers" role="group" aria-label="Real numbers after each guess"></div>
+    <h2>How Atlas breaks</h2>
+    <p class="small">Atlas starts with 100% strength. Every miss costs him some: the further off you are, the more he cracks and leans, and he never gets it back. In a longer game each miss costs less. At 0% he breaks, even with questions left. A spot on costs nothing.</p>
+  </div>
+</div>
+<p id="say" class="sr" aria-live="polite"></p>
+<noscript>Atlas needs JavaScript.</noscript>
+<script src="data.js"></script>
+<script src="logic.js"></script>
+<script src="fx.js"></script>
+<script src="music.js"></script>
+<script src="pics.js"></script>
+<script src="scene.js"></script>
+<script src="jabs.js"></script>
+<script src="game.js"></script>
+<script src="sounds.js" async></script>
+<script src="music-start.js" async></script>
+<script src="music-rest.js" async></script>
+</body>
+</html>
