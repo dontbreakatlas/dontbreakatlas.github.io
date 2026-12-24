@@ -23,6 +23,7 @@ html = once(html, '<link rel="stylesheet" href="style.css">', `<link rel="styles
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Atlas">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="google-site-verification" content="KDkYhUBHRTgcs214-Zc98npEtgJhmLru44bdUKcJXx0">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Don’t Break Atlas">
 <meta property="og:description" content="${about}">
