@@ -1,8 +1,9 @@
-# New questions every 3 weeks, only when something has gone super viral
+# New questions once a month, only when something has gone super viral
 
 1. `node tools/trends.js` (behind a proxy: `NODE_USE_ENV_PROXY=1 node tools/trends.js`).
+   It can take up to ten minutes when Wikipedia is slow: run it in the background.
    If it says NOTHING VIRAL, stop. Change nothing.
-2. Go through the list. Keep only things most teenagers have heard about in the last 3 weeks and that will still make sense in a year. If a normal teenager would ask “who is that?”, leave it out, however many people read about it. If none is left, stop. Change nothing.
+2. Go through the list. Keep only things most teenagers have heard about in the last month and that will still make sense in a year. If a normal teenager would ask “who is that?”, leave it out, however many people read about it. If none is left, stop. Change nothing.
 3. Write 3 to 8 cards for each thing kept, 25 at most in all, in `new.txt` (the format is at the top of `tools/add-cards.js`).
 4. `node tools/add-cards.js new.txt` and read the words it prints around every number. The number must mean exactly what the card says, not just appear there. Fix or drop the rest.
 5. `node tools/add-cards.js new.txt --write`, then `node game/test.js` and `node tools/build.js`. If anything fails, undo and stop.
