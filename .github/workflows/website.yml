@@ -1,0 +1,33 @@
+# Tests the game, builds the website and puts it online after every change on main. If a test fails, the old version stays online.
+name: Website
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  website:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.put.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node game/test.js
+      - run: node tools/build.js
+        env:
+          SITE_URL: https://dontbreakatlas-cloud.github.io/dont-break-atlas/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - id: put
+        uses: actions/deploy-pages@v4
