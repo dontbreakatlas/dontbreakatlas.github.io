@@ -25,7 +25,7 @@ jobs:
       - run: node game/test.js
       - run: node tools/build.js
         env:
-          SITE_URL: https://dontbreakatlas-cloud.github.io/dont-break-atlas/
+          SITE_URL: https://dontbreakatlas.github.io/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
