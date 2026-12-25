@@ -21,7 +21,7 @@ html = once(html, '<link rel="stylesheet" href="style.css">', `<link rel="styles
 <link rel="icon" href="icons/96.png" sizes="96x96" type="image/png">
 <link rel="apple-touch-icon" href="icons/180.png">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Atlas">
+<meta name="apple-mobile-web-app-title" content="Don’t Break Atlas">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="google-site-verification" content="KDkYhUBHRTgcs214-Zc98npEtgJhmLru44bdUKcJXx0">
 <meta property="og:type" content="website">
