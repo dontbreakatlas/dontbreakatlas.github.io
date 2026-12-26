@@ -26876,6 +26876,511 @@
    "src": "Wikipedia: Generation Alpha",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1387608887",
    "extra": true
+  },
+  {
+   "key": "mjfuneral",
+   "kind": "money",
+   "topic": "death",
+   "easy": true,
+   "name": "the cost of Michael Jackson’s funeral",
+   "value": 1000000,
+   "fact": "The cost of Michael Jackson’s funeral: $1 million",
+   "src": "Wikipedia: Death of Michael Jackson",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388466572",
+   "modes": [
+    "show",
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "mjguests",
+   "kind": "money",
+   "topic": "death",
+   "easy": true,
+   "name": "the invitations to Michael Jackson’s funeral",
+   "value": 11716,
+   "fact": "The invitations to Michael Jackson’s funeral: $11,716",
+   "src": "Wikipedia: Death of Michael Jackson",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388466572",
+   "modes": [
+    "show",
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "kimtape",
+   "kind": "money",
+   "topic": "sex",
+   "easy": true,
+   "name": "what Farrah from Teen Mom got for selling her sex tape",
+   "value": 1500000,
+   "fact": "What Farrah from Teen Mom got for selling her sex tape: $1.5 million",
+   "src": "Wikipedia: Celebrity sex tape",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388588183",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "fondapb",
+   "kind": "money",
+   "topic": "sex",
+   "easy": true,
+   "name": "what Jane Fonda sued Playboy for over nudes she never agreed to",
+   "value": 17500000,
+   "fact": "What Jane Fonda sued Playboy for over nudes she never agreed to: $17.5 million",
+   "src": "Wikipedia: Playboy",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388413310",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "metascam",
+   "kind": "count",
+   "topic": "crime",
+   "easy": true,
+   "name": "scam ads Facebook and Instagram showed people per day",
+   "value": 15000000000,
+   "fact": "Scam ads Facebook and Instagram showed people per day: 15 billion",
+   "src": "Wikipedia: Meta Platforms",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388619213",
+   "modes": [
+    "net"
+   ],
+   "extra": true
+  },
+  {
+   "key": "mormon",
+   "kind": "money",
+   "topic": "faith",
+   "easy": true,
+   "name": "money the Mormon church had put aside in 2020",
+   "value": 100000000000,
+   "fact": "Money the Mormon church had put aside in 2020: $100 billion",
+   "src": "Wikipedia: The Church of Jesus Christ of Latter-day Saints",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388836338",
+   "extra": true
+  },
+  {
+   "key": "fewgood",
+   "kind": "money",
+   "topic": "screen",
+   "easy": true,
+   "name": "what Jack Nicholson got per day for “You can’t handle the truth!”",
+   "value": 500000,
+   "fact": "What Jack Nicholson got per day for “You can’t handle the truth!”: $500,000",
+   "src": "Wikipedia: A Few Good Men",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388357039",
+   "extra": true
+  },
+  {
+   "key": "cokename",
+   "kind": "money",
+   "topic": "food",
+   "easy": true,
+   "name": "what a grieving mom was offered for the name Coca-Cola, one story says",
+   "value": 300,
+   "fact": "What a grieving mom was offered for the name Coca-Cola, one story says: $300",
+   "src": "Wikipedia: Coca-Cola",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393334006",
+   "extra": true
+  },
+  {
+   "key": "gorillap",
+   "kind": "money",
+   "topic": "animals",
+   "easy": true,
+   "name": "a permit to see wild gorillas in Rwanda",
+   "value": 1500,
+   "fact": "A permit to see wild gorillas in Rwanda: $1,500",
+   "src": "Wikipedia: Rwanda",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388858596",
+   "extra": true
+  },
+  {
+   "key": "mcdbuy",
+   "kind": "money",
+   "topic": "food",
+   "easy": true,
+   "name": "what the McDonald brothers got for McDonald’s",
+   "value": 2700000,
+   "fact": "What the McDonald brothers got for McDonald’s: $2.7 million",
+   "src": "Wikipedia: McDonald's",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393283986",
+   "extra": true
+  },
+  {
+   "key": "revdress",
+   "kind": "time",
+   "topic": "fashion",
+   "easy": true,
+   "name": "sewing Princess Diana’s revenge dress by hand",
+   "value": 216000,
+   "fact": "Sewing Princess Diana’s revenge dress by hand: 60 h",
+   "src": "Wikipedia: Revenge dress",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383664562",
+   "extra": true
+  },
+  {
+   "key": "dresstw",
+   "kind": "count",
+   "topic": "online",
+   "easy": true,
+   "name": "tweets in one day about the blue and black, or white and gold, dress",
+   "value": 4400000,
+   "fact": "Tweets in one day about the blue and black, or white and gold, dress: 4.4 million",
+   "src": "Wikipedia: The dress",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388644059",
+   "extra": true
+  },
+  {
+   "key": "halsex",
+   "kind": "count",
+   "topic": "sex",
+   "easy": true,
+   "name": "times per week Malcolm in the Middle’s parents have sex",
+   "value": 14,
+   "fact": "Times per week Malcolm in the Middle’s parents have sex: 14",
+   "src": "Wikipedia: Malcolm in the Middle",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388619921",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "kurud",
+   "kind": "count",
+   "topic": "death",
+   "easy": true,
+   "name": "people who died per year from a disease you get by eating brains",
+   "value": 200,
+   "fact": "People who died per year from a disease you get by eating brains: 200",
+   "src": "Wikipedia: Kuru (disease)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389049525",
+   "modes": [],
+   "extra": true
+  },
+  {
+   "key": "horseslp",
+   "kind": "time",
+   "topic": "sleep",
+   "easy": true,
+   "name": "a horse’s sleep per day",
+   "value": 10440,
+   "fact": "A horse’s sleep per day: 2.9 h",
+   "src": "Wikipedia: Horse",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387623215",
+   "extra": true
+  },
+  {
+   "key": "jwpreach",
+   "kind": "time",
+   "topic": "faith",
+   "easy": true,
+   "name": "preaching a regular Jehovah’s Witness pioneer does per month",
+   "value": 180000,
+   "fact": "Preaching a regular Jehovah’s Witness pioneer does per month: 50 h",
+   "src": "Wikipedia: Jehovah's Witnesses",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392653218",
+   "extra": true
+  },
+  {
+   "key": "ermeyell",
+   "kind": "time",
+   "topic": "screen",
+   "easy": true,
+   "name": "the drill sergeant in Full Metal Jacket yelling at the actors per day",
+   "value": 36000,
+   "fact": "The drill sergeant in Full Metal Jacket yelling at the actors per day: 10 h",
+   "src": "Wikipedia: Full Metal Jacket",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388467022",
+   "extra": true
+  },
+  {
+   "key": "voysig",
+   "kind": "time",
+   "topic": "space",
+   "easy": true,
+   "name": "a message from Voyager 1 getting to Earth",
+   "value": 86400,
+   "fact": "A message from Voyager 1 getting to Earth: 24 h",
+   "src": "Wikipedia: Voyager 1",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393184817",
+   "extra": true
+  },
+  {
+   "key": "plutolt",
+   "kind": "time",
+   "topic": "space",
+   "easy": true,
+   "name": "sunlight getting to Pluto",
+   "value": 19800,
+   "fact": "Sunlight getting to Pluto: 5.5 h",
+   "src": "Wikipedia: Pluto",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391273064",
+   "extra": true
+  },
+  {
+   "key": "nutty",
+   "kind": "count",
+   "topic": "travel",
+   "easy": true,
+   "name": "people per year who crawled into Nutty Putty Cave before it was closed",
+   "value": 5000,
+   "fact": "People per year who crawled into Nutty Putty Cave before it was closed: 5,000",
+   "src": "Wikipedia: Nutty Putty Cave",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388958406",
+   "extra": true
+  },
+  {
+   "key": "rickviews",
+   "kind": "count",
+   "topic": "music",
+   "easy": true,
+   "name": "views on Never Gonna Give You Up",
+   "value": 1700000000,
+   "fact": "Views on Never Gonna Give You Up: 1.7 billion",
+   "src": "Wikipedia: Never Gonna Give You Up",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388122184",
+   "modes": [
+    "net",
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "ricklikes",
+   "kind": "count",
+   "topic": "music",
+   "easy": true,
+   "name": "likes on Never Gonna Give You Up",
+   "value": 18000000,
+   "fact": "Likes on Never Gonna Give You Up: 18 million",
+   "src": "Wikipedia: Never Gonna Give You Up",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388122184",
+   "modes": [
+    "net",
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "laosbomb",
+   "kind": "count",
+   "topic": "death",
+   "easy": true,
+   "name": "people killed or hurt by old bombs in Laos per year",
+   "value": 50,
+   "fact": "People killed or hurt by old bombs in Laos per year: 50",
+   "src": "Wikipedia: Laos",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388897150",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "mackiecal",
+   "kind": "count",
+   "topic": "food",
+   "easy": true,
+   "name": "calories per day Anthony Mackie ate to become Captain America",
+   "value": 11000,
+   "fact": "Calories per day Anthony Mackie ate to become Captain America: 11,000",
+   "src": "Wikipedia: Sam Wilson (Marvel Cinematic Universe)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388755567",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "roulette",
+   "kind": "count",
+   "topic": "death",
+   "easy": true,
+   "name": "people who died playing Russian roulette after The Deer Hunter",
+   "value": 25,
+   "fact": "People who died playing Russian roulette after The Deer Hunter: 25",
+   "src": "Wikipedia: The Deer Hunter",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388636236",
+   "modes": [
+    "show",
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "bhutking",
+   "kind": "time",
+   "topic": "power",
+   "easy": true,
+   "name": "how long Bhutan kept it secret that its ruler had died",
+   "value": 1704110400,
+   "fact": "How long Bhutan kept it secret that its ruler had died: 54 years",
+   "src": "Wikipedia: Bhutan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389017599",
+   "extra": true
+  },
+  {
+   "key": "trackmeat",
+   "kind": "money",
+   "topic": "food",
+   "easy": true,
+   "name": "a whole raccoon at a meat market in old San Francisco",
+   "value": 3,
+   "fact": "A whole raccoon at a meat market in old San Francisco: $3",
+   "src": "Wikipedia: Raccoon",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387277206",
+   "extra": true
+  },
+  {
+   "key": "sidjail",
+   "kind": "time",
+   "topic": "crime",
+   "easy": true,
+   "name": "Sid Vicious in jail for smashing a beer mug in a man’s face",
+   "value": 4665600,
+   "fact": "Sid Vicious in jail for smashing a beer mug in a man’s face: 54 days",
+   "src": "Wikipedia: Sex Pistols",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388783656",
+   "modes": [
+    "show",
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "f22one",
+   "kind": "money",
+   "topic": "power",
+   "easy": true,
+   "name": "one F-22 fighter jet, with everything it cost to invent it",
+   "value": 360000000,
+   "fact": "One F-22 fighter jet, with everything it cost to invent it: $360 million",
+   "src": "Wikipedia: Lockheed Martin F-22 Raptor",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388597005",
+   "extra": true
+  },
+  {
+   "key": "dinofight",
+   "kind": "time",
+   "topic": "science",
+   "easy": true,
+   "name": "two dinosaur hunters fighting each other until one of them died",
+   "value": 946728000,
+   "fact": "Two dinosaur hunters fighting each other until one of them died: 30 years",
+   "src": "Wikipedia: Dinosaur",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388947668",
+   "extra": true
+  },
+  {
+   "key": "sgtpep",
+   "kind": "time",
+   "topic": "music",
+   "easy": true,
+   "name": "the Beatles in the studio for the Sgt. Pepper album",
+   "value": 2520000,
+   "fact": "The Beatles in the studio for the Sgt. Pepper album: 700 h",
+   "src": "Wikipedia: Sgt. Pepper's Lonely Hearts Club Band",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388642479",
+   "extra": true
+  },
+  {
+   "key": "ojtroph",
+   "kind": "money",
+   "topic": "sport",
+   "easy": true,
+   "name": "O. J. Simpson’s football trophy, sold to pay the victims’ families",
+   "value": 230000,
+   "fact": "O. J. Simpson’s football trophy, sold to pay the victims’ families: $230,000",
+   "src": "Wikipedia: Heisman Trophy",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389007919",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "measlnow",
+   "kind": "count",
+   "topic": "health",
+   "easy": true,
+   "name": "people who die from measles in a year",
+   "value": 95000,
+   "fact": "People who die from measles in a year: 95,000",
+   "src": "Wikipedia: Measles",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388770329",
+   "extra": true
+  },
+  {
+   "key": "maduro",
+   "kind": "time",
+   "topic": "power",
+   "easy": true,
+   "name": "phone time Venezuela’s ex-president gets in US jail per month",
+   "value": 18000,
+   "fact": "Phone time Venezuela’s ex-president gets in US jail per month: 300 min",
+   "src": "Wikipedia: 2026 United States intervention in Venezuela",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388713889",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "arndjet",
+   "kind": "money",
+   "topic": "screen",
+   "easy": true,
+   "name": "the private jet Arnold Schwarzenegger got as pay for Terminator 2",
+   "value": 12750000,
+   "fact": "The private jet Arnold Schwarzenegger got as pay for Terminator 2: $12.8 million",
+   "src": "Wikipedia: Terminator 2: Judgment Day",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387999615",
+   "extra": true
+  },
+  {
+   "key": "doraltrp",
+   "kind": "money",
+   "topic": "money",
+   "easy": true,
+   "name": "what Donald Trump put into his Miami golf resort",
+   "value": 379000000,
+   "fact": "What Donald Trump put into his Miami golf resort: $379 million",
+   "src": "Wikipedia: Trump National Doral Miami",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383574871",
+   "extra": true
+  },
+  {
+   "key": "doralw",
+   "kind": "money",
+   "topic": "money",
+   "easy": true,
+   "name": "what Donald Trump’s Miami golf resort was really worth after he fixed it up",
+   "value": 297000000,
+   "fact": "What Donald Trump’s Miami golf resort was really worth after he fixed it up: $297 million",
+   "src": "Wikipedia: Trump National Doral Miami",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383574871",
+   "extra": true
+  },
+  {
+   "key": "ugandah",
+   "kind": "time",
+   "topic": "home",
+   "easy": true,
+   "name": "housework a woman in Uganda does per day",
+   "value": 32400,
+   "fact": "Housework a woman in Uganda does per day: 9 h",
+   "src": "Wikipedia: Uganda",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388996822",
+   "extra": true
   }
  ]
 }
