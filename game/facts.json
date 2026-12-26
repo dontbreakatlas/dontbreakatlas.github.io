@@ -22089,6 +22089,353 @@
     "adult"
    ],
    "extra": true
+  },
+  {
+   "key": "ashleymu",
+   "kind": "count",
+   "topic": "love",
+   "easy": true,
+   "name": "people who have signed up for the cheating site Ashley Madison",
+   "value": 60000000,
+   "fact": "People who have signed up for the cheating site Ashley Madison: 60 million",
+   "src": "Wikipedia: Ashley Madison",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390239063",
+   "extra": true
+  },
+  {
+   "key": "durovk",
+   "kind": "count",
+   "topic": "body",
+   "easy": true,
+   "name": "kids the founder of Telegram has",
+   "value": 100,
+   "fact": "Kids the founder of Telegram has: 100",
+   "src": "Wikipedia: Pavel Durov",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390539896",
+   "modes": [
+    "net"
+   ],
+   "extra": true
+  },
+  {
+   "key": "cannon12",
+   "kind": "count",
+   "topic": "life",
+   "easy": true,
+   "name": "kids Nick Cannon has",
+   "value": 12,
+   "fact": "Kids Nick Cannon has: 12",
+   "src": "Wikipedia: Nick Cannon",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392818809",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "britneyc",
+   "kind": "time",
+   "topic": "rights",
+   "easy": true,
+   "name": "a judge letting Britney Spears’ dad control her life",
+   "value": 410248800,
+   "fact": "A judge letting Britney Spears’ dad control her life: 13 years",
+   "src": "Wikipedia: Britney Spears conservatorship case",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392809531",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "britneydad",
+   "kind": "money",
+   "topic": "money",
+   "easy": true,
+   "name": "what Britney Spears’ dad got per month for controlling her life",
+   "value": 16000,
+   "fact": "What Britney Spears’ dad got per month for controlling her life: $16,000",
+   "src": "Wikipedia: Britney Spears conservatorship case",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392809531",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "swiftreq",
+   "kind": "count",
+   "topic": "online",
+   "easy": true,
+   "name": "requests that crashed Ticketmaster when Taylor Swift tickets went on sale",
+   "value": 3500000000,
+   "fact": "Requests that crashed Ticketmaster when Taylor Swift tickets went on sale: 3.5 billion",
+   "src": "Wikipedia: Taylor Swift–Ticketmaster controversy",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390303667",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "swifttix",
+   "kind": "count",
+   "topic": "music",
+   "easy": true,
+   "name": "Taylor Swift tickets sold in one day while the site was crashing",
+   "value": 2400000,
+   "fact": "Taylor Swift tickets sold in one day while the site was crashing: 2.4 million",
+   "src": "Wikipedia: Taylor Swift–Ticketmaster controversy",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390303667",
+   "extra": true
+  },
+  {
+   "key": "itaewonw",
+   "kind": "size",
+   "topic": "death",
+   "easy": true,
+   "name": "the width of the alley in Seoul where 159 people were crushed on Halloween",
+   "value": 3.2,
+   "fact": "The width of the alley in Seoul where 159 people were crushed on Halloween: 3.2 m",
+   "src": "Wikipedia: Seoul Halloween crowd crush",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390318400",
+   "extra": true
+  },
+  {
+   "key": "itaewon",
+   "kind": "count",
+   "topic": "death",
+   "easy": true,
+   "name": "people crushed to death in Seoul on Halloween night in 2022",
+   "value": 159,
+   "fact": "People crushed to death in Seoul on Halloween night in 2022: 159",
+   "src": "Wikipedia: Seoul Halloween crowd crush",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390318400",
+   "extra": true
+  },
+  {
+   "key": "minacrush",
+   "kind": "count",
+   "topic": "death",
+   "easy": true,
+   "name": "people crushed to death on the pilgrimage to Mecca in 2015",
+   "value": 2411,
+   "fact": "People crushed to death on the pilgrimage to Mecca in 2015: 2,411",
+   "src": "Wikipedia: 2015 Mina crowd crush",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388467560",
+   "extra": true
+  },
+  {
+   "key": "cncomment",
+   "kind": "count",
+   "topic": "power",
+   "easy": true,
+   "name": "fake comments China’s government writes online in a year",
+   "value": 448000000,
+   "fact": "Fake comments China’s government writes online in a year: 448 million",
+   "src": "Wikipedia: 50 Cent Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390466726",
+   "modes": [
+    "net"
+   ],
+   "extra": true
+  },
+  {
+   "key": "cncams",
+   "kind": "count",
+   "topic": "power",
+   "easy": true,
+   "name": "cameras watching people in China",
+   "value": 700000000,
+   "fact": "Cameras watching people in China: 700 million",
+   "src": "Wikipedia: Mass surveillance in China",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387358219",
+   "modes": [
+    "net"
+   ],
+   "extra": true
+  },
+  {
+   "key": "niemann",
+   "kind": "money",
+   "topic": "play",
+   "easy": true,
+   "name": "what a chess player sued Magnus Carlsen for after being called a cheater",
+   "value": 100000000,
+   "fact": "What a chess player sued Magnus Carlsen for after being called a cheater: $100 million",
+   "src": "Wikipedia: Carlsen–Niemann controversy",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391265061",
+   "extra": true
+  },
+  {
+   "key": "diaper450",
+   "kind": "time",
+   "topic": "nature",
+   "easy": true,
+   "name": "one used diaper sitting in nature before it’s gone",
+   "value": 14200920000,
+   "fact": "One used diaper sitting in nature before it’s gone: 450 years",
+   "src": "Wikipedia: Plastic pollution",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393246186",
+   "extra": true
+  },
+  {
+   "key": "bottle400",
+   "kind": "time",
+   "topic": "nature",
+   "easy": true,
+   "name": "a plastic six-pack ring sitting in the sea before it’s gone",
+   "value": 12623040000,
+   "fact": "A plastic six-pack ring sitting in the sea before it’s gone: 400 years",
+   "src": "Wikipedia: Plastic pollution",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393246186",
+   "extra": true
+  },
+  {
+   "key": "garbagen",
+   "kind": "count",
+   "topic": "nature",
+   "easy": true,
+   "name": "pieces of plastic in the Great Pacific Garbage Patch",
+   "value": 1800000000000,
+   "fact": "Pieces of plastic in the Great Pacific Garbage Patch: 1.8 trillion",
+   "src": "Wikipedia: Great Pacific Garbage Patch",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390415779",
+   "extra": true
+  },
+  {
+   "key": "satansh",
+   "kind": "money",
+   "topic": "fashion",
+   "easy": true,
+   "name": "Lil Nas X’s “Satan Shoes” with a drop of real blood, per pair",
+   "value": 1018,
+   "fact": "Lil Nas X’s “Satan Shoes” with a drop of real blood, per pair: $1,018",
+   "src": "Wikipedia: Satan Shoes",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1377130425",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "satanshn",
+   "kind": "count",
+   "topic": "fashion",
+   "name": "pairs of Lil Nas X’s “Satan Shoes” with real blood ever made",
+   "value": 666,
+   "fact": "Pairs of Lil Nas X’s “Satan Shoes” with real blood ever made: 666",
+   "src": "Wikipedia: Satan Shoes",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1377130425",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "sneezefly",
+   "kind": "size",
+   "topic": "gross",
+   "easy": true,
+   "name": "how far a sneeze can fly",
+   "value": 8,
+   "fact": "How far a sneeze can fly: 8 m",
+   "src": "Wikipedia: Sneeze",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387333409",
+   "extra": true
+  },
+  {
+   "key": "karoshi110",
+   "kind": "time",
+   "topic": "death",
+   "easy": true,
+   "name": "the work week of a Japanese snack factory worker before it killed him",
+   "value": 396000,
+   "fact": "The work week of a Japanese snack factory worker before it killed him: 110 h",
+   "src": "Wikipedia: Karoshi",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392968509",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "jwheaven",
+   "kind": "count",
+   "topic": "faith",
+   "easy": true,
+   "name": "people who get into heaven, according to Jehovah’s Witnesses",
+   "value": 144000,
+   "fact": "People who get into heaven, according to Jehovah’s Witnesses: 144,000",
+   "src": "Wikipedia: Jehovah's Witnesses",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392653218",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "jonestown",
+   "kind": "count",
+   "topic": "death",
+   "easy": true,
+   "name": "people who died in the Jonestown cult in one day",
+   "value": 918,
+   "fact": "People who died in the Jonestown cult in one day: 918",
+   "src": "Wikipedia: Jonestown",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391505253",
+   "extra": true
+  },
+  {
+   "key": "scienbuy",
+   "kind": "money",
+   "topic": "faith",
+   "easy": true,
+   "name": "the price of starting your own Scientology mission",
+   "value": 35000,
+   "fact": "The price of starting your own Scientology mission: $35,000",
+   "src": "Wikipedia: Church of Scientology",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392298184",
+   "extra": true
+  },
+  {
+   "key": "b2t",
+   "kind": "count",
+   "topic": "play",
+   "easy": true,
+   "name": "people who have played on Minecraft’s most lawless server",
+   "value": 1000000,
+   "fact": "People who have played on Minecraft’s most lawless server: 1 million",
+   "src": "Wikipedia: 2b2t",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391496131",
+   "extra": true
+  },
+  {
+   "key": "weinny",
+   "kind": "time",
+   "topic": "crime",
+   "easy": true,
+   "name": "Harvey Weinstein’s prison sentence in Los Angeles",
+   "value": 504921600,
+   "fact": "Harvey Weinstein’s prison sentence in Los Angeles: 16 years",
+   "src": "Wikipedia: Harvey Weinstein",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392726864",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "taterev",
+   "kind": "money",
+   "topic": "online",
+   "easy": true,
+   "name": "what Andrew Tate’s “university” charged men per month",
+   "value": 50,
+   "fact": "What Andrew Tate’s “university” charged men per month: $50",
+   "src": "Wikipedia: Andrew Tate",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393140977",
+   "extra": true
   }
  ]
 }
