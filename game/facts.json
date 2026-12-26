@@ -6926,18 +6926,6 @@
    "extra": true
   },
   {
-   "key": "pixelpage",
-   "kind": "money",
-   "topic": "online",
-   "easy": true,
-   "name": "what a student made selling pixels on a web page",
-   "value": 1037100,
-   "fact": "What a student made selling pixels on a web page: $1.04 million",
-   "src": "Wikipedia: The Million Dollar Homepage",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1386185153",
-   "extra": true
-  },
-  {
    "key": "glass",
    "kind": "money",
    "topic": "tech",

@@ -35,7 +35,6 @@ count|metapw|online|passwords Meta stored where its own staff could read them|60
 *time|fbout|online|the day Facebook, Instagram and WhatsApp all went down|6 h|Wikipedia: 2021 Facebook outage|https://en.wikipedia.org/w/index.php?oldid=1383714435|
 *count|cstrike|tech|PCs that got the blue screen in the 2024 CrowdStrike crash|8500000|Wikipedia: 2024 CrowdStrike-related IT outages|https://en.wikipedia.org/w/index.php?oldid=1391623128|dark
 count|dumpbtc|crypto|bitcoins on the hard drive a Welshman threw away by accident|8000|Wikipedia: Bitcoin buried in Newport landfill|https://en.wikipedia.org/w/index.php?oldid=1383225030|
-*money|pixelpage|online|what a student made selling pixels on a web page|1037100|Wikipedia: The Million Dollar Homepage|https://en.wikipedia.org/w/index.php?oldid=1386185153|
 *money|juicero1|tech|the juicer Juicero, no better than your own hands, when it came out|699|Wikipedia: Juicero|https://en.wikipedia.org/w/index.php?oldid=1390496337|
 money|quibi|screen|what the 10-minute-show app Quibi raised before it died|1750000000|Wikipedia: Quibi|https://en.wikipedia.org/w/index.php?oldid=1390719455|net
 *money|glass|tech|Google Glass when it came out|1500|Wikipedia: Google Glass|https://en.wikipedia.org/w/index.php?oldid=1391268255|
