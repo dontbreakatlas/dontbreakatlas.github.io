@@ -20879,18 +20879,6 @@
    "extra": true
   },
   {
-   "key": "kaisubs25",
-   "kind": "count",
-   "topic": "online",
-   "easy": true,
-   "name": "people paying for Kai Cenat’s stream at his record in 2025",
-   "value": 1000000,
-   "fact": "People paying for Kai Cenat’s stream at his record in 2025: 1 million",
-   "src": "Wikipedia: Kai Cenat",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1393284043",
-   "extra": true
-  },
-  {
    "key": "pewsubs",
    "kind": "count",
    "topic": "online",
@@ -22091,18 +22079,6 @@
    "extra": true
   },
   {
-   "key": "ashleymu",
-   "kind": "count",
-   "topic": "love",
-   "easy": true,
-   "name": "people who have signed up for the cheating site Ashley Madison",
-   "value": 60000000,
-   "fact": "People who have signed up for the cheating site Ashley Madison: 60 million",
-   "src": "Wikipedia: Ashley Madison",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1390239063",
-   "extra": true
-  },
-  {
    "key": "durovk",
    "kind": "count",
    "topic": "body",
@@ -22375,18 +22351,6 @@
    "extra": true
   },
   {
-   "key": "jonestown",
-   "kind": "count",
-   "topic": "death",
-   "easy": true,
-   "name": "people who died in the Jonestown cult in one day",
-   "value": 918,
-   "fact": "People who died in the Jonestown cult in one day: 918",
-   "src": "Wikipedia: Jonestown",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1391505253",
-   "extra": true
-  },
-  {
    "key": "scienbuy",
    "kind": "money",
    "topic": "faith",
@@ -22435,6 +22399,612 @@
    "fact": "What Andrew Tate’s “university” charged men per month: $50",
    "src": "Wikipedia: Andrew Tate",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1393140977",
+   "extra": true
+  },
+  {
+   "key": "spinks91",
+   "kind": "time",
+   "topic": "sport",
+   "easy": true,
+   "name": "Mike Tyson needing to knock out the unbeaten champion Michael Spinks",
+   "value": 91,
+   "fact": "Mike Tyson needing to knock out the unbeaten champion Michael Spinks: 91 s",
+   "src": "Wikipedia: Mike Tyson",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393045350",
+   "extra": true
+  },
+  {
+   "key": "bonniemen",
+   "kind": "count",
+   "topic": "sex",
+   "easy": true,
+   "name": "men Bonnie Blue says she slept with in one day",
+   "value": 1000,
+   "fact": "Men Bonnie Blue says she slept with in one day: 1,000",
+   "src": "Wikipedia: Lily Phillips",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392320788",
+   "modes": [
+    "adult"
+   ],
+   "extra": true
+  },
+  {
+   "key": "kidneybuy",
+   "kind": "money",
+   "topic": "crime",
+   "easy": true,
+   "name": "the most someone pays for a kidney on the black market",
+   "value": 150000,
+   "fact": "The most someone pays for a kidney on the black market: $150,000",
+   "src": "Wikipedia: Organ trade",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393157450",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "eyeblack",
+   "kind": "money",
+   "topic": "crime",
+   "easy": true,
+   "name": "the price of a cornea, the front of your eye, on the black market",
+   "value": 24400,
+   "fact": "The price of a cornea, the front of your eye, on the black market: $24,400",
+   "src": "Wikipedia: Organ trade",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393157450",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "pakkid",
+   "kind": "count",
+   "topic": "crime",
+   "easy": true,
+   "name": "kidneys bought in Pakistan in one year",
+   "value": 2500,
+   "fact": "Kidneys bought in Pakistan in one year: 2,500",
+   "src": "Wikipedia: Organ trade",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393157450",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "bridepng",
+   "kind": "money",
+   "topic": "love",
+   "easy": true,
+   "name": "what a groom can pay for his bride in Papua New Guinea",
+   "value": 100000,
+   "fact": "What a groom can pay for his bride in Papua New Guinea: $100,000",
+   "src": "Wikipedia: Bride price",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387313947",
+   "extra": true
+  },
+  {
+   "key": "bridethai",
+   "kind": "money",
+   "topic": "love",
+   "easy": true,
+   "name": "what a groom pays for a high-class bride in Thailand",
+   "value": 300000,
+   "fact": "What a groom pays for a high-class bride in Thailand: $300,000",
+   "src": "Wikipedia: Bride price",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387313947",
+   "extra": true
+  },
+  {
+   "key": "muhwiv",
+   "kind": "count",
+   "topic": "faith",
+   "easy": true,
+   "name": "wives the Prophet Muhammad had at the same time",
+   "value": 9,
+   "fact": "Wives the Prophet Muhammad had at the same time: 9",
+   "src": "Wikipedia: Polygamy",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392063954",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "honeym",
+   "kind": "time",
+   "topic": "love",
+   "easy": true,
+   "name": "being madly in love before the “honeymoon phase” ends",
+   "value": 47336400,
+   "fact": "Being madly in love before the “honeymoon phase” ends: 18 months",
+   "src": "Wikipedia: Polygamy",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392063954",
+   "extra": true
+  },
+  {
+   "key": "amwayw",
+   "kind": "count",
+   "topic": "crime",
+   "easy": true,
+   "name": "Amway sellers out of 33,000 in the UK who earned more than they spent",
+   "value": 90,
+   "fact": "Amway sellers out of 33,000 in the UK who earned more than they spent: 90",
+   "src": "Wikipedia: Multi-level marketing",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392621495",
+   "extra": true
+  },
+  {
+   "key": "ghostw",
+   "kind": "money",
+   "topic": "school",
+   "easy": true,
+   "name": "what the people who write other students’ essays make in a year",
+   "value": 100000000,
+   "fact": "What the people who write other students’ essays make in a year: $100 million",
+   "src": "Wikipedia: Academic dishonesty",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388845712",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "sheenfol",
+   "kind": "count",
+   "topic": "online",
+   "easy": true,
+   "name": "new Twitter followers Charlie Sheen got per day during his meltdown",
+   "value": 129000,
+   "fact": "New Twitter followers Charlie Sheen got per day during his meltdown: 129,000",
+   "src": "Wikipedia: Charlie Sheen",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392355963",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "sheentour",
+   "kind": "time",
+   "topic": "screen",
+   "easy": true,
+   "name": "Charlie Sheen’s tour selling out after his meltdown",
+   "value": 1080,
+   "fact": "Charlie Sheen’s tour selling out after his meltdown: 18 min",
+   "src": "Wikipedia: Charlie Sheen",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392355963",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "sheenep",
+   "kind": "money",
+   "topic": "screen",
+   "easy": true,
+   "name": "what Charlie Sheen made per episode of Two and a Half Men",
+   "value": 1800000,
+   "fact": "What Charlie Sheen made per episode of Two and a Half Men: $1.8 million",
+   "src": "Wikipedia: Charlie Sheen",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392355963",
+   "extra": true
+  },
+  {
+   "key": "sheenhiv",
+   "kind": "money",
+   "topic": "sex",
+   "easy": true,
+   "name": "what Charlie Sheen says he paid people to keep his HIV secret",
+   "value": 10000000,
+   "fact": "What Charlie Sheen says he paid people to keep his HIV secret: $10 million",
+   "src": "Wikipedia: Charlie Sheen",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392355963",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "sheenkid",
+   "kind": "money",
+   "topic": "love",
+   "easy": true,
+   "name": "Charlie Sheen’s monthly child support before he got it lowered",
+   "value": 55000,
+   "fact": "Charlie Sheen’s monthly child support before he got it lowered: $55,000",
+   "src": "Wikipedia: Charlie Sheen",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392355963",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "sheenkid2",
+   "kind": "money",
+   "topic": "love",
+   "easy": true,
+   "name": "Charlie Sheen’s monthly child support after he got it lowered",
+   "value": 10000,
+   "fact": "Charlie Sheen’s monthly child support after he got it lowered: $10,000",
+   "src": "Wikipedia: Charlie Sheen",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392355963",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "lancedoc",
+   "kind": "money",
+   "topic": "crime",
+   "easy": true,
+   "name": "what Lance Armstrong paid his doping doctor",
+   "value": 1000000,
+   "fact": "What Lance Armstrong paid his doping doctor: $1 million",
+   "src": "Wikipedia: Lance Armstrong",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388611891",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "marthasave",
+   "kind": "money",
+   "topic": "crime",
+   "easy": true,
+   "name": "the loss Martha Stewart avoided with the stock tip that got her jailed",
+   "value": 45673,
+   "fact": "The loss Martha Stewart avoided with the stock tip that got her jailed: $45,673",
+   "src": "Wikipedia: Martha Stewart",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391339754",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "jetpreach",
+   "kind": "money",
+   "topic": "faith",
+   "easy": true,
+   "name": "the private jet American preacher Creflo Dollar asked his church to buy him",
+   "value": 65000000,
+   "fact": "The private jet American preacher Creflo Dollar asked his church to buy him: $65 million",
+   "src": "Wikipedia: Prosperity theology",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388169328",
+   "extra": true
+  },
+  {
+   "key": "parisfake",
+   "kind": "count",
+   "topic": "music",
+   "easy": true,
+   "name": "Paris Hilton albums Banksy secretly swapped for his own version",
+   "value": 500,
+   "fact": "Paris Hilton albums Banksy secretly swapped for his own version: 500",
+   "src": "Wikipedia: Paris Hilton",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391738203",
+   "extra": true
+  },
+  {
+   "key": "parisalb",
+   "kind": "count",
+   "topic": "music",
+   "easy": true,
+   "name": "copies Paris Hilton’s own pop album sold",
+   "value": 600000,
+   "fact": "Copies Paris Hilton’s own pop album sold: 600,000",
+   "src": "Wikipedia: Paris Hilton",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391738203",
+   "extra": true
+  },
+  {
+   "key": "usjaild",
+   "kind": "count",
+   "topic": "death",
+   "easy": true,
+   "name": "people who died in American jails in 2011 before being convicted",
+   "value": 885,
+   "fact": "People who died in American jails in 2011 before being convicted: 885",
+   "src": "Wikipedia: Incarceration in the United States",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392656872",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "usprisp",
+   "kind": "money",
+   "topic": "money",
+   "easy": true,
+   "name": "the pay per hour for US federal prisoners who work for the prison company",
+   "value": 1.25,
+   "fact": "The pay per hour for US federal prisoners who work for the prison company: $1.25",
+   "src": "Wikipedia: Incarceration in the United States",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392656872",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "delfroz",
+   "kind": "money",
+   "topic": "online",
+   "easy": true,
+   "name": "bathwater money PayPal kept from Belle Delphine",
+   "value": 90000,
+   "fact": "Bathwater money PayPal kept from Belle Delphine: $90,000",
+   "src": "Wikipedia: Belle Delphine",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391941877",
+   "modes": [
+    "adult"
+   ],
+   "extra": true
+  },
+  {
+   "key": "maywpp",
+   "kind": "count",
+   "topic": "sport",
+   "easy": true,
+   "name": "people who paid to watch Mayweather box Oscar De La Hoya",
+   "value": 2400000,
+   "fact": "People who paid to watch Mayweather box Oscar De La Hoya: 2.4 million",
+   "src": "Wikipedia: Floyd Mayweather Jr.",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392514110",
+   "extra": true
+  },
+  {
+   "key": "escocaw",
+   "kind": "weight",
+   "topic": "crime",
+   "easy": true,
+   "name": "cocaine Pablo Escobar and friends had flown to the US by the end of 1978",
+   "value": 19000,
+   "fact": "Cocaine Pablo Escobar and friends had flown to the US by the end of 1978: 19,000 kg",
+   "src": "Wikipedia: Pablo Escobar",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393324105",
+   "extra": true
+  },
+  {
+   "key": "theranosr",
+   "kind": "money",
+   "topic": "crime",
+   "easy": true,
+   "name": "what Theranos raised for a blood test that didn’t work",
+   "value": 700000000,
+   "fact": "What Theranos raised for a blood test that didn’t work: $700 million",
+   "src": "Wikipedia: Elizabeth Holmes",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392641826",
+   "extra": true
+  },
+  {
+   "key": "theranost",
+   "kind": "count",
+   "topic": "body",
+   "easy": true,
+   "name": "blood tests Theranos sold to people in Arizona",
+   "value": 1500000,
+   "fact": "Blood tests Theranos sold to people in Arizona: 1.5 million",
+   "src": "Wikipedia: Elizabeth Holmes",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392641826",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "cybq",
+   "kind": "count",
+   "topic": "transport",
+   "easy": true,
+   "name": "Cybertrucks Elon Musk sold to his own company SpaceX in three months",
+   "value": 1279,
+   "fact": "Cybertrucks Elon Musk sold to his own company SpaceX in three months: 1,279",
+   "src": "Wikipedia: Tesla Cybertruck",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393227719",
+   "extra": true
+  },
+  {
+   "key": "cybused2",
+   "kind": "time",
+   "topic": "transport",
+   "easy": true,
+   "name": "a used Cybertruck waiting for someone to buy it",
+   "value": 3378240,
+   "fact": "A used Cybertruck waiting for someone to buy it: 39.1 days",
+   "src": "Wikipedia: Tesla Cybertruck",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393227719",
+   "extra": true
+  },
+  {
+   "key": "fbdom",
+   "kind": "money",
+   "topic": "online",
+   "easy": true,
+   "name": "what Facebook paid to drop “the” from its name",
+   "value": 200000,
+   "fact": "What Facebook paid to drop “the” from its name: $200,000",
+   "src": "Wikipedia: History of Facebook",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391268624",
+   "extra": true
+  },
+  {
+   "key": "gatealien",
+   "kind": "money",
+   "topic": "faith",
+   "easy": true,
+   "name": "the payout per person from the Heaven’s Gate cult’s alien abduction insurance",
+   "value": 1000000,
+   "fact": "The payout per person from the Heaven’s Gate cult’s alien abduction insurance: $1 million",
+   "src": "Wikipedia: Heaven's Gate (religious group)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391701931",
+   "extra": true
+  },
+  {
+   "key": "gaterent",
+   "kind": "money",
+   "topic": "faith",
+   "easy": true,
+   "name": "the monthly rent of the mansion where the Heaven’s Gate cult died",
+   "value": 7000,
+   "fact": "The monthly rent of the mansion where the Heaven’s Gate cult died: $7,000",
+   "src": "Wikipedia: Heaven's Gate (religious group)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391701931",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "rusloss",
+   "kind": "count",
+   "topic": "power",
+   "easy": true,
+   "name": "Russian soldiers killed or wounded in Ukraine by late 2026",
+   "value": 1600000,
+   "fact": "Russian soldiers killed or wounded in Ukraine by late 2026: 1.6 million",
+   "src": "Wikipedia: Vladimir Putin",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393339245",
+   "extra": true
+  },
+  {
+   "key": "nxivmj",
+   "kind": "time",
+   "topic": "crime",
+   "easy": true,
+   "name": "the prison sentence for the leader of the sex cult NXIVM",
+   "value": 3786912000,
+   "fact": "The prison sentence for the leader of the sex cult NXIVM: 120 years",
+   "src": "Wikipedia: NXIVM",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393280006",
+   "extra": true
+  },
+  {
+   "key": "tooth98",
+   "kind": "money",
+   "topic": "life",
+   "easy": true,
+   "name": "what an American tooth fairy paid per tooth in 1998",
+   "value": 1.3,
+   "fact": "What an American tooth fairy paid per tooth in 1998: $1.3",
+   "src": "Wikipedia: Tooth fairy",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392618082",
+   "extra": true
+  },
+  {
+   "key": "tooth23",
+   "kind": "money",
+   "topic": "life",
+   "easy": true,
+   "name": "what an American tooth fairy paid per tooth in 2023",
+   "value": 6.23,
+   "fact": "What an American tooth fairy paid per tooth in 2023: $6.23",
+   "src": "Wikipedia: Tooth fairy",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392618082",
+   "extra": true
+  },
+  {
+   "key": "rbcans",
+   "kind": "count",
+   "topic": "food",
+   "easy": true,
+   "name": "cans of Red Bull sold in a year",
+   "value": 13900000000,
+   "fact": "Cans of Red Bull sold in a year: 13.9 billion",
+   "src": "Wikipedia: Red Bull",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391251710",
+   "extra": true
+  },
+  {
+   "key": "sbfbail",
+   "kind": "money",
+   "topic": "crime",
+   "easy": true,
+   "name": "the bail for crypto boss Sam Bankman-Fried",
+   "value": 250000000,
+   "fact": "The bail for crypto boss Sam Bankman-Fried: $250 million",
+   "src": "Wikipedia: Sam Bankman-Fried",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393301996",
+   "modes": [
+    "net"
+   ],
+   "extra": true
+  },
+  {
+   "key": "sbfpol",
+   "kind": "money",
+   "topic": "power",
+   "easy": true,
+   "name": "what Sam Bankman-Fried gave to politicians for one US election",
+   "value": 39800000,
+   "fact": "What Sam Bankman-Fried gave to politicians for one US election: $39.8 million",
+   "src": "Wikipedia: Sam Bankman-Fried",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393301996",
+   "modes": [
+    "net"
+   ],
+   "extra": true
+  },
+  {
+   "key": "awake11",
+   "kind": "time",
+   "topic": "sleep",
+   "easy": true,
+   "name": "what a teenager stayed awake for as a school science project",
+   "value": 950400,
+   "fact": "What a teenager stayed awake for as a school science project: 264 h",
+   "src": "Wikipedia: Sleep deprivation",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393119814",
+   "extra": true
+  },
+  {
+   "key": "awakedr",
+   "kind": "time",
+   "topic": "sleep",
+   "easy": true,
+   "name": "being awake before you drive as badly as a drunk person",
+   "value": 61200,
+   "fact": "Being awake before you drive as badly as a drunk person: 17 h",
+   "src": "Wikipedia: Sleep deprivation",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393119814",
+   "extra": true
+  },
+  {
+   "key": "ciadiap",
+   "kind": "time",
+   "topic": "rights",
+   "easy": true,
+   "name": "the CIA keeping a prisoner awake in a diaper, chained to the ceiling",
+   "value": 648000,
+   "fact": "The CIA keeping a prisoner awake in a diaper, chained to the ceiling: 180 h",
+   "src": "Wikipedia: Sleep deprivation",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393119814",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "rkellys",
+   "kind": "count",
+   "topic": "music",
+   "easy": true,
+   "name": "albums and singles R. Kelly has sold, even so",
+   "value": 75000000,
+   "fact": "Albums and singles R. Kelly has sold, even so: 75 million",
+   "src": "Wikipedia: R. Kelly",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391429255",
+   "modes": [
+    "dark"
+   ],
    "extra": true
   }
  ]
