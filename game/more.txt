@@ -1576,7 +1576,7 @@ money|diam39|money|diamonds sold in the US in 1939, before the famous ads|230000
 *count|veganuary|food|people who signed up to go vegan for January 2021|582538|Wikipedia: Veganism|https://en.wikipedia.org/w/index.php?oldid=1389009574|
 *count|chickalive|animals|chickens alive on Earth|19000000000|Wikipedia: Chicken as food|https://en.wikipedia.org/w/index.php?oldid=1388450854|
 *time|chicklife|animals|a chicken’s life before it becomes your nuggets|7 weeks|Wikipedia: Chicken as food|https://en.wikipedia.org/w/index.php?oldid=1388450854|
-*count|hogskill|animals|pigs one slaughterhouse makes its workers kill per hour|1100|Wikipedia: Slaughterhouse|https://en.wikipedia.org/w/index.php?oldid=1382837594|dark
+*count|hogskill|animals|pigs per hour slaughterhouse workers must kill, says an animal rights group|1100|Wikipedia: Slaughterhouse|https://en.wikipedia.org/w/index.php?oldid=1382837594|dark
 *count|bigmacus|food|Big Macs sold in the US in a year|550000000|Wikipedia: Hamburger|https://en.wikipedia.org/w/index.php?oldid=1387825415|
 *money|burgavg|food|the average fast-food burger in the US in 2024|8.41|Wikipedia: Hamburger|https://en.wikipedia.org/w/index.php?oldid=1387825415|
 *money|burgexp|food|a burger Guinness once named the most expensive in the world|295|Wikipedia: Hamburger|https://en.wikipedia.org/w/index.php?oldid=1387825415|
@@ -1617,7 +1617,6 @@ money|diam39|money|diamonds sold in the US in 1939, before the famous ads|230000
 *time|letinj|death|dying by lethal injection|7 min|Wikipedia: Lethal injection|https://en.wikipedia.org/w/index.php?oldid=1388584847|dark
 *money|letroom|death|the cost of building a room for lethal injections in California|850000|Wikipedia: Lethal injection|https://en.wikipedia.org/w/index.php?oldid=1388584847|dark
 *weight|danefood|food|food thrown away in Denmark in a year|700000 tonnes|Wikipedia: Food loss and waste|https://en.wikipedia.org/w/index.php?oldid=1388343998|
-*money|princeand|crime|what a woman says Epstein paid her to have sex with Prince Andrew|15000|Wikipedia: Andrew Mountbatten-Windsor|https://en.wikipedia.org/w/index.php?oldid=1387506752|dark
 *money|clintspk|power|what Bill Clinton got for one speech after being president|100000|Wikipedia: Bill Clinton|https://en.wikipedia.org/w/index.php?oldid=1388333992|
 *money|castropay|power|what dictator Fidel Castro said he earned a month|40|Wikipedia: Fidel Castro|https://en.wikipedia.org/w/index.php?oldid=1388929597|
 *money|terrorwar|power|what the wars after 9/11 cost|8000000000000|Wikipedia: September 11 attacks|https://en.wikipedia.org/w/index.php?oldid=1388853100|dark

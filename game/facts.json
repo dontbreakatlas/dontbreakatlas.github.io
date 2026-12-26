@@ -23774,9 +23774,9 @@
    "kind": "count",
    "topic": "animals",
    "easy": true,
-   "name": "pigs one slaughterhouse makes its workers kill per hour",
+   "name": "pigs per hour slaughterhouse workers must kill, says an animal rights group",
    "value": 1100,
-   "fact": "Pigs one slaughterhouse makes its workers kill per hour: 1,100",
+   "fact": "Pigs per hour slaughterhouse workers must kill, says an animal rights group: 1,100",
    "src": "Wikipedia: Slaughterhouse",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1382837594",
    "modes": [
@@ -24287,21 +24287,6 @@
    "fact": "Food thrown away in Denmark in a year: 700,000 tonnes",
    "src": "Wikipedia: Food loss and waste",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388343998",
-   "extra": true
-  },
-  {
-   "key": "princeand",
-   "kind": "money",
-   "topic": "crime",
-   "easy": true,
-   "name": "what a woman says Epstein paid her to have sex with Prince Andrew",
-   "value": 15000,
-   "fact": "What a woman says Epstein paid her to have sex with Prince Andrew: $15,000",
-   "src": "Wikipedia: Andrew Mountbatten-Windsor",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1387506752",
-   "modes": [
-    "dark"
-   ],
    "extra": true
   },
   {
