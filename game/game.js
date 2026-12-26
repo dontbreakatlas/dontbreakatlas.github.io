@@ -334,7 +334,7 @@ function over(down, even) {
   const jeer = jab(!down), lines = [vs !== undefined && vs !== null ? `Your friend got ${vs} : ${100 - vs}.` : '', jeer, n && !down ? `${n} spot-on guess${n > 1 ? 'es' : ''}.` : ''].filter(Boolean);
   $('means').replaceChildren(...lines.flatMap((x, k) => { const b = x === jeer && document.createElement('b'); if (b) b.textContent = x; return b ? [b] : [x + (lines[k + 1] && lines[k + 1] !== jeer ? '\n' : '')]; }));
   $('fate').textContent = down ? 'The weight was too much to carry.' : 'Atlas managed to hold the world.';
-  $('lock').textContent = 'Play again'; $('lock').disabled = false; $('lock').focus({ preventScroll: true });
+  $('lock').textContent = day ? 'More modes' : 'Play again'; $('lock').disabled = false; $('lock').focus({ preventScroll: true });
   $('say').textContent = `${even ? 'Dead even. ' : ''}${$('key').textContent}. ${lines.join(' ')} ${$('fate').textContent}`;
 }
 
@@ -345,7 +345,7 @@ function seg(id, items, now, pick) {
     b.onclick = () => { if (now && v === now()) return; pick(v); if (now) for (const x of $(id).children) x.setAttribute('aria-pressed', x === b); }; return b;
   }));
 }
-function menu(open) { $('menu').hidden = !open; $('game').inert = open; if (open) { $('menu').scrollTop = 0; $('resume').focus(); } else if (phase === 'play') $('slider').focus({ preventScroll: true }); else $('pause').focus({ preventScroll: true }); }
+function menu(open) { $('menu').hidden = !open; $('anew').hidden = !!(save.play && save.play.day); /* the daily game has one try */ $('game').inert = open; if (open) { $('menu').scrollTop = 0; $('resume').focus(); } else if (phase === 'play') $('slider').focus({ preventScroll: true }); else $('pause').focus({ preventScroll: true }); }
 $('pause').onclick = () => menu(true);
 $('resume').onclick = () => menu(false);
 seg('howmany', SIZES.map(n => [n, n]), () => save.n, n => { save.n = n; newGame(); });
@@ -364,7 +364,7 @@ seg('music', [[true, 'On'], [false, 'Off']], music, v => { save.music = v; store
 function tune() { $('tune').setAttribute('aria-pressed', music()); for (const b of $('music').children) b.setAttribute('aria-pressed', (b.dataset.v === 'true') === music()); }
 $('tune').onclick = () => { [...$('music').children].find(b => (b.dataset.v === 'true') !== music()).click(); }; tune();
 /* ---------- input ---------- */
-$('lock').onclick = () => { if (phase === 'play') lock(); else if (phase === 'done') next(); else if (phase === 'over') { newGame(); intro(false); } else if (phase === 'start') intro(!save.got.length); };
+$('lock').onclick = () => { if (phase === 'play') lock(); else if (phase === 'done') next(); else if (phase === 'over') { if (save.play && save.play.day) startOver(); else { newGame(); intro(false); } } else if (phase === 'start') intro(!save.got.length); };
 const startOver = () => { newGame(); intro(false, true); };
 $('again').onclick = startOver; $('anew').onclick = () => { menu(false); newGame(); }; $('restart').onclick = () => { menu(false); startOver(); };
 $('slider').oninput = e => { if (phase === 'play') setStep(+e.target.value); };
