@@ -26288,6 +26288,594 @@
    "src": "Wikipedia: Lebanon",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388788612",
    "extra": true
+  },
+  {
+   "key": "himmler14",
+   "kind": "count",
+   "topic": "death",
+   "easy": true,
+   "name": "people killed by Himmler’s plan for Eastern Europe",
+   "value": 14000000,
+   "fact": "People killed by Himmler’s plan for Eastern Europe: 14 million",
+   "src": "Wikipedia: Heinrich Himmler",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1385974996",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "gazarub",
+   "kind": "money",
+   "topic": "power",
+   "easy": true,
+   "name": "the cost of cleaning up and rebuilding Gaza, by the UN",
+   "value": 80000000000,
+   "fact": "The cost of cleaning up and rebuilding Gaza, by the UN: $80 billion",
+   "src": "Wikipedia: Gaza war",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389222081",
+   "extra": true
+  },
+  {
+   "key": "fastxday",
+   "kind": "money",
+   "topic": "screen",
+   "easy": true,
+   "name": "what Fast X cost per day while nobody was filming",
+   "value": 1000000,
+   "fact": "What Fast X cost per day while nobody was filming: $1 million",
+   "src": "Wikipedia: Fast X",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388337370",
+   "extra": true
+  },
+  {
+   "key": "fastxall",
+   "kind": "money",
+   "topic": "screen",
+   "easy": true,
+   "name": "what the tenth Fast & Furious movie cost to make",
+   "value": 453600000,
+   "fact": "What the tenth Fast & Furious movie cost to make: $453.6 million",
+   "src": "Wikipedia: Fast X",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388337370",
+   "extra": true
+  },
+  {
+   "key": "vandamc",
+   "kind": "money",
+   "topic": "life",
+   "easy": true,
+   "name": "what Jean-Claude Van Damme spent on cocaine per week",
+   "value": 10000,
+   "fact": "What Jean-Claude Van Damme spent on cocaine per week: $10,000",
+   "src": "Wikipedia: Jean-Claude Van Damme",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388351306",
+   "modes": [
+    "show",
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "vandamg",
+   "kind": "weight",
+   "topic": "life",
+   "easy": true,
+   "name": "cocaine Jean-Claude Van Damme used per day at his worst",
+   "value": 0.01,
+   "fact": "Cocaine Jean-Claude Van Damme used per day at his worst: 10 g",
+   "src": "Wikipedia: Jean-Claude Van Damme",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388351306",
+   "modes": [
+    "show",
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "ao3ransom",
+   "kind": "money",
+   "topic": "online",
+   "easy": true,
+   "name": "the ransom hackers wanted to stop attacking a fan fiction website",
+   "value": 30000,
+   "fact": "The ransom hackers wanted to stop attacking a fan fiction website: $30,000",
+   "src": "Wikipedia: Archive of Our Own",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388866076",
+   "modes": [
+    "net"
+   ],
+   "extra": true
+  },
+  {
+   "key": "mansonf",
+   "kind": "money",
+   "topic": "crime",
+   "easy": true,
+   "name": "Marilyn Manson’s fine for what he did to a security guard at a concert",
+   "value": 4000,
+   "fact": "Marilyn Manson’s fine for what he did to a security guard at a concert: $4,000",
+   "src": "Wikipedia: Marilyn Manson",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388394396",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "gilmstrat",
+   "kind": "money",
+   "topic": "music",
+   "easy": true,
+   "name": "the most expensive guitar ever, from Pink Floyd’s guitarist",
+   "value": 14560000,
+   "fact": "The most expensive guitar ever, from Pink Floyd’s guitarist: $14.6 million",
+   "src": "Wikipedia: David Gilmour",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386444131",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "sevenmk",
+   "kind": "time",
+   "topic": "screen",
+   "easy": true,
+   "name": "makeup per day for the man who ate himself to death in Seven",
+   "value": 36000,
+   "fact": "Makeup per day for the man who ate himself to death in Seven: 10 h",
+   "src": "Wikipedia: Seven (1995 film)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388028387",
+   "extra": true
+  },
+  {
+   "key": "lisamil",
+   "kind": "time",
+   "topic": "online",
+   "easy": true,
+   "name": "Lisa from Blackpink getting a million followers on TikTok",
+   "value": 8280,
+   "fact": "Lisa from Blackpink getting a million followers on TikTok: 2 h 18 min",
+   "src": "Wikipedia: Lisa (rapper)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388885377",
+   "modes": [
+    "net",
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "dianaj",
+   "kind": "time",
+   "topic": "crime",
+   "easy": true,
+   "name": "the jail time Diana Ross got for drunk driving",
+   "value": 172800,
+   "fact": "The jail time Diana Ross got for drunk driving: 48 h",
+   "src": "Wikipedia: Diana Ross",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388593732",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "mccurdyh",
+   "kind": "money",
+   "topic": "screen",
+   "easy": true,
+   "name": "the hush money Jennette McCurdy says Nickelodeon offered her",
+   "value": 300000,
+   "fact": "The hush money Jennette McCurdy says Nickelodeon offered her: $300,000",
+   "src": "Wikipedia: Jennette McCurdy",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388426189",
+   "extra": true
+  },
+  {
+   "key": "grillfore",
+   "kind": "money",
+   "topic": "sport",
+   "easy": true,
+   "name": "what boxer George Foreman got to put his name on a grill",
+   "value": 138000000,
+   "fact": "What boxer George Foreman got to put his name on a grill: $138 million",
+   "src": "Wikipedia: George Foreman",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388871165",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "serljump",
+   "kind": "money",
+   "topic": "space",
+   "easy": true,
+   "name": "what a man got to test something dangerous, half of it only if he lived",
+   "value": 500,
+   "fact": "What a man got to test something dangerous, half of it only if he lived: $500",
+   "src": "Wikipedia: Rod Serling",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1385966893",
+   "extra": true
+  },
+  {
+   "key": "jennaj",
+   "kind": "money",
+   "topic": "sex",
+   "easy": true,
+   "name": "what Jenna Jameson got for a day and a half of filming porn",
+   "value": 60000,
+   "fact": "What Jenna Jameson got for a day and a half of filming porn: $60,000",
+   "src": "Wikipedia: Jenna Jameson",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388594001",
+   "extra": true
+  },
+  {
+   "key": "jennastrip",
+   "kind": "money",
+   "topic": "sex",
+   "easy": true,
+   "name": "what Jenna Jameson got for one night dancing at a strip club",
+   "value": 8000,
+   "fact": "What Jenna Jameson got for one night dancing at a strip club: $8,000",
+   "src": "Wikipedia: Jenna Jameson",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388594001",
+   "extra": true
+  },
+  {
+   "key": "ksijake",
+   "kind": "money",
+   "topic": "sport",
+   "easy": true,
+   "name": "what KSI says he turned down to fight Jake Paul",
+   "value": 30000000,
+   "fact": "What KSI says he turned down to fight Jake Paul: $30 million",
+   "src": "Wikipedia: KSI",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393334915",
+   "modes": [
+    "net"
+   ],
+   "extra": true
+  },
+  {
+   "key": "spidrights",
+   "kind": "money",
+   "topic": "screen",
+   "easy": true,
+   "name": "what Sony paid for the rights to Spider-Man",
+   "value": 7000000,
+   "fact": "What Sony paid for the rights to Spider-Man: $7 million",
+   "src": "Wikipedia: Spider-Man (2002 film)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388964652",
+   "extra": true
+  },
+  {
+   "key": "marvelall",
+   "kind": "money",
+   "topic": "screen",
+   "easy": true,
+   "name": "what Sony could have paid for almost every Marvel hero, and said no",
+   "value": 25000000,
+   "fact": "What Sony could have paid for almost every Marvel hero, and said no: $25 million",
+   "src": "Wikipedia: Spider-Man (2002 film)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388964652",
+   "extra": true
+  },
+  {
+   "key": "spidtakes",
+   "kind": "count",
+   "topic": "screen",
+   "easy": true,
+   "name": "tries it took to catch the lunch tray in the first Spider-Man",
+   "value": 156,
+   "fact": "Tries it took to catch the lunch tray in the first Spider-Man: 156",
+   "src": "Wikipedia: Spider-Man (2002 film)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388964652",
+   "extra": true
+  },
+  {
+   "key": "spidtray",
+   "kind": "time",
+   "topic": "screen",
+   "easy": true,
+   "name": "filming the lunch tray catch in the first Spider-Man",
+   "value": 57600,
+   "fact": "Filming the lunch tray catch in the first Spider-Man: 16 h",
+   "src": "Wikipedia: Spider-Man (2002 film)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388964652",
+   "extra": true
+  },
+  {
+   "key": "animeloc",
+   "kind": "money",
+   "topic": "screen",
+   "easy": true,
+   "name": "the cost of putting English on one anime episode",
+   "value": 10000,
+   "fact": "The cost of putting English on one anime episode: $10,000",
+   "src": "Wikipedia: Anime",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388627786",
+   "extra": true
+  },
+  {
+   "key": "oswgun",
+   "kind": "money",
+   "topic": "crime",
+   "easy": true,
+   "name": "the gun that killed the man who shot John F. Kennedy",
+   "value": 220000,
+   "fact": "The gun that killed the man who shot John F. Kennedy: $220,000",
+   "src": "Wikipedia: Assassination of John F. Kennedy",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387293119",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "oprahyr",
+   "kind": "money",
+   "topic": "screen",
+   "easy": true,
+   "name": "what Oprah made in one year when she still had her show",
+   "value": 260000000,
+   "fact": "What Oprah made in one year when she still had her show: $260 million",
+   "src": "Wikipedia: Oprah Winfrey",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393303956",
+   "extra": true
+  },
+  {
+   "key": "gates95",
+   "kind": "money",
+   "topic": "wealth",
+   "easy": true,
+   "name": "what Bill Gates had when he first became the richest person on Earth",
+   "value": 12500000000,
+   "fact": "What Bill Gates had when he first became the richest person on Earth: $12.5 billion",
+   "src": "Wikipedia: The World's Billionaires",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388913330",
+   "extra": true
+  },
+  {
+   "key": "spyplane",
+   "kind": "money",
+   "topic": "power",
+   "easy": true,
+   "name": "what it cost per hour to fly the fastest spy plane ever",
+   "value": 85000,
+   "fact": "What it cost per hour to fly the fastest spy plane ever: $85,000",
+   "src": "Wikipedia: Lockheed SR-71 Blackbird",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388823595",
+   "extra": true
+  },
+  {
+   "key": "ellisond",
+   "kind": "money",
+   "topic": "wealth",
+   "easy": true,
+   "name": "Oracle founder Larry Ellison’s salary in 2010",
+   "value": 1,
+   "fact": "Oracle founder Larry Ellison’s salary in 2010: $1",
+   "src": "Wikipedia: Larry Ellison",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388752887",
+   "modes": [
+    "net"
+   ],
+   "extra": true
+  },
+  {
+   "key": "salvabort",
+   "kind": "count",
+   "topic": "rights",
+   "easy": true,
+   "name": "women El Salvador put in prison over abortion in 20 years",
+   "value": 180,
+   "fact": "Women El Salvador put in prison over abortion in 20 years: 180",
+   "src": "Wikipedia: El Salvador",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388826111",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "logan24",
+   "kind": "count",
+   "topic": "online",
+   "easy": true,
+   "name": "views on Logan Paul’s dead body video in 24 hours",
+   "value": 6300000,
+   "fact": "Views on Logan Paul’s dead body video in 24 hours: 6.3 million",
+   "src": "Wikipedia: Logan Paul",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391069450",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "januar",
+   "kind": "time",
+   "topic": "faith",
+   "easy": true,
+   "name": "the longest a saint’s dried blood usually takes to turn liquid in Naples",
+   "value": 3600,
+   "fact": "The longest a saint’s dried blood usually takes to turn liquid in Naples: 1 h",
+   "src": "Wikipedia: Januarius",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386536459",
+   "extra": true
+  },
+  {
+   "key": "loveyt",
+   "kind": "money",
+   "topic": "online",
+   "easy": true,
+   "name": "what Courtney Love paid over tweets, since she didn’t get how Twitter worked",
+   "value": 430000,
+   "fact": "What Courtney Love paid over tweets, since she didn’t get how Twitter worked: $430,000",
+   "src": "Wikipedia: Courtney Love",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388962650",
+   "modes": [
+    "net",
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "rkelly31",
+   "kind": "time",
+   "topic": "crime",
+   "easy": true,
+   "name": "R. Kelly’s prison sentence",
+   "value": 978285600,
+   "fact": "R. Kelly’s prison sentence: 31 years",
+   "src": "Wikipedia: R. Kelly",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391429255",
+   "modes": [
+    "show",
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "afrgame",
+   "kind": "time",
+   "topic": "play",
+   "easy": true,
+   "name": "finishing the longest board game ever made",
+   "value": 5400000,
+   "fact": "Finishing the longest board game ever made: 1,500 h",
+   "src": "Wikipedia: The Campaign for North Africa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388836689",
+   "extra": true
+  },
+  {
+   "key": "devil2tr",
+   "kind": "count",
+   "topic": "screen",
+   "easy": true,
+   "name": "views on The Devil Wears Prada 2 trailer in one day",
+   "value": 181500000,
+   "fact": "Views on The Devil Wears Prada 2 trailer in one day: 181.5 million",
+   "src": "Wikipedia: The Devil Wears Prada 2",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389186462",
+   "extra": true
+  },
+  {
+   "key": "ff1comic",
+   "kind": "money",
+   "topic": "play",
+   "easy": true,
+   "name": "the first Fantastic Four comic",
+   "value": 1500000,
+   "fact": "The first Fantastic Four comic: $1.5 million",
+   "src": "Wikipedia: Fantastic Four",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387244992",
+   "modes": [
+    "show",
+    "play"
+   ],
+   "extra": true
+  },
+  {
+   "key": "kony6",
+   "kind": "count",
+   "topic": "online",
+   "easy": true,
+   "name": "views on the Kony 2012 video in its first 6 days",
+   "value": 100000000,
+   "fact": "Views on the Kony 2012 video in its first 6 days: 100 million",
+   "src": "Wikipedia: Viral video",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388641701",
+   "extra": true
+  },
+  {
+   "key": "shoejail",
+   "kind": "time",
+   "topic": "power",
+   "easy": true,
+   "name": "the sentence for the man who threw his shoes at George W. Bush",
+   "value": 94672800,
+   "fact": "The sentence for the man who threw his shoes at George W. Bush: 3 years",
+   "src": "Wikipedia: George W. Bush shoe-throwing incident",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388599870",
+   "extra": true
+  },
+  {
+   "key": "ellen20",
+   "kind": "money",
+   "topic": "screen",
+   "easy": true,
+   "name": "what Ellen DeGeneres made in 2020, the year her staff said the show was toxic",
+   "value": 84000000,
+   "fact": "What Ellen DeGeneres made in 2020, the year her staff said the show was toxic: $84 million",
+   "src": "Wikipedia: Ellen DeGeneres",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388595905",
+   "extra": true
+  },
+  {
+   "key": "beatnike",
+   "kind": "money",
+   "topic": "music",
+   "easy": true,
+   "name": "what Nike paid to use a Beatles song in ads for a year",
+   "value": 250000,
+   "fact": "What Nike paid to use a Beatles song in ads for a year: $250,000",
+   "src": "Wikipedia: Nike, Inc.",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388910209",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "qatarwc",
+   "kind": "money",
+   "topic": "sport",
+   "easy": true,
+   "name": "what Qatar spent on building before its World Cup",
+   "value": 220000000000,
+   "fact": "What Qatar spent on building before its World Cup: $220 billion",
+   "src": "Wikipedia: Qatar",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387163233",
+   "extra": true
+  },
+  {
+   "key": "kourtpost",
+   "kind": "money",
+   "topic": "online",
+   "easy": true,
+   "name": "what Kourtney Kardashian could get for one post selling slimming pants",
+   "value": 300000,
+   "fact": "What Kourtney Kardashian could get for one post selling slimming pants: $300,000",
+   "src": "Wikipedia: Kourtney Kardashian",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387967937",
+   "extra": true
+  },
+  {
+   "key": "kidphone",
+   "kind": "time",
+   "topic": "online",
+   "easy": true,
+   "name": "American kids under 9 on a phone per day in 2017",
+   "value": 2880,
+   "fact": "American kids under 9 on a phone per day in 2017: 48 min",
+   "src": "Wikipedia: Generation Alpha",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387608887",
+   "extra": true
+  },
+  {
+   "key": "kidphone13",
+   "kind": "time",
+   "topic": "online",
+   "easy": true,
+   "name": "American kids under 9 on a phone per day in 2013",
+   "value": 900,
+   "fact": "American kids under 9 on a phone per day in 2013: 15 min",
+   "src": "Wikipedia: Generation Alpha",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387608887",
+   "extra": true
   }
  ]
 }
