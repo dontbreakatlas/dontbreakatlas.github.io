@@ -25347,6 +25347,468 @@
    "src": "Wikipedia: India",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388721626",
    "extra": true
+  },
+  {
+   "key": "twadphone",
+   "kind": "money",
+   "topic": "crime",
+   "easy": true,
+   "name": "Twitter’s fine for using your security phone number to sell ads",
+   "value": 150000000,
+   "fact": "Twitter’s fine for using your security phone number to sell ads: $150 million",
+   "src": "Wikipedia: X (social network)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388668250",
+   "modes": [
+    "net"
+   ],
+   "extra": true
+  },
+  {
+   "key": "gawkth",
+   "kind": "money",
+   "topic": "power",
+   "easy": true,
+   "name": "what billionaire Peter Thiel paid to secretly sue his enemies",
+   "value": 10000000,
+   "fact": "What billionaire Peter Thiel paid to secretly sue his enemies: $10 million",
+   "src": "Wikipedia: Peter Thiel",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388640345",
+   "modes": [
+    "net",
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "jaggerbut",
+   "kind": "money",
+   "topic": "art",
+   "easy": true,
+   "name": "a photo of Mick Jagger’s naked butt, at an auction",
+   "value": 4000,
+   "fact": "A photo of Mick Jagger’s naked butt, at an auction: $4,000",
+   "src": "Wikipedia: Mick Jagger",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388960154",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "perryjet",
+   "kind": "money",
+   "topic": "life",
+   "easy": true,
+   "name": "the private jet Matthew Perry rented to go buy more drugs",
+   "value": 175000,
+   "fact": "The private jet Matthew Perry rented to go buy more drugs: $175,000",
+   "src": "Wikipedia: Matthew Perry",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388958937",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "winonash",
+   "kind": "money",
+   "topic": "crime",
+   "easy": true,
+   "name": "what Winona Ryder had to pay back to the store she stole from",
+   "value": 6355,
+   "fact": "What Winona Ryder had to pay back to the store she stole from: $6,355",
+   "src": "Wikipedia: Winona Ryder",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392608631",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "sbrand",
+   "kind": "time",
+   "topic": "crime",
+   "easy": true,
+   "name": "Russell Brand’s prison sentence for rape and sexual assault",
+   "value": 331354800,
+   "fact": "Russell Brand’s prison sentence for rape and sexual assault: 10 years 6 months",
+   "src": "Wikipedia: Russell Brand",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388952179",
+   "modes": [
+    "show",
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "electlie",
+   "kind": "count",
+   "topic": "online",
+   "easy": true,
+   "name": "posts per hour claiming Trump “stole” the 2024 election",
+   "value": 94000,
+   "fact": "Posts per hour claiming Trump “stole” the 2024 election: 94,000",
+   "src": "Wikipedia: 2024 United States presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389055064",
+   "modes": [
+    "net"
+   ],
+   "extra": true
+  },
+  {
+   "key": "einbounty",
+   "kind": "money",
+   "topic": "power",
+   "easy": true,
+   "name": "what a Nazi magazine offered for Einstein’s head",
+   "value": 5000,
+   "fact": "What a Nazi magazine offered for Einstein’s head: $5,000",
+   "src": "Wikipedia: Albert Einstein",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388971050",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "bradyftx",
+   "kind": "money",
+   "topic": "crypto",
+   "easy": true,
+   "name": "what Tom Brady and his wife lost when crypto company FTX went broke",
+   "value": 45000000,
+   "fact": "What Tom Brady and his wife lost when crypto company FTX went broke: $45 million",
+   "src": "Wikipedia: Tom Brady",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388999611",
+   "modes": [
+    "net"
+   ],
+   "extra": true
+  },
+  {
+   "key": "kirkfired",
+   "kind": "money",
+   "topic": "rights",
+   "easy": true,
+   "name": "what people fired for posting about Charlie Kirk’s death got back",
+   "value": 4000000,
+   "fact": "What people fired for posting about Charlie Kirk’s death got back: $4 million",
+   "src": "Wikipedia: Assassination of Charlie Kirk",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388701852",
+   "modes": [
+    "dark",
+    "net"
+   ],
+   "extra": true
+  },
+  {
+   "key": "starshipd",
+   "kind": "money",
+   "topic": "space",
+   "easy": true,
+   "name": "what building Elon Musk’s giant rocket costs per day",
+   "value": 4000000,
+   "fact": "What building Elon Musk’s giant rocket costs per day: $4 million",
+   "src": "Wikipedia: SpaceX Starship",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393294519",
+   "extra": true
+  },
+  {
+   "key": "houstontw",
+   "kind": "count",
+   "topic": "online",
+   "easy": true,
+   "name": "tweets about Whitney Houston’s death in 24 hours",
+   "value": 35000000,
+   "fact": "Tweets about Whitney Houston’s death in 24 hours: 35 million",
+   "src": "Wikipedia: Whitney Houston",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388531251",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "brandperry",
+   "kind": "money",
+   "topic": "love",
+   "easy": true,
+   "name": "what Russell Brand could have taken from Katy Perry in the divorce, and didn’t",
+   "value": 22000000,
+   "fact": "What Russell Brand could have taken from Katy Perry in the divorce, and didn’t: $22 million",
+   "src": "Wikipedia: Katy Perry",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388741036",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "potterfirst",
+   "kind": "money",
+   "topic": "books",
+   "easy": true,
+   "name": "what one first-edition Harry Potter book sold for",
+   "value": 471000,
+   "fact": "What one first-edition Harry Potter book sold for: $471,000",
+   "src": "Wikipedia: Harry Potter and the Philosopher's Stone",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388884673",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "superhero",
+   "kind": "money",
+   "topic": "screen",
+   "easy": true,
+   "name": "what the new Superman got paid to be Superman",
+   "value": 750000,
+   "fact": "What the new Superman got paid to be Superman: $750,000",
+   "src": "Wikipedia: Superman (2025 film)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386590814",
+   "extra": true
+  },
+  {
+   "key": "superdir",
+   "kind": "money",
+   "topic": "screen",
+   "easy": true,
+   "name": "what the director of the new Superman got paid",
+   "value": 15000000,
+   "fact": "What the director of the new Superman got paid: $15 million",
+   "src": "Wikipedia: Superman (2025 film)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386590814",
+   "extra": true
+  },
+  {
+   "key": "zarajoke",
+   "kind": "money",
+   "topic": "music",
+   "easy": true,
+   "name": "what Zara Larsson says one bad joke cost her",
+   "value": 3000000,
+   "fact": "What Zara Larsson says one bad joke cost her: $3 million",
+   "src": "Wikipedia: Zara Larsson",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388195204",
+   "extra": true
+  },
+  {
+   "key": "batmanno",
+   "kind": "money",
+   "topic": "screen",
+   "easy": true,
+   "name": "what Michael Keaton turned down to not be Batman a third time",
+   "value": 15000000,
+   "fact": "What Michael Keaton turned down to not be Batman a third time: $15 million",
+   "src": "Wikipedia: Michael Keaton",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1385462849",
+   "extra": true
+  },
+  {
+   "key": "mlkfine",
+   "kind": "money",
+   "topic": "rights",
+   "easy": true,
+   "name": "the fine Martin Luther King could have paid, but he chose jail",
+   "value": 178,
+   "fact": "The fine Martin Luther King could have paid, but he chose jail: $178",
+   "src": "Wikipedia: Martin Luther King Jr.",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388820515",
+   "extra": true
+  },
+  {
+   "key": "mlkjail",
+   "kind": "time",
+   "topic": "rights",
+   "easy": true,
+   "name": "the jail time Martin Luther King chose over a fine",
+   "value": 3888000,
+   "fact": "The jail time Martin Luther King chose over a fine: 45 days",
+   "src": "Wikipedia: Martin Luther King Jr.",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388820515",
+   "extra": true
+  },
+  {
+   "key": "lucascut",
+   "kind": "money",
+   "topic": "screen",
+   "easy": true,
+   "name": "the pay cut George Lucas took so he could own the Star Wars toys",
+   "value": 500000,
+   "fact": "The pay cut George Lucas took so he could own the Star Wars toys: $500,000",
+   "src": "Wikipedia: Star Wars",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388643109",
+   "extra": true
+  },
+  {
+   "key": "venztt",
+   "kind": "money",
+   "topic": "crime",
+   "easy": true,
+   "name": "TikTok’s fine in Venezuela after kids died doing viral challenges",
+   "value": 10000000,
+   "fact": "TikTok’s fine in Venezuela after kids died doing viral challenges: $10 million",
+   "src": "Wikipedia: TikTok",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392075794",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "swankday",
+   "kind": "money",
+   "topic": "screen",
+   "easy": true,
+   "name": "what Hilary Swank got per day for the role that won her an Oscar",
+   "value": 75,
+   "fact": "What Hilary Swank got per day for the role that won her an Oscar: $75",
+   "src": "Wikipedia: Hilary Swank",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388602990",
+   "extra": true
+  },
+  {
+   "key": "reagaids",
+   "kind": "count",
+   "topic": "death",
+   "easy": true,
+   "name": "Americans dead from AIDS before Ronald Reagan gave a speech about it",
+   "value": 20849,
+   "fact": "Americans dead from AIDS before Ronald Reagan gave a speech about it: 20,849",
+   "src": "Wikipedia: Ronald Reagan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388790811",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "btspract",
+   "kind": "time",
+   "topic": "music",
+   "easy": true,
+   "name": "BTS practicing per day before anyone knew them",
+   "value": 54000,
+   "fact": "BTS practicing per day before anyone knew them: 15 h",
+   "src": "Wikipedia: BTS",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388335253",
+   "extra": true
+  },
+  {
+   "key": "gtacrunch",
+   "kind": "time",
+   "topic": "play",
+   "easy": true,
+   "name": "how long some makers of GTA San Andreas worked per day",
+   "value": 61200,
+   "fact": "How long some makers of GTA San Andreas worked per day: 17 h",
+   "src": "Wikipedia: Grand Theft Auto: San Andreas",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388692298",
+   "extra": true
+  },
+  {
+   "key": "nkprisd",
+   "kind": "count",
+   "topic": "death",
+   "easy": true,
+   "name": "people who die in North Korean prison camps in a year",
+   "value": 10000,
+   "fact": "People who die in North Korean prison camps in a year: 10,000",
+   "src": "Wikipedia: North Korea",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388804269",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "goatjail",
+   "kind": "time",
+   "topic": "crime",
+   "easy": true,
+   "name": "jail for the American who burned down Sweden’s giant Christmas goat",
+   "value": 1555200,
+   "fact": "Jail for the American who burned down Sweden’s giant Christmas goat: 18 days",
+   "src": "Wikipedia: Gävle goat",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388874951",
+   "extra": true
+  },
+  {
+   "key": "uashells",
+   "kind": "count",
+   "topic": "power",
+   "easy": true,
+   "name": "shells Russia fired per day at Ukraine during the shortage",
+   "value": 10000,
+   "fact": "Shells Russia fired per day at Ukraine during the shortage: 10,000",
+   "src": "Wikipedia: Russo-Ukrainian war (2022–present)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388633171",
+   "extra": true
+  },
+  {
+   "key": "uashells2",
+   "kind": "count",
+   "topic": "power",
+   "easy": true,
+   "name": "shells Ukraine could afford to fire back per day",
+   "value": 2000,
+   "fact": "Shells Ukraine could afford to fire back per day: 2,000",
+   "src": "Wikipedia: Russo-Ukrainian war (2022–present)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388633171",
+   "extra": true
+  },
+  {
+   "key": "parkjail",
+   "kind": "time",
+   "topic": "power",
+   "easy": true,
+   "name": "the prison sentence for a South Korean president who was corrupt",
+   "value": 757382400,
+   "fact": "The prison sentence for a South Korean president who was corrupt: 24 years",
+   "src": "Wikipedia: South Korea",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388628553",
+   "extra": true
+  },
+  {
+   "key": "snlnow",
+   "kind": "money",
+   "topic": "screen",
+   "easy": true,
+   "name": "what a new Saturday Night Live star got per episode in the 90s",
+   "value": 5000,
+   "fact": "What a new Saturday Night Live star got per episode in the 90s: $5,000",
+   "src": "Wikipedia: Saturday Night Live",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388931133",
+   "extra": true
+  },
+  {
+   "key": "bluestu",
+   "kind": "time",
+   "topic": "sex",
+   "easy": true,
+   "name": "Bonnie Blue’s copycat sleeping with 75 students",
+   "value": 172800,
+   "fact": "Bonnie Blue’s copycat sleeping with 75 students: 48 h",
+   "src": "Wikipedia: Bonnie Blue",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383088141",
+   "modes": [
+    "adult"
+   ],
+   "extra": true
+  },
+  {
+   "key": "demistrip",
+   "kind": "money",
+   "topic": "screen",
+   "easy": true,
+   "name": "what Demi Moore got to play a stripper, a record for a woman",
+   "value": 12500000,
+   "fact": "What Demi Moore got to play a stripper, a record for a woman: $12.5 million",
+   "src": "Wikipedia: Demi Moore",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388849960",
+   "extra": true
   }
  ]
 }
