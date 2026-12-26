@@ -1907,3 +1907,46 @@ count|airrage|travel|flights for every one where a passenger loses it|480|IATA|h
 *money|petcost|animals|what Americans spend on Halloween costumes for their pets per year|1000000000|Audacy|https://www.audacy.com/national/news/us-to-spend-1b-on-pet-costumes|
 *count|tripfake|travel|fake reviews Tripadvisor caught in 2024|2700000|NBC|https://www.nbcdfw.com/news/business/money-report/heres-how-many-fake-reviews-tripadvisor-found-on-its-website-in-2024/3848901/|
 *money|dogcost|animals|one dog, from puppy to grave|34550|Money|https://money.com/cost-of-a-dog-lifetime/|
+*count|swearday|life|times an American swears per day|21|WTOP|https://wtop.com/life-style/2022/09/survey-cursing-is-all-too-common/|
+*count|kissbac|love|bacteria you swap in one 10-second French kiss|80000000|NPR|https://www.npr.org/sections/health-shots/2014/11/17/364054843/whats-in-his-kiss-80-million-bacteria|
+*count|exorcit|faith|Italians asking for an exorcism per year, says a priest|500000|ANSA|https://www.ansa.it/english/news/2018/02/22/exorcist-requests-triple-in-italy_d9bee59f-9608-4c4a-90ba-2917ea8455c1.html|
+*money|rentgf|dating|renting a girlfriend in Japan for one hour|53.81|SoraNews24|https://soranews24.com/2019/05/03/renting-a-girlfriend-in-japan-relationship-goals-or-just-plain-awkward-%E3%80%90video%E3%80%91/|
+*count|moonpoo|space|bags of poop, pee and trash astronauts left on the Moon|96|Space.com|https://www.space.com/weird-stuff-apollo-astronauts-left-moon.html|
+*time|jamist|transport|a driver in Istanbul stuck in traffic per year|118 h|INRIX|https://inrix.com/press-releases/2025-global-traffic-scorecard-us/|
+*time|homecro|home|the average person in Croatia before moving out of their parents’ home|31.3 years|Eurostat|https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20250923-1|
+*time|homefin|home|the average person in Finland before moving out of their parents’ home|21.4 years|Eurostat|https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20240930-2|
+*weight|foodbin|food|food the average person throws away at home per year|79 kg|United Nations|https://news.un.org/en/story/2024/03/1148036|
+*count|mealbin|food|meals thrown away in homes around the world per day|1000000000|United Nations|https://news.un.org/en/story/2024/03/1148036|
+money|everbody|death|the most it costs to bring one dead body down from Mount Everest|200000|Outside|https://www.outsideonline.com/outdoor-adventure/everest/mount-everest-permit-cost-increase-nepal|
+*count|datesman|sex|dates a man wants before sex|5|My Joy Online|https://www.myjoyonline.com/this-is-how-long-most-people-are-waiting-to-have-sex-now/|
+*count|dateswom|sex|dates a woman wants before sex|9|My Joy Online|https://www.myjoyonline.com/this-is-how-long-most-people-are-waiting-to-have-sex-now/|
+money|hitmanau|crime|the average pay for a hitman in Australia|15000|Priceonomics|https://priceonomics.com/?p=4902|
+*time|housewom|home|unpaid housework and childcare a woman does per day|4.3 h|International Labour Organization|https://www.ilo.org/sites/default/files/2024-10/7.%20UDCW%20The%20Gender%20Bias_Infographic.pdf|
+*time|houseman|home|unpaid housework and childcare a man does per day|1.2 h|International Labour Organization|https://www.ilo.org/sites/default/files/2024-10/7.%20UDCW%20The%20Gender%20Bias_Infographic.pdf|
+count|nkout|rights|people who escaped North Korea and made it to the South in 2025|224|The Korea Times|https://www.koreatimes.co.kr/foreignaffairs/northkorea/20260120/224-n-korean-defectors-enter-s-korea-in-2025|
+count|nkoutall|rights|people who ever escaped North Korea and made it to the South|34538|The Korea Times|https://www.koreatimes.co.kr/foreignaffairs/northkorea/20260120/224-n-korean-defectors-enter-s-korea-in-2025|
+*count|penbig|sex|penis enlargement surgeries done in the world in 2013|15414|Newsweek|https://newsweek.com/germany-leads-world-penis-enlargement-surgery-262362|
+*count|weedarr|crime|Americans arrested for having weed on them in 2024|187792|NORML|https://norml.org/blog/2025/10/15/fbi-marijuana-possession-arrests-comprised-over-20-of-all-drug-related-arrests-in-2024/|
+*count|toyhurt|sex|Americans sent to the emergency room by a sex toy per year|1250|Sex and Psychology|https://www.sexandpsychology.com/blog/2021/7/28/when-sex-toys-send-people-to-the-emergency-room/|
+*count|gaokao|school|students taking China’s hardest exam in 2026|12900000|Chinese government|https://english.www.gov.cn/news/202606/03/content_WS6a20211ac6d00ca5f9a0b632.html|
+*count|hairtur|fashion|people who went to Turkey for new hair in 2022|1000000|Daily Sabah|https://www.dailysabah.com/business/economy/around-1m-people-came-to-turkiye-for-hair-transplants-last-year|
+*count|petskill|animals|cats and dogs put down in US shelters in 2025|597000|ASPCA|https://www.aspca.org/helping-people-pets/shelter-intake-and-surrender/pet-statistics|
+*count|organwait|health|Americans who die waiting for a new organ per day|13|Organdonor.gov|https://www.organdonor.gov/learn/organ-donation-statistics|
+*count|jobdead|death|people killed by their job in the world per year|3000000|International Labour Organization|https://www.ilo.org/resource/news/nearly-3-million-people-die-work-related-accidents-and-diseases|
+*count|loveisl|show|people who applied for one series of Love Island|98000|The Courier|https://www.thecourier.co.uk/?p=946573|
+*time|gossip|life|talking about people behind their backs per day|52 min|NPR|https://www.psychologicalscience.org/news/we-gossip-about-52-minutes-a-day-that-may-not-be-as-toxic-as-it-sounds.html|
+*time|cigmin|health|life one cigarette takes from you|20 min|Euronews|https://www.euronews.com/2025/01/08/smoking-a-single-cigarette-can-decrease-your-life-expectancy-by-20-minutes|
+count|hippokill|animals|people killed by hippos per year|500|Science Focus|https://www.sciencefocus.com/nature/most-dangerous-animals|
+*count|moskill|animals|people killed by mosquitoes per year|760000|Our World in Data|https://ourworldindata.org/deadliest-animals|
+count|witch60|death|people killed for being “witches”, 2009 to 2019|20000|The Week|https://theweek.com/culture-life/modern-day-witch-hunts|
+*count|aicheat|school|British students caught cheating with AI in one school year|7000|The Register|https://www.theregister.com/2025/06/16/university_ai_cheating/|
+*count|offline|online|people in the world who still don’t use the internet|2100000000|ITU|https://www.itu.int/en/mediacentre/Pages/PR-2026-11-03-Facts-and-Figures.aspx|
+*time|sheinwk|fashion|a work week for people making Shein clothes, says a Swiss group|75 h|Fortune|https://fortune.com/2024/05/13/shein-china-supplier-working-conditions-excessive-hours-public-eye-report/|
+*count|ldnphone|crime|phones stolen in London in 2025|71391|Mayor of London|https://www.london.gov.uk/met-seizes-hundreds-stolen-phones-thefts-hit-four-year-low|
+*count|kidask|life|questions a small child asks per day|73|MadeForMums|https://madeformums.com/news/children-73-questions-a-day|
+*weight|flyweight|transport|the average person on a plane in Europe|76.3 kg|EASA|https://www.easa.europa.eu/en/node/137232|
+*time|womstop|sex|a woman reaching orgasm, timed by 645 women|13.41 min|Journal of Sexual Medicine|https://pubmed.ncbi.nlm.nih.gov/32044258/|
+*time|closefr|life|hanging out with someone before you’re close friends|200 h|University of Kansas|https://news.ku.edu/2018/03/06/study-reveals-number-hours-it-takes-make-friend|
+*count|rusdead|war|Russian soldiers killed in Ukraine by 2026, says a US think tank|325000|PBS|https://www.pbs.org/newshour/world/report-warns-combined-casualties-in-russias-war-on-ukraine-could-soon-hit-2-million|
+*count|cruisefall|travel|people who went overboard on cruise ships, 2009 to 2019|212|NZ Herald|https://nzherald.co.nz/travel/how-do-people-fall-off-a-cruise-ship/BNERMZ2GBBBAFGP2UIJEEMLUMY|
+*count|nappies|life|diapers a baby fills before it learns to use the toilet|7100|LoveToKnow|https://baby.lovetoknow.com/baby-care/how-many-diapers-does-baby-use-year|
