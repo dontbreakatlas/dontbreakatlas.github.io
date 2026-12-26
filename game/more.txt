@@ -60,8 +60,8 @@ money|etpup|screen|the cost of the E.T. puppet|1500000|Wikipedia: E.T. the Extra
 *time|blairfilm|screen|the movie The Blair Witch Project|81 min|Wikipedia: The Blair Witch Project|https://en.wikipedia.org/w/index.php?oldid=1391618454|
 *money|paranorm|screen|the cost of making Paranormal Activity|15000|Wikipedia: Paranormal Activity|https://en.wikipedia.org/w/index.php?oldid=1390395208|
 *money|paranormp|screen|what the stars of Paranormal Activity were first paid|500|Wikipedia: Paranormal Activity|https://en.wikipedia.org/w/index.php?oldid=1390395208|
-*weight|jptrex|screen|the T. rex robot in Jurassic Park|9000 lb|Wikipedia: Jurassic Park|https://en.wikipedia.org/w/index.php?oldid=1392021326|
-*size|jptrexl|screen|the T. rex robot in Jurassic Park, nose to tail|40 ft|Wikipedia: Jurassic Park|https://en.wikipedia.org/w/index.php?oldid=1392021326|
+*weight|jptrex|screen|the T. rex robot in Jurassic Park|4080 kg|Wikipedia: Jurassic Park|https://en.wikipedia.org/w/index.php?oldid=1392021326|
+*size|jptrexl|screen|the T. rex robot in Jurassic Park, nose to tail|12.2 m|Wikipedia: Jurassic Park|https://en.wikipedia.org/w/index.php?oldid=1392021326|
 *time|jpdino|screen|dinosaurs on screen in the first Jurassic Park|15 min|Wikipedia: Jurassic Park|https://en.wikipedia.org/w/index.php?oldid=1392021326|
 count|toyhours|screen|computer hours it took to make Toy Story|800000|Wikipedia: Toy Story|https://en.wikipedia.org/w/index.php?oldid=1392889195|
 !count|toyframes|screen|frames of animation in Toy Story|114240|Wikipedia: Toy Story|https://en.wikipedia.org/w/index.php?oldid=1392889195|
@@ -71,7 +71,7 @@ count|toyhours|screen|computer hours it took to make Toy Story|800000|Wikipedia:
 money|scarlett|screen|the search for a Scarlett in Gone with the Wind|100000|Wikipedia: Gone with the Wind (film)|https://en.wikipedia.org/w/index.php?oldid=1392831167|
 *money|psychopay|screen|what the star who dies in the shower in Psycho got|25000|Wikipedia: Psycho (1960 film)|https://en.wikipedia.org/w/index.php?oldid=1392955425|
 *time|sawshoot|screen|filming the first Saw|18 days|Wikipedia: Saw (film)|https://en.wikipedia.org/w/index.php?oldid=1391554483|
-*weight|jokerloss|screen|what Joaquin Phoenix lost to play the Joker|52 lb|Wikipedia: Joker (2019 film)|https://en.wikipedia.org/w/index.php?oldid=1392919207|
+*weight|jokerloss|screen|what Joaquin Phoenix lost to play the Joker|24 kg|Wikipedia: Joker (2019 film)|https://en.wikipedia.org/w/index.php?oldid=1392919207|
 *money|barbiepay|screen|what Margot Robbie got paid upfront for Barbie|12500000|Wikipedia: Barbie (film)|https://en.wikipedia.org/w/index.php?oldid=1391693756|
 *money|barbiead|screen|what was spent on ads for the movie Barbie|150000000|Wikipedia: Barbie (film)|https://en.wikipedia.org/w/index.php?oldid=1391693756|
 *money|oppcut|screen|what Robert Downey Jr. got paid upfront for Oppenheimer|4000000|Wikipedia: Oppenheimer (film)|https://en.wikipedia.org/w/index.php?oldid=1392910138|
@@ -164,7 +164,7 @@ money|rrod|play|what fixing dying Xbox 360s cost Microsoft|1150000000|Wikipedia:
 *count|jengapcs|play|wooden blocks in Jenga|54|Wikipedia: Jenga|https://en.wikipedia.org/w/index.php?oldid=1392270262|
 *money|wsopmain|play|what the winner of the 2014 World Series of Poker got|10000000|Wikipedia: World Series of Poker|https://en.wikipedia.org/w/index.php?oldid=1392585503|
 *count|etch|play|Etch A Sketches sold|100000000|Wikipedia: Etch a Sketch|https://en.wikipedia.org/w/index.php?oldid=1392354376|
-size|frisb|play|the farthest frisbee throw|1109 ft|Wikipedia: Frisbee|https://en.wikipedia.org/w/index.php?oldid=1391727698|sport
+size|frisb|play|the farthest frisbee throw|338 m|Wikipedia: Frisbee|https://en.wikipedia.org/w/index.php?oldid=1391727698|sport
 money|supersoak|play|what a NASA engineer won over his toy, the Super Soaker|73000000|Wikipedia: Super Soaker|https://en.wikipedia.org/w/index.php?oldid=1343644824|
 money|gijoe|play|the prototype of the first G.I. Joe|200001|Wikipedia: G.I. Joe|https://en.wikipedia.org/w/index.php?oldid=1392524385|
 *money|tickle|play|what scalpers asked for a $29 Tickle Me Elmo in 1996|1500|Wikipedia: Tickle Me Elmo|https://en.wikipedia.org/w/index.php?oldid=1388382446|
@@ -174,7 +174,7 @@ money|bratz|play|what Mattel had to pay the makers of Bratz|310000000|Wikipedia:
 *count|lawnd|play|people sent to US hospitals by lawn darts in eight years|6100|Wikipedia: Lawn darts|https://en.wikipedia.org/w/index.php?oldid=1392897033|dark
 *money|atomkit|play|the 1950 kids’ toy that came with real uranium|49.50|Wikipedia: Gilbert U-238 Atomic Energy Laboratory|https://en.wikipedia.org/w/index.php?oldid=1337730816|
 count|atomsold|play|kids’ science sets with real uranium sold|5000|Wikipedia: Gilbert U-238 Atomic Energy Laboratory|https://en.wikipedia.org/w/index.php?oldid=1337730816|
-*size|pogoj|play|the height people can jump on an extreme pogo stick|10 ft|Wikipedia: Pogo stick|https://en.wikipedia.org/w/index.php?oldid=1388833778|
+*size|pogoj|play|the height people can jump on an extreme pogo stick|3 m|Wikipedia: Pogo stick|https://en.wikipedia.org/w/index.php?oldid=1388833778|
 time|pinban|play|pinball machines being illegal in Los Angeles|35 years|Wikipedia: Pinball|https://en.wikipedia.org/w/index.php?oldid=1388625383|
 *count|sudmin|play|fewest numbers a Sudoku can start with|17|Wikipedia: Sudoku|https://en.wikipedia.org/w/index.php?oldid=1391870327|
 *size|flacc|sex|the average soft human penis|9.16 cm|Wikipedia: Human penis size|https://en.wikipedia.org/w/index.php?oldid=1392919886|body
@@ -247,7 +247,7 @@ count|tutco|death|things found in King Tut’s tomb|5000|Wikipedia: Tutankhamun|
 *count|taipan|death|grown men one inland taipan bite could kill|100|Wikipedia: Inland taipan|https://en.wikipedia.org/w/index.php?oldid=1387896227|animals
 *weight|demonc|death|the plutonium “demon core” that killed two scientists|6.2 kg|Wikipedia: Demon core|https://en.wikipedia.org/w/index.php?oldid=1390791939|science
 !size|demons|death|the plutonium “demon core” that killed two scientists|8.9 cm|Wikipedia: Demon core|https://en.wikipedia.org/w/index.php?oldid=1390791939|science
-*weight|nfoot|power|the US president’s nuclear “football” bag|45 lb|Wikipedia: Nuclear football|https://en.wikipedia.org/w/index.php?oldid=1388639672|
+*weight|nfoot|power|the US president’s nuclear “football” bag|20.4 kg|Wikipedia: Nuclear football|https://en.wikipedia.org/w/index.php?oldid=1388639672|
 *time|doomsd|death|the time left to midnight on the Doomsday Clock, 2026|85 s|Wikipedia: Doomsday Clock|https://en.wikipedia.org/w/index.php?oldid=1392235734|power
 !count|svalb|nature|kinds of seeds the doomsday vault in Norway has room for|4500000|Wikipedia: Svalbard Global Seed Vault|https://en.wikipedia.org/w/index.php?oldid=1389051902|dark
 *count|berlws|history|people who escaped over the Berlin Wall|5000|Wikipedia: Berlin Wall|https://en.wikipedia.org/w/index.php?oldid=1392865720|
@@ -257,7 +257,7 @@ count|tutco|death|things found in King Tut’s tomb|5000|Wikipedia: Tutankhamun|
 *count|lobot|death|lobotomies done in the US|40000|Wikipedia: Lobotomy|https://en.wikipedia.org/w/index.php?oldid=1392281428|health
 *count|smallp|death|people killed by smallpox in its last 100 years|300000000|Wikipedia: Smallpox|https://en.wikipedia.org/w/index.php?oldid=1391122290|health
 *count|dancep|death|people who couldn’t stop dancing in the plague of 1518|400|Wikipedia: Dancing plague of 1518|https://en.wikipedia.org/w/index.php?oldid=1392786853|history
-*size|molassh|death|the wave of molasses that hit Boston in 1919|25 ft|Wikipedia: Great Molasses Flood|https://en.wikipedia.org/w/index.php?oldid=1390523877|history
+*size|molassh|death|the wave of molasses that hit Boston in 1919|7.6 m|Wikipedia: Great Molasses Flood|https://en.wikipedia.org/w/index.php?oldid=1390523877|history
 !count|beerfl|death|liters of beer that flooded a London street in 1814|580000|Wikipedia: London Beer Flood|https://en.wikipedia.org/w/index.php?oldid=1384634169|history
 *count|beerd|death|people killed by the London beer flood|8|Wikipedia: London Beer Flood|https://en.wikipedia.org/w/index.php?oldid=1384634169|history
 count|halifx|death|people killed when two ships crashed in Halifax in 1917|1782|Wikipedia: Halifax Explosion|https://en.wikipedia.org/w/index.php?oldid=1390193083|history
@@ -329,9 +329,9 @@ count|seahb|animals|babies a male seahorse can give birth to|1500|Wikipedia: Sea
 *time|annan|love|the age of Anna Nicole Smith’s billionaire husband at the wedding|89 years|Wikipedia: Anna Nicole Smith|https://en.wikipedia.org/w/index.php?oldid=1392242001|show
 *money|diana|love|what Charles and Diana’s wedding cost|48000000|Wikipedia: Wedding of Prince Charles and Lady Diana Spencer|https://en.wikipedia.org/w/index.php?oldid=1391474270|power
 *count|dianav|love|people who watched Charles and Diana get married|750000000|Wikipedia: Wedding of Prince Charles and Lady Diana Spencer|https://en.wikipedia.org/w/index.php?oldid=1391474270|power
-*size|dianad|love|the train on Princess Diana’s wedding dress|25 ft|Wikipedia: Wedding of Prince Charles and Lady Diana Spencer|https://en.wikipedia.org/w/index.php?oldid=1391474270|fashion
+*size|dianad|love|the train on Princess Diana’s wedding dress|7.6 m|Wikipedia: Wedding of Prince Charles and Lady Diana Spencer|https://en.wikipedia.org/w/index.php?oldid=1391474270|fashion
 *time|priap|sex|an erection doctors call an emergency|4 h|Wikipedia: Priapism|https://en.wikipedia.org/w/index.php?oldid=1387866310|health
-*size|corset|fashion|the smallest waist ever, in a corset|13 in|Wikipedia: Corset|https://en.wikipedia.org/w/index.php?oldid=1389918321|adult
+*size|corset|fashion|the smallest waist ever, in a corset|33 cm|Wikipedia: Corset|https://en.wikipedia.org/w/index.php?oldid=1389918321|adult
 *money|prettyw|screen|what Vivian charges for the whole week in Pretty Woman|3000|Wikipedia: Pretty Woman|https://en.wikipedia.org/w/index.php?oldid=1389190781|adult
 *money|sharons|screen|what Sharon Stone got for Basic Instinct|500000|Wikipedia: Basic Instinct|https://en.wikipedia.org/w/index.php?oldid=1392295862|adult
 *money|magicm|screen|the cost of making the stripper movie Magic Mike|7000000|Wikipedia: Magic Mike|https://en.wikipedia.org/w/index.php?oldid=1392457249|adult
@@ -371,7 +371,7 @@ count|celebp|online|private celebrity photos leaked in one 2014 hack|500|Wikiped
 *money|ryanw|online|what the toy channel Ryan’s World earned in a year|26000000|Wikipedia: Ryan's World|https://en.wikipedia.org/w/index.php?oldid=1392361553|play
 *count|flightr|online|people tracking Nancy Pelosi’s plane online as it landed in Taiwan|708000|Wikipedia: Flightradar24|https://en.wikipedia.org/w/index.php?oldid=1391637348|travel
 *money|segw|tech|a Segway when it came out|5000|Wikipedia: Segway|https://en.wikipedia.org/w/index.php?oldid=1392892572|
-*speed|segws|tech|a Segway|12.5 mph|Wikipedia: Segway|https://en.wikipedia.org/w/index.php?oldid=1392892572|
+*speed|segws|tech|a Segway|20 km/h|Wikipedia: Segway|https://en.wikipedia.org/w/index.php?oldid=1392892572|
 *speed|conc|transport|the passenger jet Concorde|2179 km/h|Wikipedia: Concorde|https://en.wikipedia.org/w/index.php?oldid=1392992183|history
 *count|waymod|tech|driverless Waymo rides in a week|500000|Wikipedia: Waymo|https://en.wikipedia.org/w/index.php?oldid=1392516624|transport
 *money|interv|online|the cost of The Interview, the movie that got Sony hacked|44000000|Wikipedia: The Interview|https://en.wikipedia.org/w/index.php?oldid=1391322559|screen,dark
@@ -487,14 +487,14 @@ count|stuxn|tech|Iranian nuclear machines wrecked by one computer virus|1000|Wik
 count|waymot|tech|parking tickets driverless Waymos got in San Francisco in 2024|589|Wikipedia: Waymo|https://en.wikipedia.org/w/index.php?oldid=1392516624|crime
 time|passcr|tech|a computer cracking half of all stolen MySpace passwords|8 h|Wikipedia: Password|https://en.wikipedia.org/w/index.php?oldid=1390895694|crime
 *count|selfoscar|online|retweets of Ellen’s Oscars selfie in a day|2800000|Wikipedia: Selfie|https://en.wikipedia.org/w/index.php?oldid=1389133693|show
-*size|atlasr|tech|the robot Atlas from Boston Dynamics|5 ft|Wikipedia: Boston Dynamics|https://en.wikipedia.org/w/index.php?oldid=1392923127|
+*size|atlasr|tech|the robot Atlas from Boston Dynamics|1.5 m|Wikipedia: Boston Dynamics|https://en.wikipedia.org/w/index.php?oldid=1392923127|
 count|whacw|play|points to win Whac-A-Mole|150|Wikipedia: Whac-A-Mole|https://en.wikipedia.org/w/index.php?oldid=1391130014|
 *count|sexyr40|sex|times couples in their 40s have sex in a year|69|Wikipedia: Human sexual activity|https://en.wikipedia.org/w/index.php?oldid=1387799369|love
 !size|bbhead|sex|a baby’s head on its way out|9.5 cm|Wikipedia: Vulva|https://en.wikipedia.org/w/index.php?oldid=1391475993|body
 !count|tatn|body|pokes per second from a tattoo needle|150|Wikipedia: Tattoo|https://en.wikipedia.org/w/index.php?oldid=1391981828|adult
 !count|piercm|body|piercings the most pierced woman had in 2009|6005|Wikipedia: Body piercing|https://en.wikipedia.org/w/index.php?oldid=1391679636|adult
 !count|piercd|body|piercings one man got in 8 hours|1015|Wikipedia: Body piercing|https://en.wikipedia.org/w/index.php?oldid=1391679636|adult
-!size|crabs|sex|the walk a crab louse can do on your body|10 in|Wikipedia: Pubic hair|https://en.wikipedia.org/w/index.php?oldid=1389463011|animals
+!size|crabs|sex|the walk a crab louse can do on your body|25 cm|Wikipedia: Pubic hair|https://en.wikipedia.org/w/index.php?oldid=1389463011|animals
 *count|gangch|sex|men in porn’s first “world’s biggest gangbang”|251|Wikipedia: Gang bang|https://en.wikipedia.org/w/index.php?oldid=1391188418|
 !size|polew|sex|a stripper pole, across|50 mm|Wikipedia: Pole dance|https://en.wikipedia.org/w/index.php?oldid=1392428826|sport
 *money|fiftyw|sex|what the Fifty Shades movie made in its first weekend|85100000|Wikipedia: Fifty Shades of Grey (film)|https://en.wikipedia.org/w/index.php?oldid=1392641229|screen
@@ -558,8 +558,8 @@ money|clintj|sex|what Bill Clinton paid Paula Jones to settle|850000|Wikipedia: 
 !count|vasecm|sex|people relying on a man’s vasectomy to not get pregnant|28000000|Wikipedia: Vasectomy|https://en.wikipedia.org/w/index.php?oldid=1391518863|body
 !money|vasrev|sex|undoing a vasectomy in the US|10000|Wikipedia: Vasectomy|https://en.wikipedia.org/w/index.php?oldid=1391518863|body,money
 !count|magicw|sex|Magic Wand vibrators sold in the US in 2014|250000|Wikipedia: Hitachi Magic Wand|https://en.wikipedia.org/w/index.php?oldid=1371790660|tech
-!size|magicwl|sex|a Magic Wand vibrator|12 in|Wikipedia: Hitachi Magic Wand|https://en.wikipedia.org/w/index.php?oldid=1371790660|tech
-!weight|magicwt|sex|a Magic Wand vibrator|1.2 lb|Wikipedia: Hitachi Magic Wand|https://en.wikipedia.org/w/index.php?oldid=1371790660|tech
+!size|magicwl|sex|a Magic Wand vibrator|30 cm|Wikipedia: Hitachi Magic Wand|https://en.wikipedia.org/w/index.php?oldid=1371790660|tech
+!weight|magicwt|sex|a Magic Wand vibrator|540 g|Wikipedia: Hitachi Magic Wand|https://en.wikipedia.org/w/index.php?oldid=1371790660|tech
 !money|wiltp|sport|what Wilt Chamberlain made as an NBA rookie|30000|Wikipedia: Wilt Chamberlain|https://en.wikipedia.org/w/index.php?oldid=1392557621|money
 !money|brokes|love|the two shirts from Brokeback Mountain|101100.51|Wikipedia: Brokeback Mountain|https://en.wikipedia.org/w/index.php?oldid=1392856022|screen
 *money|apiem|screen|what the first American Pie made|235500000|Wikipedia: American Pie (film)|https://en.wikipedia.org/w/index.php?oldid=1392066730|adult
@@ -601,7 +601,7 @@ money|kinec|play|the Xbox Kinect camera when it came out|150|Wikipedia: Kinect|h
 money|fnaf|play|what the Five Nights at Freddy’s movie made|300000000|Wikipedia: Five Nights at Freddy's|https://en.wikipedia.org/w/index.php?oldid=1392475547|show
 *money|chucke|play|what Chuck E. Cheese was sold for in 2014|950000000|Wikipedia: Chuck E. Cheese|https://en.wikipedia.org/w/index.php?oldid=1392165596|food
 !count|arcjp|play|arcades in Japan in 1986|26000|Wikipedia: Arcade game|https://en.wikipedia.org/w/index.php?oldid=1383143329|
-size|bungeeh|play|the highest bungee jump, from a helicopter|9000 ft|Wikipedia: Bungee jumping|https://en.wikipedia.org/w/index.php?oldid=1390240050|sport
+size|bungeeh|play|the highest bungee jump, from a helicopter|2740 m|Wikipedia: Bungee jumping|https://en.wikipedia.org/w/index.php?oldid=1390240050|sport
 !count|kites|play|kites children in Gaza flew at once for a record|12350|Wikipedia: Kite|https://en.wikipedia.org/w/index.php?oldid=1391500004|sport
 *money|operg|play|what the inventor of Operation got for the game|500|Wikipedia: Operation (game)|https://en.wikipedia.org/w/index.php?oldid=1389761298|
 *count|trivs|play|Trivial Pursuit games sold|100000000|Wikipedia: Trivial Pursuit|https://en.wikipedia.org/w/index.php?oldid=1388872663|
@@ -687,7 +687,7 @@ money|comet|death|the cash comet cult members carried when they died “to ride 
 *money|ringd|love|what jewelers say Americans pay for an engagement ring|4000|Wikipedia: Engagement ring|https://en.wikipedia.org/w/index.php?oldid=1391550121|fashion
 *size|anglrm|sex|a male anglerfish that spends its life stuck to its mate|7.3 mm|Wikipedia: Anglerfish|https://en.wikipedia.org/w/index.php?oldid=1392536729|animals
 *time|priapl|sex|an erection that does permanent damage|48 h|Wikipedia: Priapism|https://en.wikipedia.org/w/index.php?oldid=1387866310|health,body
-*size|heels|fashion|the tallest shoes women wore in 1430|15 in|Wikipedia: High-heeled shoe|https://en.wikipedia.org/w/index.php?oldid=1392218684|adult
+*size|heels|fashion|the tallest shoes women wore in 1430|38 cm|Wikipedia: High-heeled shoe|https://en.wikipedia.org/w/index.php?oldid=1392218684|adult
 *money|bunny|sex|what one guy paid for his favorite Nevada brothel|700000|Wikipedia: Moonlite Bunny Ranch|https://en.wikipedia.org/w/index.php?oldid=1390148156|money
 *money|sexspace|sex|what a porn site asked for to film sex in space|3400000|Wikipedia: Sex in space|https://en.wikipedia.org/w/index.php?oldid=1388376358|space,net
 *money|sexspacr|sex|what fans really gave to film sex in space|236086|Wikipedia: Sex in space|https://en.wikipedia.org/w/index.php?oldid=1388376358|space,net
@@ -722,10 +722,10 @@ money|jobsatw|tech|what Steve Jobs gave Steve Wozniak for their Atari job|375|Wi
 size|guineaw|death|the worm that slowly crawls out through your skin|80 cm|Wikipedia: Dracunculus medinensis|https://en.wikipedia.org/w/index.php?oldid=1388470458|
 *size|berlwl|power|the wall around West Berlin|155 km|Wikipedia: Berlin Wall|https://en.wikipedia.org/w/index.php?oldid=1392865720|
 *weight|laikaw|death|Laika, the dog sent into space to die|5 kg|Wikipedia: Laika|https://en.wikipedia.org/w/index.php?oldid=1384602357|
-*weight|bowlb|play|the heaviest bowling ball you’re allowed to use|16 lb|Wikipedia: Bowling ball|https://en.wikipedia.org/w/index.php?oldid=1361608950|
+*weight|bowlb|play|the heaviest bowling ball you’re allowed to use|7.3 kg|Wikipedia: Bowling ball|https://en.wikipedia.org/w/index.php?oldid=1361608950|
 weight|shutw|play|a badminton birdie|5 g|Wikipedia: Badminton|https://en.wikipedia.org/w/index.php?oldid=1387994215|
 *weight|tennw|play|a tennis ball|57 g|Wikipedia: Badminton|https://en.wikipedia.org/w/index.php?oldid=1387994215|
-*speed|tennsv|play|one of the fastest tennis serves ever|163.4 mph|Wikipedia: Badminton|https://en.wikipedia.org/w/index.php?oldid=1387994215|
+*speed|tennsv|play|one of the fastest tennis serves ever|263 km/h|Wikipedia: Badminton|https://en.wikipedia.org/w/index.php?oldid=1387994215|
 weight|collyer|death|junk in the house where two hoarder brothers died|280000 lb|Wikipedia: Collyer brothers|https://en.wikipedia.org/w/index.php?oldid=1387388223|
 *time|wimblong|play|the longest tennis match ever|665 min|Wikipedia: Isner–Mahut match at the 2010 Wimbledon Championships|https://en.wikipedia.org/w/index.php?oldid=1388425747|
 !count|usprison|crime|people in US prisons at the end of 2023|1254200|Wikipedia: Incarceration in the United States|https://en.wikipedia.org/w/index.php?oldid=1392656872|
@@ -1175,7 +1175,7 @@ time|jfkfilm|history|the home video of President Kennedy getting shot|26 s|Wikip
 !money|trumpkid|power|what Donald Trump’s dad paid him a year as a child|20000|Wikipedia: Donald Trump|https://en.wikipedia.org/w/index.php?oldid=1392966437|dark
 size|sharkl|nature|the length of the longest great white shark reliably measured|6.02 m|Wikipedia: Great white shark|https://en.wikipedia.org/w/index.php?oldid=1392633680|dark
 !weight|sharkw|nature|the biggest shark ever caught with a fishing rod|1208 kg|Wikipedia: Great white shark|https://en.wikipedia.org/w/index.php?oldid=1392633680|dark
-!speed|everwind|nature|the strongest wind measured on top of Mount Everest|175 mph|Wikipedia: Mount Everest|https://en.wikipedia.org/w/index.php?oldid=1392692180|dark
+!speed|everwind|nature|the strongest wind measured on top of Mount Everest|282 km/h|Wikipedia: Mount Everest|https://en.wikipedia.org/w/index.php?oldid=1392692180|dark
 count|wwone|history|people killed in World War I, at most|22000000|Wikipedia: World War I|https://en.wikipedia.org/w/index.php?oldid=1391947648|dark
 !count|ddayb|history|landing boats used on D-Day|5000|Wikipedia: Normandy landings|https://en.wikipedia.org/w/index.php?oldid=1386946425|dark
 !money|mhsearch|death|what the search for lost flight MH370 cost, at most|160000000|Wikipedia: Malaysia Airlines Flight 370|https://en.wikipedia.org/w/index.php?oldid=1393046322|dark
@@ -1225,7 +1225,7 @@ money|mrobbie|screen|what Margot Robbie made from the movie Barbie in the end|50
 money|kpopdh|screen|what Netflix paid for the movie KPop Demon Hunters|125000000|Wikipedia: KPop Demon Hunters|https://en.wikipedia.org/w/index.php?oldid=1393028347|
 count|bbpilot|screen|people who watched the first Breaking Bad episode on TV|1400000|Wikipedia: Breaking Bad|https://en.wikipedia.org/w/index.php?oldid=1391454795|
 *count|bbfinal|screen|people who watched the last Breaking Bad episode on TV|10300000|Wikipedia: Breaking Bad|https://en.wikipedia.org/w/index.php?oldid=1391454795|
-*weight|balelost|screen|what Christian Bale lost to play a man who can’t sleep|62 lb|Wikipedia: The Machinist|https://en.wikipedia.org/w/index.php?oldid=1388636826|
+*weight|balelost|screen|what Christian Bale lost to play a man who can’t sleep|28 kg|Wikipedia: The Machinist|https://en.wikipedia.org/w/index.php?oldid=1388636826|
 !count|spdolls|screen|SpongeBob dolls sold per week in 2002|75000|Wikipedia: SpongeBob SquarePants|https://en.wikipedia.org/w/index.php?oldid=1392551204|
 !money|terrif|screen|the cost of making the killer clown movie Terrifier 3|2000000|Wikipedia: Terrifier 3|https://en.wikipedia.org/w/index.php?oldid=1390974894|
 !money|peppab|screen|what Hasbro paid for the company behind Peppa Pig|3800000000|Wikipedia: Peppa Pig|https://en.wikipedia.org/w/index.php?oldid=1390339017|
