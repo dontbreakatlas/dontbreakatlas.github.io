@@ -21054,7 +21054,7 @@
   {
    "key": "workdead",
    "kind": "count",
-   "topic": "work",
+   "topic": "death",
    "easy": true,
    "name": "people worldwide who died from working too much in 2016",
    "value": 745194,
@@ -21223,6 +21223,870 @@
    "url": "https://en.wikipedia.org/w/index.php?oldid=1390386866",
    "modes": [
     "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "epjail1",
+   "kind": "time",
+   "topic": "crime",
+   "easy": true,
+   "name": "Jeffrey Epstein’s jail time the first time he was convicted",
+   "value": 34187400,
+   "fact": "Jeffrey Epstein’s jail time the first time he was convicted: 13 months",
+   "src": "Wikipedia: Jeffrey Epstein",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393341435",
+   "extra": true
+  },
+  {
+   "key": "maxwellj",
+   "kind": "time",
+   "topic": "crime",
+   "easy": true,
+   "name": "Ghislaine Maxwell’s prison sentence for helping Jeffrey Epstein",
+   "value": 631152000,
+   "fact": "Ghislaine Maxwell’s prison sentence for helping Jeffrey Epstein: 20 years",
+   "src": "Wikipedia: Ghislaine Maxwell",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393281039",
+   "extra": true
+  },
+  {
+   "key": "epwomen",
+   "kind": "count",
+   "topic": "crime",
+   "easy": true,
+   "name": "women paid by Jeffrey Epstein’s estate after he died",
+   "value": 200,
+   "fact": "Women paid by Jeffrey Epstein’s estate after he died: 200",
+   "src": "Wikipedia: Jeffrey Epstein",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393341435",
+   "extra": true
+  },
+  {
+   "key": "laneyj",
+   "kind": "time",
+   "topic": "crime",
+   "easy": true,
+   "name": "Tory Lanez’s prison sentence for shooting Megan Thee Stallion",
+   "value": 315576000,
+   "fact": "Tory Lanez’s prison sentence for shooting Megan Thee Stallion: 10 years",
+   "src": "Wikipedia: Tory Lanez",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389653908",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "tekashi",
+   "kind": "time",
+   "topic": "crime",
+   "easy": true,
+   "name": "the prison sentence 6ix9ine faced before he snitched",
+   "value": 1483207200,
+   "fact": "The prison sentence 6ix9ine faced before he snitched: 47 years",
+   "src": "Wikipedia: 6ix9ine",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392565072",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "tekashi2",
+   "kind": "time",
+   "topic": "crime",
+   "easy": true,
+   "name": "the prison sentence 6ix9ine got after he snitched",
+   "value": 63115200,
+   "fact": "The prison sentence 6ix9ine got after he snitched: 2 years",
+   "src": "Wikipedia: 6ix9ine",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392565072",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "kimrob",
+   "kind": "money",
+   "topic": "crime",
+   "easy": true,
+   "name": "the jewelry robbers stole while Kim Kardashian lay tied up",
+   "value": 10000000,
+   "fact": "The jewelry robbers stole while Kim Kardashian lay tied up: $10 million",
+   "src": "Wikipedia: Kim Kardashian",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392395346",
+   "modes": [
+    "show",
+    "net"
+   ],
+   "extra": true
+  },
+  {
+   "key": "kyliebook",
+   "kind": "count",
+   "topic": "books",
+   "name": "copies Kylie Jenner’s novel sold in its first four months",
+   "value": 13000,
+   "fact": "Copies Kylie Jenner’s novel sold in its first four months: 13,000",
+   "src": "Wikipedia: Kylie Jenner",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392227738",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "kylieage",
+   "kind": "money",
+   "topic": "wealth",
+   "easy": true,
+   "name": "what Kylie Jenner was worth at 21, according to Forbes",
+   "value": 1000000000,
+   "fact": "What Kylie Jenner was worth at 21, according to Forbes: $1 billion",
+   "src": "Wikipedia: Kylie Jenner",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392227738",
+   "modes": [
+    "net"
+   ],
+   "extra": true
+  },
+  {
+   "key": "deppwin",
+   "kind": "money",
+   "topic": "crime",
+   "easy": true,
+   "name": "what the jury gave Johnny Depp for beating Amber Heard in court",
+   "value": 10350000,
+   "fact": "What the jury gave Johnny Depp for beating Amber Heard in court: $10.3 million",
+   "src": "Wikipedia: Depp v. Heard",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392810188",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "heardwin",
+   "kind": "money",
+   "topic": "crime",
+   "easy": true,
+   "name": "what the jury gave Amber Heard for losing to Johnny Depp",
+   "value": 2000000,
+   "fact": "What the jury gave Amber Heard for losing to Johnny Depp: $2 million",
+   "src": "Wikipedia: Depp v. Heard",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392810188",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "cryptofbi",
+   "kind": "money",
+   "topic": "crime",
+   "easy": true,
+   "name": "the FBI’s reward for finding the “Cryptoqueen”",
+   "value": 5000000,
+   "fact": "The FBI’s reward for finding the “Cryptoqueen”: $5 million",
+   "src": "Wikipedia: Ruja Ignatova",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387489794",
+   "modes": [
+    "net"
+   ],
+   "extra": true
+  },
+  {
+   "key": "slaveprice",
+   "kind": "money",
+   "topic": "rights",
+   "easy": true,
+   "name": "the price of one human being sold as a slave today",
+   "value": 90,
+   "fact": "The price of one human being sold as a slave today: $90",
+   "src": "Wikipedia: Slavery in the 21st century",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389268833",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "slave1809",
+   "kind": "money",
+   "topic": "rights",
+   "name": "the price of one slave in America in 1809, in today’s money",
+   "value": 40000,
+   "fact": "The price of one slave in America in 1809, in today’s money: $40,000",
+   "src": "Wikipedia: Slavery in the 21st century",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389268833",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "fakefb",
+   "kind": "count",
+   "topic": "online",
+   "easy": true,
+   "name": "fake accounts Facebook deleted in just half a year",
+   "value": 3000000000,
+   "fact": "Fake accounts Facebook deleted in just half a year: 3 billion",
+   "src": "Wikipedia: Facebook",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392093747",
+   "extra": true
+  },
+  {
+   "key": "spam1",
+   "kind": "count",
+   "topic": "online",
+   "name": "people who got the very first spam email, in 1978",
+   "value": 600,
+   "fact": "People who got the very first spam email, in 1978: 600",
+   "src": "Wikipedia: Email spam",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386299411",
+   "extra": true
+  },
+  {
+   "key": "spam1m",
+   "kind": "money",
+   "topic": "online",
+   "easy": true,
+   "name": "sales made by the very first spam email",
+   "value": 13000000,
+   "fact": "Sales made by the very first spam email: $13 million",
+   "src": "Wikipedia: Email spam",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386299411",
+   "extra": true
+  },
+  {
+   "key": "xstaff",
+   "kind": "count",
+   "topic": "online",
+   "easy": true,
+   "name": "people working at Twitter when Elon Musk was done firing",
+   "value": 1500,
+   "fact": "People working at Twitter when Elon Musk was done firing: 1,500",
+   "src": "Wikipedia: Twitter under Elon Musk",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391418491",
+   "extra": true
+  },
+  {
+   "key": "trumptax",
+   "kind": "money",
+   "topic": "power",
+   "easy": true,
+   "name": "what Donald Trump paid in US income tax for all of 2016",
+   "value": 750,
+   "fact": "What Donald Trump paid in US income tax for all of 2016: $750",
+   "src": "Wikipedia: Tax returns of Donald Trump",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392808774",
+   "extra": true
+  },
+  {
+   "key": "trumphair",
+   "kind": "money",
+   "topic": "power",
+   "easy": true,
+   "name": "what Donald Trump took off his taxes for haircuts",
+   "value": 70000,
+   "fact": "What Donald Trump took off his taxes for haircuts: $70,000",
+   "src": "Wikipedia: Tax returns of Donald Trump",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392808774",
+   "extra": true
+  },
+  {
+   "key": "trumplies",
+   "kind": "count",
+   "topic": "power",
+   "easy": true,
+   "name": "false or misleading things Donald Trump said as president, by one count",
+   "value": 30573,
+   "fact": "False or misleading things Donald Trump said as president, by one count: 30,573",
+   "src": "Wikipedia: False or misleading statements by Donald Trump",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391408537",
+   "extra": true
+  },
+  {
+   "key": "mugshot",
+   "kind": "money",
+   "topic": "power",
+   "easy": true,
+   "name": "what Donald Trump raised in three days thanks to his mugshot",
+   "value": 7100000,
+   "fact": "What Donald Trump raised in three days thanks to his mugshot: $7.1 million",
+   "src": "Wikipedia: Mug shot of Donald Trump",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389784850",
+   "modes": [
+    "net"
+   ],
+   "extra": true
+  },
+  {
+   "key": "trumpcoin",
+   "kind": "money",
+   "topic": "crypto",
+   "easy": true,
+   "name": "what the Trump meme coin was worth all together at its craziest",
+   "value": 27000000000,
+   "fact": "What the Trump meme coin was worth all together at its craziest: $27 billion",
+   "src": "Wikipedia: $Trump",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389537026",
+   "extra": true
+  },
+  {
+   "key": "biblemake",
+   "kind": "money",
+   "topic": "faith",
+   "name": "what it cost to make one Donald Trump Bible in China",
+   "value": 3,
+   "fact": "What it cost to make one Donald Trump Bible in China: $3",
+   "src": "Wikipedia: God Bless the U.S.A. Bible",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1381566110",
+   "extra": true
+  },
+  {
+   "key": "biblesell",
+   "kind": "money",
+   "topic": "faith",
+   "easy": true,
+   "name": "the price of one Donald Trump Bible",
+   "value": 60,
+   "fact": "The price of one Donald Trump Bible: $60",
+   "src": "Wikipedia: God Bless the U.S.A. Bible",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1381566110",
+   "extra": true
+  },
+  {
+   "key": "elonsec",
+   "kind": "money",
+   "topic": "crime",
+   "easy": true,
+   "name": "Elon Musk’s own fine over a tweet about Tesla",
+   "value": 20000000,
+   "fact": "Elon Musk’s own fine over a tweet about Tesla: $20 million",
+   "src": "Wikipedia: Elon Musk",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393122228",
+   "modes": [
+    "net"
+   ],
+   "extra": true
+  },
+  {
+   "key": "thaiking",
+   "kind": "time",
+   "topic": "power",
+   "easy": true,
+   "name": "prison for insulting the king of Thailand, the record in 2021",
+   "value": 1356976800,
+   "fact": "Prison for insulting the king of Thailand, the record in 2021: 43 years",
+   "src": "Wikipedia: Lèse-majesté in Thailand",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390889910",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "canes",
+   "kind": "count",
+   "topic": "power",
+   "easy": true,
+   "name": "hits with a cane a judge in Singapore can give you in one trial",
+   "value": 24,
+   "fact": "Hits with a cane a judge in Singapore can give you in one trial: 24",
+   "src": "Wikipedia: Caning in Singapore",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393294254",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "nkarmyt",
+   "kind": "time",
+   "topic": "power",
+   "easy": true,
+   "name": "the time men have to spend in North Korea’s army",
+   "value": 315576000,
+   "fact": "The time men have to spend in North Korea’s army: 10 years",
+   "src": "Wikipedia: Korean People's Army",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392763651",
+   "extra": true
+  },
+  {
+   "key": "nktv",
+   "kind": "count",
+   "topic": "power",
+   "name": "main TV channels you get to pick from in North Korea",
+   "value": 4,
+   "fact": "Main TV channels you get to pick from in North Korea: 4",
+   "src": "Wikipedia: Television in North Korea",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384924910",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "kimstatue",
+   "kind": "size",
+   "topic": "power",
+   "name": "the height of the giant Kim statue in North Korea people bow to",
+   "value": 22,
+   "fact": "The height of the giant Kim statue in North Korea people bow to: 22 m",
+   "src": "Wikipedia: Mansudae Grand Monument",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1362118803",
+   "extra": true
+  },
+  {
+   "key": "hitlerplot",
+   "kind": "count",
+   "topic": "power",
+   "easy": true,
+   "name": "plots to kill Hitler that have been uncovered",
+   "value": 42,
+   "fact": "Plots to kill Hitler that have been uncovered: 42",
+   "src": "Wikipedia: Assassination attempts on Adolf Hitler",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391158024",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "sparrows",
+   "kind": "count",
+   "topic": "animals",
+   "easy": true,
+   "name": "sparrows China killed after Mao declared war on them",
+   "value": 1000000000,
+   "fact": "Sparrows China killed after Mao declared war on them: 1 billion",
+   "src": "Wikipedia: Four Pests campaign",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383987637",
+   "extra": true
+  },
+  {
+   "key": "vegaslose",
+   "kind": "money",
+   "topic": "money",
+   "easy": true,
+   "name": "what one American gambler lost in Las Vegas in a single year",
+   "value": 127000000,
+   "fact": "What one American gambler lost in Las Vegas in a single year: $127 million",
+   "src": "Wikipedia: Terrance Watanabe",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1376699771",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "stripcar",
+   "kind": "money",
+   "topic": "crime",
+   "name": "cash a lottery winner left in his car outside a strip club, stolen",
+   "value": 545000,
+   "fact": "Cash a lottery winner left in his car outside a strip club, stolen: $545,000",
+   "src": "Wikipedia: Jack Whittaker (lottery winner)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387982783",
+   "extra": true
+  },
+  {
+   "key": "marry29",
+   "kind": "count",
+   "topic": "love",
+   "easy": true,
+   "name": "times the most married man in America got married",
+   "value": 29,
+   "fact": "Times the most married man in America got married: 29",
+   "src": "Wikipedia: Glynn Wolfe",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390219775",
+   "extra": true
+  },
+  {
+   "key": "dutchkids",
+   "kind": "count",
+   "topic": "body",
+   "easy": true,
+   "name": "kids made by one Dutch sperm donor who wouldn’t stop",
+   "value": 550,
+   "fact": "Kids made by one Dutch sperm donor who wouldn’t stop: 550",
+   "src": "Wikipedia: Jonathan Jacob Meijer",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1375116800",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "spermfifty",
+   "kind": "money",
+   "topic": "body",
+   "easy": true,
+   "name": "what a California sperm bank pays a man per donation",
+   "value": 50,
+   "fact": "What a California sperm bank pays a man per donation: $50",
+   "src": "Wikipedia: Sperm donation",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391021762",
+   "modes": [
+    "adult"
+   ],
+   "extra": true
+  },
+  {
+   "key": "hikik",
+   "kind": "time",
+   "topic": "life",
+   "easy": true,
+   "name": "staying in your room in Japan before you’re officially a hikikomori",
+   "value": 15778800,
+   "fact": "Staying in your room in Japan before you’re officially a hikikomori: 6 months",
+   "src": "Wikipedia: Hikikomori",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392478125",
+   "extra": true
+  },
+  {
+   "key": "hikikn",
+   "kind": "count",
+   "topic": "life",
+   "easy": true,
+   "name": "people in Japan who have shut themselves in their room",
+   "value": 1000000,
+   "fact": "People in Japan who have shut themselves in their room: 1 million",
+   "src": "Wikipedia: Hikikomori",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392478125",
+   "extra": true
+  },
+  {
+   "key": "dunbar",
+   "kind": "count",
+   "topic": "life",
+   "easy": true,
+   "name": "people your brain can handle being friends with",
+   "value": 150,
+   "fact": "People your brain can handle being friends with: 150",
+   "src": "Wikipedia: Dunbar's number",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391882423",
+   "extra": true
+  },
+  {
+   "key": "friendnew",
+   "kind": "time",
+   "topic": "life",
+   "easy": true,
+   "name": "hanging out with someone before you’re really friends",
+   "value": 216000,
+   "fact": "Hanging out with someone before you’re really friends: 60 h",
+   "src": "Wikipedia: Friendship",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389783107",
+   "extra": true
+  },
+  {
+   "key": "obesew",
+   "kind": "count",
+   "topic": "body",
+   "easy": true,
+   "name": "people in the world who are obese",
+   "value": 1000000000,
+   "fact": "People in the world who are obese: 1 billion",
+   "src": "Wikipedia: Obesity",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392993443",
+   "extra": true
+  },
+  {
+   "key": "bugchoc",
+   "kind": "count",
+   "topic": "food",
+   "easy": true,
+   "name": "bugs and bug parts allowed in 100 grams of chocolate in the US",
+   "value": 60,
+   "fact": "Bugs and bug parts allowed in 100 grams of chocolate in the US: 60",
+   "src": "Wikipedia: The Food Defect Action Levels",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1361493387",
+   "extra": true
+  },
+  {
+   "key": "bugpb",
+   "kind": "count",
+   "topic": "food",
+   "name": "bugs and bug parts allowed in 100 grams of peanut butter in the US",
+   "value": 30,
+   "fact": "Bugs and bug parts allowed in 100 grams of peanut butter in the US: 30",
+   "src": "Wikipedia: The Food Defect Action Levels",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1361493387",
+   "extra": true
+  },
+  {
+   "key": "bugflour",
+   "kind": "count",
+   "topic": "food",
+   "name": "bugs and bug parts allowed in 100 grams of flour in the US",
+   "value": 150,
+   "fact": "Bugs and bug parts allowed in 100 grams of flour in the US: 150",
+   "src": "Wikipedia: The Food Defect Action Levels",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1361493387",
+   "extra": true
+  },
+  {
+   "key": "bigmacguy",
+   "kind": "count",
+   "topic": "food",
+   "easy": true,
+   "name": "Big Macs one American man has eaten in his life",
+   "value": 35000,
+   "fact": "Big Macs one American man has eaten in his life: 35,000",
+   "src": "Wikipedia: Don Gorske",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387407893",
+   "extra": true
+  },
+  {
+   "key": "mukbangm",
+   "kind": "money",
+   "topic": "food",
+   "easy": true,
+   "name": "what a top mukbang star makes a month by eating on camera",
+   "value": 10000,
+   "fact": "What a top mukbang star makes a month by eating on camera: $10,000",
+   "src": "Wikipedia: Mukbang",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393273764",
+   "modes": [
+    "net"
+   ],
+   "extra": true
+  },
+  {
+   "key": "wings",
+   "kind": "money",
+   "topic": "brands",
+   "easy": true,
+   "name": "what Red Bull paid because it doesn’t really give you wings",
+   "value": 13000000,
+   "fact": "What Red Bull paid because it doesn’t really give you wings: $13 million",
+   "src": "Wikipedia: Red Bull",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391251710",
+   "extra": true
+  },
+  {
+   "key": "goldtoilet",
+   "kind": "money",
+   "topic": "art",
+   "easy": true,
+   "name": "the price of a solid gold toilet that really flushes",
+   "value": 12100000,
+   "fact": "The price of a solid gold toilet that really flushes: $12.1 million",
+   "src": "Wikipedia: America (Cattelan)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1374994871",
+   "extra": true
+  },
+  {
+   "key": "goldtoiletw",
+   "kind": "weight",
+   "topic": "art",
+   "easy": true,
+   "name": "the solid gold toilet thieves ripped out of a palace",
+   "value": 103,
+   "fact": "The solid gold toilet thieves ripped out of a palace: 103 kg",
+   "src": "Wikipedia: America (Cattelan)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1374994871",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "goldtoileth",
+   "kind": "time",
+   "topic": "crime",
+   "easy": true,
+   "name": "thieves ripping a solid gold toilet out of a palace",
+   "value": 300,
+   "fact": "Thieves ripping a solid gold toilet out of a palace: 5 min",
+   "src": "Wikipedia: America (Cattelan)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1374994871",
+   "extra": true
+  },
+  {
+   "key": "goldtoiletv",
+   "kind": "count",
+   "topic": "art",
+   "easy": true,
+   "name": "people who waited in line to use a museum’s solid gold toilet",
+   "value": 100000,
+   "fact": "People who waited in line to use a museum’s solid gold toilet: 100,000",
+   "src": "Wikipedia: America (Cattelan)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1374994871",
+   "extra": true
+  },
+  {
+   "key": "grumpycof",
+   "kind": "money",
+   "topic": "online",
+   "easy": true,
+   "name": "what a coffee company had to pay Grumpy Cat’s owner",
+   "value": 710000,
+   "fact": "What a coffee company had to pay Grumpy Cat’s owner: $710,000",
+   "src": "Wikipedia: Grumpy Cat",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389130062",
+   "extra": true
+  },
+  {
+   "key": "catvids",
+   "kind": "count",
+   "topic": "online",
+   "easy": true,
+   "name": "cat videos on YouTube in 2015",
+   "value": 2000000,
+   "fact": "Cat videos on YouTube in 2015: 2 million",
+   "src": "Wikipedia: Cats and the internet",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393294961",
+   "extra": true
+  },
+  {
+   "key": "dogwill",
+   "kind": "money",
+   "topic": "wealth",
+   "easy": true,
+   "name": "what a billionaire hotel owner left her dog when she died",
+   "value": 12000000,
+   "fact": "What a billionaire hotel owner left her dog when she died: $12 million",
+   "src": "Wikipedia: Leona Helmsley",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391967760",
+   "extra": true
+  },
+  {
+   "key": "catcloned",
+   "kind": "money",
+   "topic": "animals",
+   "easy": true,
+   "name": "what a woman paid to clone her dead cat",
+   "value": 50000,
+   "fact": "What a woman paid to clone her dead cat: $50,000",
+   "src": "Wikipedia: Commercial animal cloning",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391265221",
+   "extra": true
+  },
+  {
+   "key": "nokiatune",
+   "kind": "count",
+   "topic": "tech",
+   "easy": true,
+   "name": "times a day the Nokia ringtone went off somewhere on Earth",
+   "value": 1800000000,
+   "fact": "Times a day the Nokia ringtone went off somewhere on Earth: 1.8 billion",
+   "src": "Wikipedia: Nokia tune",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391059392",
+   "extra": true
+  },
+  {
+   "key": "billysold",
+   "kind": "count",
+   "topic": "home",
+   "easy": true,
+   "name": "IKEA’s Billy bookcases sold",
+   "value": 140000000,
+   "fact": "IKEA’s Billy bookcases sold: 140 million",
+   "src": "Wikipedia: IKEA Billy",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388539124",
+   "extra": true
+  },
+  {
+   "key": "ikeacat",
+   "kind": "count",
+   "topic": "home",
+   "name": "IKEA catalogs printed in one year",
+   "value": 208000000,
+   "fact": "IKEA catalogs printed in one year: 208 million",
+   "src": "Wikipedia: IKEA Catalogue",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386301810",
+   "extra": true
+  },
+  {
+   "key": "kahootp",
+   "kind": "count",
+   "topic": "school",
+   "easy": true,
+   "name": "times someone has joined a Kahoot",
+   "value": 12000000000,
+   "fact": "Times someone has joined a Kahoot: 12 billion",
+   "src": "Wikipedia: Kahoot!",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391903832",
+   "extra": true
+  },
+  {
+   "key": "chinajam",
+   "kind": "time",
+   "topic": "transport",
+   "easy": true,
+   "name": "the worst traffic jam in China",
+   "value": 1036800,
+   "fact": "The worst traffic jam in China: 12 days",
+   "src": "Wikipedia: China National Highway 110 traffic jam",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389445664",
+   "extra": true
+  },
+  {
+   "key": "venicet",
+   "kind": "count",
+   "topic": "travel",
+   "easy": true,
+   "name": "visitors Venice gets in a year",
+   "value": 28000000,
+   "fact": "Visitors Venice gets in a year: 28 million",
+   "src": "Wikipedia: Venice",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392858709",
+   "extra": true
+  },
+  {
+   "key": "venicel",
+   "kind": "count",
+   "topic": "travel",
+   "easy": true,
+   "name": "people who still live in the old center of Venice",
+   "value": 50000,
+   "fact": "People who still live in the old center of Venice: 50,000",
+   "src": "Wikipedia: Venice",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392858709",
+   "extra": true
+  },
+  {
+   "key": "sneezedr",
+   "kind": "count",
+   "topic": "gross",
+   "easy": true,
+   "name": "drops of spit and snot in one sneeze",
+   "value": 40000,
+   "fact": "Drops of spit and snot in one sneeze: 40,000",
+   "src": "Wikipedia: Sneeze",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387333409",
+   "extra": true
+  },
+  {
+   "key": "antechin",
+   "kind": "time",
+   "topic": "sex",
+   "easy": true,
+   "name": "a tiny mouse-like marsupial having sex, which kills the males",
+   "value": 43200,
+   "fact": "A tiny mouse-like marsupial having sex, which kills the males: 12 h",
+   "src": "Wikipedia: Antechinus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1360704866",
+   "extra": true
+  },
+  {
+   "key": "ofworkers",
+   "kind": "count",
+   "topic": "online",
+   "easy": true,
+   "name": "people working at OnlyFans",
+   "value": 1000,
+   "fact": "People working at OnlyFans: 1,000",
+   "src": "Wikipedia: OnlyFans",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391899625",
+   "modes": [
+    "adult"
    ],
    "extra": true
   }
