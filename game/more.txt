@@ -1270,3 +1270,113 @@ count|santarec|history|people dressed as Santa in one place, world record|18112|
 *count|santatrk|online|people checking the US military’s Santa tracker in 2013|19580000|Wikipedia: NORAD Tracks Santa|https://en.wikipedia.org/w/index.php?oldid=1393140566|net
 *count|santacall|online|phone calls to the US military about where Santa is in 2013|117371|Wikipedia: NORAD Tracks Santa|https://en.wikipedia.org/w/index.php?oldid=1393140566|net
 *money|adventcal|food|what the world spent on advent calendars in 2024|1320000000|Wikipedia: Advent calendar|https://en.wikipedia.org/w/index.php?oldid=1389595166|
+*time|koalasleep|animals|a koala’s sleep per day|20 h|Wikipedia: Koala|https://en.wikipedia.org/w/index.php?oldid=1387619908|
+*count|dogsw|animals|dogs on Earth|700000000|Wikipedia: Dog|https://en.wikipedia.org/w/index.php?oldid=1392798529|
+*count|antsw|animals|ants on Earth|20000000000000000|Wikipedia: Ant|https://en.wikipedia.org/w/index.php?oldid=1391873732|
+*time|catsleep|animals|a cat’s sleep per day|13 h|Wikipedia: Cat|https://en.wikipedia.org/w/index.php?oldid=1393094082|
+*count|dogbite|animals|people bitten by dogs in the US in a year|4500000|Wikipedia: Dog bite|https://en.wikipedia.org/w/index.php?oldid=1391958105|
+*count|rhinonw|animals|northern white rhinos left on Earth|2|Wikipedia: Northern white rhinoceros|https://en.wikipedia.org/w/index.php?oldid=1388622955|
+*money|racepig|animals|the price of the most expensive racing pigeon|1900000|Wikipedia: Pigeon racing|https://en.wikipedia.org/w/index.php?oldid=1390625772|
+*time|hachi|animals|Hachikō the dog waiting at the station for his dead owner|9 years|Wikipedia: Hachikō|https://en.wikipedia.org/w/index.php?oldid=1387216651|
+*money|keikom|animals|the cost of setting the whale from Free Willy free|20000000|Wikipedia: Keiko (orca)|https://en.wikipedia.org/w/index.php?oldid=1388610633|show
+*count|tilikum|animals|people killed by the SeaWorld orca Tilikum|3|Wikipedia: Tilikum (orca)|https://en.wikipedia.org/w/index.php?oldid=1393073089|dark
+*time|bedbugt|gross|a bed bug surviving without a meal|300 days|Wikipedia: Bed bug|https://en.wikipedia.org/w/index.php?oldid=1391606632|
+*count|bodybact|gross|bacteria living in your body|38000000000000|Wikipedia: Human microbiome|https://en.wikipedia.org/w/index.php?oldid=1387254727|
+*weight|fatbergw|gross|the giant lump of fat and wet wipes under London in 2017|130 tonnes|Wikipedia: Fatberg|https://en.wikipedia.org/w/index.php?oldid=1390077764|
+*money|willking|screen|what Will Smith got paid for King Richard|40000000|Wikipedia: King Richard (film)|https://en.wikipedia.org/w/index.php?oldid=1389641629|
+*count|hpbooks|books|Harry Potter books sold|600000000|Wikipedia: Harry Potter|https://en.wikipedia.org/w/index.php?oldid=1393328522|
+count|kanyevote|power|votes Kanye West got for US president in 2020|66641|Wikipedia: Kanye West presidential campaigns|https://en.wikipedia.org/w/index.php?oldid=1391929821|show
+*time|diddyj|crime|Diddy’s prison sentence|50 months|Wikipedia: Sean Combs|https://en.wikipedia.org/w/index.php?oldid=1392860145|show
+*time|rkellyj|crime|R. Kelly’s first big prison sentence|30 years|Wikipedia: R. Kelly|https://en.wikipedia.org/w/index.php?oldid=1391429255|show
+time|sbfj|crime|crypto boss Sam Bankman-Fried’s prison sentence|25 years|Wikipedia: Sam Bankman-Fried|https://en.wikipedia.org/w/index.php?oldid=1393301996|net
+*money|sbfm|crypto|customers’ money Sam Bankman-Fried’s crypto company took|8000000000|Wikipedia: Sam Bankman-Fried|https://en.wikipedia.org/w/index.php?oldid=1393301996|
+*time|madoffj|crime|billion-dollar scammer Bernie Madoff’s prison sentence|150 years|Wikipedia: Bernie Madoff|https://en.wikipedia.org/w/index.php?oldid=1393196141|
+money|holmesw|wealth|what Elizabeth Holmes was worth before her fake blood test blew up|4500000000|Wikipedia: Elizabeth Holmes|https://en.wikipedia.org/w/index.php?oldid=1392641826|
+*time|monath|crime|a thief keeping the Mona Lisa in his apartment|2 years|Wikipedia: Mona Lisa|https://en.wikipedia.org/w/index.php?oldid=1391794247|
+*count|monav|art|people who look at the Mona Lisa in a year|10200000|Wikipedia: Mona Lisa|https://en.wikipedia.org/w/index.php?oldid=1391794247|
+*count|whbath|building|bathrooms in the White House|35|Wikipedia: White House|https://en.wikipedia.org/w/index.php?oldid=1393311748|
+*money|carroll|crime|what a jury made Donald Trump pay for trashing E. Jean Carroll’s name|83300000|Wikipedia: E. Jean Carroll v. Donald J. Trump|https://en.wikipedia.org/w/index.php?oldid=1393270174|
+*time|harrison|power|the shortest time anyone was US president|31 days|Wikipedia: William Henry Harrison|https://en.wikipedia.org/w/index.php?oldid=1393254104|
+*count|obamaf|power|people at Barack Obama’s first inauguration|1800000|Wikipedia: First inauguration of Barack Obama|https://en.wikipedia.org/w/index.php?oldid=1390515542|
+count|imelda|power|pairs of shoes dictator’s wife Imelda Marcos owned|3000|Wikipedia: Imelda Marcos|https://en.wikipedia.org/w/index.php?oldid=1389090128|
+money|marcosst|power|what Imelda and Ferdinand Marcos stole from the Philippines|10000000000|Wikipedia: Imelda Marcos|https://en.wikipedia.org/w/index.php?oldid=1389090128|
+money|putinp|power|the cost of the secret palace said to be Putin’s|1350000000|Wikipedia: Putin's Palace|https://en.wikipedia.org/w/index.php?oldid=1388719537|
+*count|corgis|power|corgis Queen Elizabeth II owned in her life|30|Wikipedia: Royal corgis|https://en.wikipedia.org/w/index.php?oldid=1387944566|
+*money|harryadv|books|what Prince Harry got to write his book|20000000|Wikipedia: Spare (memoir)|https://en.wikipedia.org/w/index.php?oldid=1386460589|
+*count|popefu|faith|people who came to see Pope Francis lying dead|250000|Wikipedia: Death and funeral of Pope Francis|https://en.wikipedia.org/w/index.php?oldid=1388014145|
+*time|noahrain|faith|the flood in the story of Noah’s ark|40 days|Wikipedia: Genesis flood narrative|https://en.wikipedia.org/w/index.php?oldid=1393308345|
+time|methus|faith|the life of Methuselah, the oldest man in the Bible|969 years|Wikipedia: Methuselah|https://en.wikipedia.org/w/index.php?oldid=1388597895|
+count|mecca|faith|Muslims on the 2023 pilgrimage to Mecca|1845045|Wikipedia: Hajj|https://en.wikipedia.org/w/index.php?oldid=1392415207|
+*count|kfcs|food|herbs and spices in KFC’s secret recipe|11|Wikipedia: KFC Original Recipe|https://en.wikipedia.org/w/index.php?oldid=1391640410|
+money|mcmonom|crime|the prizes a gang stole from McDonald’s Monopoly|24000000|Wikipedia: McDonald's Monopoly|https://en.wikipedia.org/w/index.php?oldid=1384386812|
+*count|cocac|food|drinks Coca-Cola sells in a day|1800000000|Wikipedia: Coca-Cola|https://en.wikipedia.org/w/index.php?oldid=1393334006|
+time|newcoke|food|Coca-Cola’s new recipe before angry people got the old one back|79 days|Wikipedia: New Coke|https://en.wikipedia.org/w/index.php?oldid=1392724414|
+*count|oreos|food|Oreos sold since 1912|450000000000|Wikipedia: Oreo|https://en.wikipedia.org/w/index.php?oldid=1393156406|
+*count|neurons|body|brain cells in your head|86000000000|Wikipedia: Human brain|https://en.wikipedia.org/w/index.php?oldid=1389690436|
+*count|babiesat|body|babies in one pregnancy, world record|9|Wikipedia: Multiple birth|https://en.wikipedia.org/w/index.php?oldid=1390559350|
+*time|youngm|body|the age of the oldest woman to give birth|74 years|Wikipedia: Advanced maternal age|https://en.wikipedia.org/w/index.php?oldid=1391124314|
+*time|angusb|body|a man fasting to lose weight, under a doctor’s eye|382 days|Wikipedia: Angus Barbieri's fast|https://en.wikipedia.org/w/index.php?oldid=1391362401|
+time|breath29|body|the longest breath hold ever, after breathing pure oxygen|29 min 3 s|Wikipedia: Static apnea|https://en.wikipedia.org/w/index.php?oldid=1376097679|
+*time|ironlung|health|a man living inside a breathing machine, the iron lung|72 years|Wikipedia: Paul Alexander (polio survivor)|https://en.wikipedia.org/w/index.php?oldid=1391053955|
+*count|bunkerk|body|kids Chang and Eng, the original Siamese twins, had|21|Wikipedia: Chang and Eng Bunker|https://en.wikipedia.org/w/index.php?oldid=1379892892|
+count|bloodj|health|times one Australian gave blood|1173|Wikipedia: James Harrison (blood donor)|https://en.wikipedia.org/w/index.php?oldid=1390111470|
+*count|kimfilms|power|movies on tape and DVD owned by Kim Jong Un’s dad|20000|Wikipedia: Kim Jong Il|https://en.wikipedia.org/w/index.php?oldid=1393285909|
+*time|pickwatch|life|an American just deciding what to watch, in one year|110 h|UserTesting survey, 2024|https://www.usertesting.com/company/newsroom/press-releases/lost-stream-survey-finds-americans-waste-nearly-five-days-year-just|show,net
+*count|sorryday|life|times the average British person says sorry in a day|8|Marie Claire UK|https://marieclaire.co.uk/life/sex-and-relationships/average-number-of-times-brits-say-sorry-662885|
+*count|liesday|life|lies the average American says they tell in a day|4|CBS News|https://www.cbsnews.com/amp/minnesota/news/average-american-tells-4-lies-per-day-survey-says|
+*count|sexthink|sex|times a male college student thinks about sex in a day|19|Ohio State University|https://news.osu.edu/study-debunks-stereotype-that-men-think-about-sex-all-day-long/|
+*count|sexthinkw|sex|times a female college student thinks about sex in a day|10|Ohio State University|https://news.osu.edu/study-debunks-stereotype-that-men-think-about-sex-all-day-long/|
+*count|foodthink|life|times a male college student thinks about food in a day|18|Ohio State University|https://news.osu.edu/study-debunks-stereotype-that-men-think-about-sex-all-day-long/|
+*count|sleepthink|life|times a male college student thinks about sleep in a day|11|Ohio State University|https://news.osu.edu/study-debunks-stereotype-that-men-think-about-sex-all-day-long/|
+*count|teennoti|online|notifications a teenager’s phone gets in a day|237|Common Sense Media|https://www.commonsensemedia.org/press-releases/teens-are-bombarded-with-hundreds-of-notifications-a-day|
+*count|teenpick|online|times a teenager picks up their phone in a day|51|Common Sense Media|https://www.commonsensemedia.org/press-releases/teens-are-bombarded-with-hundreds-of-notifications-a-day|
+*count|teenpickmax|online|times the worst teenager in a phone study picked it up in one day|498|Common Sense Media|https://www.commonsensemedia.org/press-releases/teens-are-bombarded-with-hundreds-of-notifications-a-day|
+*time|teenschool|online|a teenager on their phone while they should be in class, per day|43 min|Common Sense Media|https://www.commonsensemedia.org/press-releases/teens-are-bombarded-with-hundreds-of-notifications-a-day|
+*count|unreadem|online|unread emails the average American is ignoring|1044|All About Cookies|https://allaboutcookies.org/digital-clutter|
+*time|exwallow|life|lying around feeling sorry for yourself after a breakup|4 days|Yelp Eat24 survey on Bustle|https://www.bustle.com/p/how-long-does-it-take-to-get-over-someone-the-average-person-spends-18-months-recovering-from-a-breakup-38846|
+*time|excry|life|crying over your ex until the tears run out|6 weeks|Yelp Eat24 survey on Best Life|https://bestlifeonline.com/how-long-to-get-over-a-relationship-news/|
+*time|exnumber|life|the wait before you finally delete your ex’s number|6.5 weeks|Yelp Eat24 survey on Bustle|https://www.bustle.com/p/how-long-does-it-take-to-get-over-someone-the-average-person-spends-18-months-recovering-from-a-breakup-38846|
+*time|genzphone|online|Gen Z staring at their phone per day|6 h 27 min|Harmony Healthcare IT|https://www.harmonyhit.com/phone-screen-time-statistics/|
+*time|phoneyear|online|the average adult staring at their phone, in one year|88 days|Dazed|https://www.dazeddigital.com/life-culture/article/66669/1/we-spend-88-days-a-year-on-our-phones-addiction-mental-health-loneliness|
+*time|aldoko|sport|Conor McGregor knocking out José Aldo to become champion|13 s|Wikipedia: Conor McGregor|https://en.wikipedia.org/w/index.php?oldid=1393120593|
+*money|ronaldow|wealth|what Cristiano Ronaldo is worth|1200000000|Wikipedia: Cristiano Ronaldo|https://en.wikipedia.org/w/index.php?oldid=1393266995|
+*count|ronaldoig|online|people following Cristiano Ronaldo on Instagram|650000000|Wikipedia: Cristiano Ronaldo|https://en.wikipedia.org/w/index.php?oldid=1393266995|
+*count|cagecars|wealth|cars Nicolas Cage bought on one shopping spree before going broke|22|Wikipedia: Nicolas Cage|https://en.wikipedia.org/w/index.php?oldid=1390386866|show
+*money|cage40|wealth|what Nicolas Cage earned in the year his money trouble blew up|40000000|Wikipedia: Nicolas Cage|https://en.wikipedia.org/w/index.php?oldid=1390386866|show
+money|tatewar|online|what Andrew Tate charges to join his men’s club, The War Room|8000|Wikipedia: Andrew Tate|https://en.wikipedia.org/w/index.php?oldid=1393140977|
+*money|tatemonth|online|what Andrew Tate’s websites made in a month|5000000|Wikipedia: Andrew Tate|https://en.wikipedia.org/w/index.php?oldid=1393140977|
+money|loganzoo|crypto|what Logan Paul’s dead crypto game never paid back to buyers|1500000|Wikipedia: Logan Paul|https://en.wikipedia.org/w/index.php?oldid=1391069450|
+*money|logandead|online|what Logan Paul gave to charity after filming a dead body|1000000|Wikipedia: Logan Paul|https://en.wikipedia.org/w/index.php?oldid=1391069450|
+count|yakuzanow|crime|full members of the Japanese mafia left in 2025|9400|Wikipedia: Yakuza|https://en.wikipedia.org/w/index.php?oldid=1392233222|
+count|yakuzapeak|crime|gangsters in the Japanese mafia at its peak|184100|Wikipedia: Yakuza|https://en.wikipedia.org/w/index.php?oldid=1392233222|
+*money|jakeboxing|sport|what Jake Paul made from boxing in 2021|38000000|Wikipedia: Jake Paul|https://en.wikipedia.org/w/index.php?oldid=1393279626|net
+*money|jakecourse|online|what Jake Paul charged fans for a course on becoming an influencer|7|Wikipedia: Jake Paul|https://en.wikipedia.org/w/index.php?oldid=1393279626|
+*count|speedflash|online|people watching live when IShowSpeed’s penis slipped out on stream|25000|Wikipedia: IShowSpeed|https://en.wikipedia.org/w/index.php?oldid=1393334357|adult
+*count|speedjenny|online|people watching IShowSpeed play a sex mod for Minecraft until he got banned|96000|Wikipedia: IShowSpeed|https://en.wikipedia.org/w/index.php?oldid=1393334357|adult,play
+*count|speedsubs|online|IShowSpeed’s YouTube subscribers|63900000|Wikipedia: IShowSpeed|https://en.wikipedia.org/w/index.php?oldid=1393334357|
+*count|kaisubs25|online|people paying for Kai Cenat’s stream at his record in 2025|1000000|Wikipedia: Kai Cenat|https://en.wikipedia.org/w/index.php?oldid=1393284043|
+*count|pewsubs|online|people still subscribed to PewDiePie|109000000|Wikipedia: PewDiePie|https://en.wikipedia.org/w/index.php?oldid=1392641865|
+*count|beastbaguette|online|views on MrBeast flying to Paris for a baguette|1500000000|Wikipedia: MrBeast|https://en.wikipedia.org/w/index.php?oldid=1393175253|
+*money|beastsponsor|online|the sponsor money MrBeast gave a homeless person in 2017|10000|Wikipedia: MrBeast|https://en.wikipedia.org/w/index.php?oldid=1393175253|
+count|dellikes|online|likes that got Belle Delphine to troll everyone with a Pornhub account|1800000|Wikipedia: Belle Delphine|https://en.wikipedia.org/w/index.php?oldid=1391941877|adult
+*money|delpee|online|the price of a copycat’s jar of “gamer girl pee”|10000|Wikipedia: Belle Delphine|https://en.wikipedia.org/w/index.php?oldid=1391941877|adult
+*money|delof|online|what Belle Delphine makes a month on OnlyFans|1200000|Wikipedia: Belle Delphine|https://en.wikipedia.org/w/index.php?oldid=1391941877|adult
+money|ashdelete|online|what Ashley Madison charged cheaters to “delete” their data, and didn’t|19|Wikipedia: Ashley Madison|https://en.wikipedia.org/w/index.php?oldid=1390239063|adult
+count|ashfake|online|women really using cheating site Ashley Madison, a study said|12000|Wikipedia: Ashley Madison|https://en.wikipedia.org/w/index.php?oldid=1390239063|adult
+money|ashsue|crime|what users sued Ashley Madison for after hackers exposed the cheaters|576000000|Wikipedia: Ashley Madison|https://en.wikipedia.org/w/index.php?oldid=1390239063|adult
+*count|mswati|love|wives the king of Eswatini has|15|Wikipedia: Polygamy|https://en.wikipedia.org/w/index.php?oldid=1392063954|
+*count|childgroom|rights|boys and men alive who were married off as children|115000000|Wikipedia: Child marriage|https://en.wikipedia.org/w/index.php?oldid=1392649476|dark
+*count|yerecords|music|records Kanye West has sold|160000000|Wikipedia: Kanye West|https://en.wikipedia.org/w/index.php?oldid=1392997879|
+*count|workdead|work|people worldwide who died from working too much in 2016|745194|Wikipedia: Karoshi|https://en.wikipedia.org/w/index.php?oldid=1392968509|dark
+time|hostage|crime|the bank robbery that gave us the term Stockholm syndrome|5 days|Wikipedia: Norrmalmstorg robbery|https://en.wikipedia.org/w/index.php?oldid=1390317103|dark
+*time|loughlinj|crime|a Full House star’s prison time for cheating her daughters into college|2 months|Wikipedia: Lori Loughlin|https://en.wikipedia.org/w/index.php?oldid=1391339709|show
+*money|singerm|crime|what rich parents paid one man to cheat their kids into college|25000000|Wikipedia: 2019 college admissions bribery scandal|https://en.wikipedia.org/w/index.php?oldid=1387374333|
+money|onecoin|crypto|what the “Cryptoqueen” scam took in with a coin that didn’t exist|4000000000|Wikipedia: OneCoin|https://en.wikipedia.org/w/index.php?oldid=1387733432|
+*money|tswind|crime|what the Tinder Swindler conned out of people|10000000|Wikipedia: Simon Leviev|https://en.wikipedia.org/w/index.php?oldid=1378797828|net
+*time|tswindj|crime|the Tinder Swindler’s prison sentence in Israel|15 months|Wikipedia: Simon Leviev|https://en.wikipedia.org/w/index.php?oldid=1378797828|net
+money|copeland|faith|what American TV preacher Kenneth Copeland is worth|300000000|Wikipedia: Kenneth Copeland|https://en.wikipedia.org/w/index.php?oldid=1387473656|
+money|osteenh|faith|the value of American TV preacher Joel Osteen’s house|10500000|Wikipedia: Joel Osteen|https://en.wikipedia.org/w/index.php?oldid=1389306620|
+count|jeffswives|love|wives American cult leader Warren Jeffs had|78|Wikipedia: Warren Jeffs|https://en.wikipedia.org/w/index.php?oldid=1389878884|dark
+*money|breatharian|faith|the price of a course that teaches you to live without food|100000|Wikipedia: Inedia|https://en.wikipedia.org/w/index.php?oldid=1391189873|
+*money|heardset|love|what Johnny Depp paid Amber Heard in the divorce|7000000|Wikipedia: Depp v. Heard|https://en.wikipedia.org/w/index.php?oldid=1392810188|show
+*time|cagem|love|Nicolas Cage’s marriage in Las Vegas before he wanted out|4 days|Wikipedia: Nicolas Cage|https://en.wikipedia.org/w/index.php?oldid=1390386866|show

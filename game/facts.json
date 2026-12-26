@@ -19847,6 +19847,1384 @@
    "src": "Wikipedia: Advent calendar",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389595166",
    "extra": true
+  },
+  {
+   "key": "koalasleep",
+   "kind": "time",
+   "topic": "animals",
+   "easy": true,
+   "name": "a koala’s sleep per day",
+   "value": 72000,
+   "fact": "A koala’s sleep per day: 20 h",
+   "src": "Wikipedia: Koala",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387619908",
+   "extra": true
+  },
+  {
+   "key": "dogsw",
+   "kind": "count",
+   "topic": "animals",
+   "easy": true,
+   "name": "dogs on Earth",
+   "value": 700000000,
+   "fact": "Dogs on Earth: 700 million",
+   "src": "Wikipedia: Dog",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392798529",
+   "extra": true
+  },
+  {
+   "key": "antsw",
+   "kind": "count",
+   "topic": "animals",
+   "easy": true,
+   "name": "ants on Earth",
+   "value": 20000000000000000,
+   "fact": "Ants on Earth: 20000 trillion",
+   "src": "Wikipedia: Ant",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391873732",
+   "extra": true
+  },
+  {
+   "key": "catsleep",
+   "kind": "time",
+   "topic": "animals",
+   "easy": true,
+   "name": "a cat’s sleep per day",
+   "value": 46800,
+   "fact": "A cat’s sleep per day: 13 h",
+   "src": "Wikipedia: Cat",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393094082",
+   "extra": true
+  },
+  {
+   "key": "dogbite",
+   "kind": "count",
+   "topic": "animals",
+   "easy": true,
+   "name": "people bitten by dogs in the US in a year",
+   "value": 4500000,
+   "fact": "People bitten by dogs in the US in a year: 4.5 million",
+   "src": "Wikipedia: Dog bite",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391958105",
+   "extra": true
+  },
+  {
+   "key": "rhinonw",
+   "kind": "count",
+   "topic": "animals",
+   "easy": true,
+   "name": "northern white rhinos left on Earth",
+   "value": 2,
+   "fact": "Northern white rhinos left on Earth: 2",
+   "src": "Wikipedia: Northern white rhinoceros",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388622955",
+   "extra": true
+  },
+  {
+   "key": "racepig",
+   "kind": "money",
+   "topic": "animals",
+   "easy": true,
+   "name": "the price of the most expensive racing pigeon",
+   "value": 1900000,
+   "fact": "The price of the most expensive racing pigeon: $1.9 million",
+   "src": "Wikipedia: Pigeon racing",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390625772",
+   "extra": true
+  },
+  {
+   "key": "hachi",
+   "kind": "time",
+   "topic": "animals",
+   "easy": true,
+   "name": "Hachikō the dog waiting at the station for his dead owner",
+   "value": 284018400,
+   "fact": "Hachikō the dog waiting at the station for his dead owner: 9 years",
+   "src": "Wikipedia: Hachikō",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387216651",
+   "extra": true
+  },
+  {
+   "key": "keikom",
+   "kind": "money",
+   "topic": "animals",
+   "easy": true,
+   "name": "the cost of setting the whale from Free Willy free",
+   "value": 20000000,
+   "fact": "The cost of setting the whale from Free Willy free: $20 million",
+   "src": "Wikipedia: Keiko (orca)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388610633",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "tilikum",
+   "kind": "count",
+   "topic": "animals",
+   "easy": true,
+   "name": "people killed by the SeaWorld orca Tilikum",
+   "value": 3,
+   "fact": "People killed by the SeaWorld orca Tilikum: 3",
+   "src": "Wikipedia: Tilikum (orca)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393073089",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "bedbugt",
+   "kind": "time",
+   "topic": "gross",
+   "easy": true,
+   "name": "a bed bug surviving without a meal",
+   "value": 25920000,
+   "fact": "A bed bug surviving without a meal: 300 days",
+   "src": "Wikipedia: Bed bug",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391606632",
+   "extra": true
+  },
+  {
+   "key": "bodybact",
+   "kind": "count",
+   "topic": "gross",
+   "easy": true,
+   "name": "bacteria living in your body",
+   "value": 38000000000000,
+   "fact": "Bacteria living in your body: 38 trillion",
+   "src": "Wikipedia: Human microbiome",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387254727",
+   "extra": true
+  },
+  {
+   "key": "fatbergw",
+   "kind": "weight",
+   "topic": "gross",
+   "easy": true,
+   "name": "the giant lump of fat and wet wipes under London in 2017",
+   "value": 130000,
+   "fact": "The giant lump of fat and wet wipes under London in 2017: 130 tonnes",
+   "src": "Wikipedia: Fatberg",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390077764",
+   "extra": true
+  },
+  {
+   "key": "willking",
+   "kind": "money",
+   "topic": "screen",
+   "easy": true,
+   "name": "what Will Smith got paid for King Richard",
+   "value": 40000000,
+   "fact": "What Will Smith got paid for King Richard: $40 million",
+   "src": "Wikipedia: King Richard (film)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389641629",
+   "extra": true
+  },
+  {
+   "key": "hpbooks",
+   "kind": "count",
+   "topic": "books",
+   "easy": true,
+   "name": "Harry Potter books sold",
+   "value": 600000000,
+   "fact": "Harry Potter books sold: 600 million",
+   "src": "Wikipedia: Harry Potter",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393328522",
+   "extra": true
+  },
+  {
+   "key": "kanyevote",
+   "kind": "count",
+   "topic": "power",
+   "name": "votes Kanye West got for US president in 2020",
+   "value": 66641,
+   "fact": "Votes Kanye West got for US president in 2020: 66,641",
+   "src": "Wikipedia: Kanye West presidential campaigns",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391929821",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "diddyj",
+   "kind": "time",
+   "topic": "crime",
+   "easy": true,
+   "name": "Diddy’s prison sentence",
+   "value": 131490000,
+   "fact": "Diddy’s prison sentence: 50 months",
+   "src": "Wikipedia: Sean Combs",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392860145",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "rkellyj",
+   "kind": "time",
+   "topic": "crime",
+   "easy": true,
+   "name": "R. Kelly’s first big prison sentence",
+   "value": 946728000,
+   "fact": "R. Kelly’s first big prison sentence: 30 years",
+   "src": "Wikipedia: R. Kelly",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391429255",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "sbfj",
+   "kind": "time",
+   "topic": "crime",
+   "name": "crypto boss Sam Bankman-Fried’s prison sentence",
+   "value": 788940000,
+   "fact": "Crypto boss Sam Bankman-Fried’s prison sentence: 25 years",
+   "src": "Wikipedia: Sam Bankman-Fried",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393301996",
+   "modes": [
+    "net"
+   ],
+   "extra": true
+  },
+  {
+   "key": "sbfm",
+   "kind": "money",
+   "topic": "crypto",
+   "easy": true,
+   "name": "customers’ money Sam Bankman-Fried’s crypto company took",
+   "value": 8000000000,
+   "fact": "Customers’ money Sam Bankman-Fried’s crypto company took: $8 billion",
+   "src": "Wikipedia: Sam Bankman-Fried",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393301996",
+   "extra": true
+  },
+  {
+   "key": "madoffj",
+   "kind": "time",
+   "topic": "crime",
+   "easy": true,
+   "name": "billion-dollar scammer Bernie Madoff’s prison sentence",
+   "value": 4733640000,
+   "fact": "Billion-dollar scammer Bernie Madoff’s prison sentence: 150 years",
+   "src": "Wikipedia: Bernie Madoff",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393196141",
+   "extra": true
+  },
+  {
+   "key": "holmesw",
+   "kind": "money",
+   "topic": "wealth",
+   "name": "what Elizabeth Holmes was worth before her fake blood test blew up",
+   "value": 4500000000,
+   "fact": "What Elizabeth Holmes was worth before her fake blood test blew up: $4.5 billion",
+   "src": "Wikipedia: Elizabeth Holmes",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392641826",
+   "extra": true
+  },
+  {
+   "key": "monath",
+   "kind": "time",
+   "topic": "crime",
+   "easy": true,
+   "name": "a thief keeping the Mona Lisa in his apartment",
+   "value": 63115200,
+   "fact": "A thief keeping the Mona Lisa in his apartment: 2 years",
+   "src": "Wikipedia: Mona Lisa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391794247",
+   "extra": true
+  },
+  {
+   "key": "monav",
+   "kind": "count",
+   "topic": "art",
+   "easy": true,
+   "name": "people who look at the Mona Lisa in a year",
+   "value": 10200000,
+   "fact": "People who look at the Mona Lisa in a year: 10.2 million",
+   "src": "Wikipedia: Mona Lisa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391794247",
+   "extra": true
+  },
+  {
+   "key": "whbath",
+   "kind": "count",
+   "topic": "building",
+   "easy": true,
+   "name": "bathrooms in the White House",
+   "value": 35,
+   "fact": "Bathrooms in the White House: 35",
+   "src": "Wikipedia: White House",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393311748",
+   "extra": true
+  },
+  {
+   "key": "carroll",
+   "kind": "money",
+   "topic": "crime",
+   "easy": true,
+   "name": "what a jury made Donald Trump pay for trashing E. Jean Carroll’s name",
+   "value": 83300000,
+   "fact": "What a jury made Donald Trump pay for trashing E. Jean Carroll’s name: $83.3 million",
+   "src": "Wikipedia: E. Jean Carroll v. Donald J. Trump",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393270174",
+   "extra": true
+  },
+  {
+   "key": "harrison",
+   "kind": "time",
+   "topic": "power",
+   "easy": true,
+   "name": "the shortest time anyone was US president",
+   "value": 2678400,
+   "fact": "The shortest time anyone was US president: 31 days",
+   "src": "Wikipedia: William Henry Harrison",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393254104",
+   "extra": true
+  },
+  {
+   "key": "obamaf",
+   "kind": "count",
+   "topic": "power",
+   "easy": true,
+   "name": "people at Barack Obama’s first inauguration",
+   "value": 1800000,
+   "fact": "People at Barack Obama’s first inauguration: 1.8 million",
+   "src": "Wikipedia: First inauguration of Barack Obama",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390515542",
+   "extra": true
+  },
+  {
+   "key": "imelda",
+   "kind": "count",
+   "topic": "power",
+   "name": "pairs of shoes dictator’s wife Imelda Marcos owned",
+   "value": 3000,
+   "fact": "Pairs of shoes dictator’s wife Imelda Marcos owned: 3,000",
+   "src": "Wikipedia: Imelda Marcos",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389090128",
+   "extra": true
+  },
+  {
+   "key": "marcosst",
+   "kind": "money",
+   "topic": "power",
+   "name": "what Imelda and Ferdinand Marcos stole from the Philippines",
+   "value": 10000000000,
+   "fact": "What Imelda and Ferdinand Marcos stole from the Philippines: $10 billion",
+   "src": "Wikipedia: Imelda Marcos",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389090128",
+   "extra": true
+  },
+  {
+   "key": "putinp",
+   "kind": "money",
+   "topic": "power",
+   "name": "the cost of the secret palace said to be Putin’s",
+   "value": 1350000000,
+   "fact": "The cost of the secret palace said to be Putin’s: $1.35 billion",
+   "src": "Wikipedia: Putin's Palace",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388719537",
+   "extra": true
+  },
+  {
+   "key": "corgis",
+   "kind": "count",
+   "topic": "power",
+   "easy": true,
+   "name": "corgis Queen Elizabeth II owned in her life",
+   "value": 30,
+   "fact": "Corgis Queen Elizabeth II owned in her life: 30",
+   "src": "Wikipedia: Royal corgis",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387944566",
+   "extra": true
+  },
+  {
+   "key": "harryadv",
+   "kind": "money",
+   "topic": "books",
+   "easy": true,
+   "name": "what Prince Harry got to write his book",
+   "value": 20000000,
+   "fact": "What Prince Harry got to write his book: $20 million",
+   "src": "Wikipedia: Spare (memoir)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386460589",
+   "extra": true
+  },
+  {
+   "key": "popefu",
+   "kind": "count",
+   "topic": "faith",
+   "easy": true,
+   "name": "people who came to see Pope Francis lying dead",
+   "value": 250000,
+   "fact": "People who came to see Pope Francis lying dead: 250,000",
+   "src": "Wikipedia: Death and funeral of Pope Francis",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388014145",
+   "extra": true
+  },
+  {
+   "key": "noahrain",
+   "kind": "time",
+   "topic": "faith",
+   "easy": true,
+   "name": "the flood in the story of Noah’s ark",
+   "value": 3456000,
+   "fact": "The flood in the story of Noah’s ark: 40 days",
+   "src": "Wikipedia: Genesis flood narrative",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393308345",
+   "extra": true
+  },
+  {
+   "key": "methus",
+   "kind": "time",
+   "topic": "faith",
+   "name": "the life of Methuselah, the oldest man in the Bible",
+   "value": 30579314400,
+   "fact": "The life of Methuselah, the oldest man in the Bible: 969 years",
+   "src": "Wikipedia: Methuselah",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388597895",
+   "extra": true
+  },
+  {
+   "key": "mecca",
+   "kind": "count",
+   "topic": "faith",
+   "name": "Muslims on the 2023 pilgrimage to Mecca",
+   "value": 1845045,
+   "fact": "Muslims on the 2023 pilgrimage to Mecca: 1.85 million",
+   "src": "Wikipedia: Hajj",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392415207",
+   "extra": true
+  },
+  {
+   "key": "kfcs",
+   "kind": "count",
+   "topic": "food",
+   "easy": true,
+   "name": "herbs and spices in KFC’s secret recipe",
+   "value": 11,
+   "fact": "Herbs and spices in KFC’s secret recipe: 11",
+   "src": "Wikipedia: KFC Original Recipe",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391640410",
+   "extra": true
+  },
+  {
+   "key": "mcmonom",
+   "kind": "money",
+   "topic": "crime",
+   "name": "the prizes a gang stole from McDonald’s Monopoly",
+   "value": 24000000,
+   "fact": "The prizes a gang stole from McDonald’s Monopoly: $24 million",
+   "src": "Wikipedia: McDonald's Monopoly",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384386812",
+   "extra": true
+  },
+  {
+   "key": "cocac",
+   "kind": "count",
+   "topic": "food",
+   "easy": true,
+   "name": "drinks Coca-Cola sells in a day",
+   "value": 1800000000,
+   "fact": "Drinks Coca-Cola sells in a day: 1.8 billion",
+   "src": "Wikipedia: Coca-Cola",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393334006",
+   "extra": true
+  },
+  {
+   "key": "newcoke",
+   "kind": "time",
+   "topic": "food",
+   "name": "Coca-Cola’s new recipe before angry people got the old one back",
+   "value": 6825600,
+   "fact": "Coca-Cola’s new recipe before angry people got the old one back: 79 days",
+   "src": "Wikipedia: New Coke",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392724414",
+   "extra": true
+  },
+  {
+   "key": "oreos",
+   "kind": "count",
+   "topic": "food",
+   "easy": true,
+   "name": "Oreos sold since 1912",
+   "value": 450000000000,
+   "fact": "Oreos sold since 1912: 450 billion",
+   "src": "Wikipedia: Oreo",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393156406",
+   "extra": true
+  },
+  {
+   "key": "neurons",
+   "kind": "count",
+   "topic": "body",
+   "easy": true,
+   "name": "brain cells in your head",
+   "value": 86000000000,
+   "fact": "Brain cells in your head: 86 billion",
+   "src": "Wikipedia: Human brain",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389690436",
+   "extra": true
+  },
+  {
+   "key": "babiesat",
+   "kind": "count",
+   "topic": "body",
+   "easy": true,
+   "name": "babies in one pregnancy, world record",
+   "value": 9,
+   "fact": "Babies in one pregnancy, world record: 9",
+   "src": "Wikipedia: Multiple birth",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390559350",
+   "extra": true
+  },
+  {
+   "key": "youngm",
+   "kind": "time",
+   "topic": "body",
+   "easy": true,
+   "name": "the age of the oldest woman to give birth",
+   "value": 2335262400,
+   "fact": "The age of the oldest woman to give birth: 74 years",
+   "src": "Wikipedia: Advanced maternal age",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391124314",
+   "extra": true
+  },
+  {
+   "key": "angusb",
+   "kind": "time",
+   "topic": "body",
+   "easy": true,
+   "name": "a man fasting to lose weight, under a doctor’s eye",
+   "value": 33004800,
+   "fact": "A man fasting to lose weight, under a doctor’s eye: 382 days",
+   "src": "Wikipedia: Angus Barbieri's fast",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391362401",
+   "extra": true
+  },
+  {
+   "key": "breath29",
+   "kind": "time",
+   "topic": "body",
+   "name": "the longest breath hold ever, after breathing pure oxygen",
+   "value": 1743,
+   "fact": "The longest breath hold ever, after breathing pure oxygen: 29 min 3 s",
+   "src": "Wikipedia: Static apnea",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1376097679",
+   "extra": true
+  },
+  {
+   "key": "ironlung",
+   "kind": "time",
+   "topic": "health",
+   "easy": true,
+   "name": "a man living inside a breathing machine, the iron lung",
+   "value": 2272147200,
+   "fact": "A man living inside a breathing machine, the iron lung: 72 years",
+   "src": "Wikipedia: Paul Alexander (polio survivor)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391053955",
+   "extra": true
+  },
+  {
+   "key": "bunkerk",
+   "kind": "count",
+   "topic": "body",
+   "easy": true,
+   "name": "kids Chang and Eng, the original Siamese twins, had",
+   "value": 21,
+   "fact": "Kids Chang and Eng, the original Siamese twins, had: 21",
+   "src": "Wikipedia: Chang and Eng Bunker",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1379892892",
+   "extra": true
+  },
+  {
+   "key": "bloodj",
+   "kind": "count",
+   "topic": "health",
+   "name": "times one Australian gave blood",
+   "value": 1173,
+   "fact": "Times one Australian gave blood: 1,173",
+   "src": "Wikipedia: James Harrison (blood donor)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390111470",
+   "extra": true
+  },
+  {
+   "key": "kimfilms",
+   "kind": "count",
+   "topic": "power",
+   "easy": true,
+   "name": "movies on tape and DVD owned by Kim Jong Un’s dad",
+   "value": 20000,
+   "fact": "Movies on tape and DVD owned by Kim Jong Un’s dad: 20,000",
+   "src": "Wikipedia: Kim Jong Il",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393285909",
+   "extra": true
+  },
+  {
+   "key": "pickwatch",
+   "kind": "time",
+   "topic": "life",
+   "easy": true,
+   "name": "an American just deciding what to watch, in one year",
+   "value": 396000,
+   "fact": "An American just deciding what to watch, in one year: 110 h",
+   "src": "UserTesting survey, 2024",
+   "url": "https://www.usertesting.com/company/newsroom/press-releases/lost-stream-survey-finds-americans-waste-nearly-five-days-year-just",
+   "modes": [
+    "show",
+    "net"
+   ],
+   "extra": true
+  },
+  {
+   "key": "sorryday",
+   "kind": "count",
+   "topic": "life",
+   "easy": true,
+   "name": "times the average British person says sorry in a day",
+   "value": 8,
+   "fact": "Times the average British person says sorry in a day: 8",
+   "src": "Marie Claire UK",
+   "url": "https://marieclaire.co.uk/life/sex-and-relationships/average-number-of-times-brits-say-sorry-662885",
+   "extra": true
+  },
+  {
+   "key": "liesday",
+   "kind": "count",
+   "topic": "life",
+   "easy": true,
+   "name": "lies the average American says they tell in a day",
+   "value": 4,
+   "fact": "Lies the average American says they tell in a day: 4",
+   "src": "CBS News",
+   "url": "https://www.cbsnews.com/amp/minnesota/news/average-american-tells-4-lies-per-day-survey-says",
+   "extra": true
+  },
+  {
+   "key": "sexthink",
+   "kind": "count",
+   "topic": "sex",
+   "easy": true,
+   "name": "times a male college student thinks about sex in a day",
+   "value": 19,
+   "fact": "Times a male college student thinks about sex in a day: 19",
+   "src": "Ohio State University",
+   "url": "https://news.osu.edu/study-debunks-stereotype-that-men-think-about-sex-all-day-long/",
+   "extra": true
+  },
+  {
+   "key": "sexthinkw",
+   "kind": "count",
+   "topic": "sex",
+   "easy": true,
+   "name": "times a female college student thinks about sex in a day",
+   "value": 10,
+   "fact": "Times a female college student thinks about sex in a day: 10",
+   "src": "Ohio State University",
+   "url": "https://news.osu.edu/study-debunks-stereotype-that-men-think-about-sex-all-day-long/",
+   "extra": true
+  },
+  {
+   "key": "foodthink",
+   "kind": "count",
+   "topic": "life",
+   "easy": true,
+   "name": "times a male college student thinks about food in a day",
+   "value": 18,
+   "fact": "Times a male college student thinks about food in a day: 18",
+   "src": "Ohio State University",
+   "url": "https://news.osu.edu/study-debunks-stereotype-that-men-think-about-sex-all-day-long/",
+   "extra": true
+  },
+  {
+   "key": "sleepthink",
+   "kind": "count",
+   "topic": "life",
+   "easy": true,
+   "name": "times a male college student thinks about sleep in a day",
+   "value": 11,
+   "fact": "Times a male college student thinks about sleep in a day: 11",
+   "src": "Ohio State University",
+   "url": "https://news.osu.edu/study-debunks-stereotype-that-men-think-about-sex-all-day-long/",
+   "extra": true
+  },
+  {
+   "key": "teennoti",
+   "kind": "count",
+   "topic": "online",
+   "easy": true,
+   "name": "notifications a teenager’s phone gets in a day",
+   "value": 237,
+   "fact": "Notifications a teenager’s phone gets in a day: 237",
+   "src": "Common Sense Media",
+   "url": "https://www.commonsensemedia.org/press-releases/teens-are-bombarded-with-hundreds-of-notifications-a-day",
+   "extra": true
+  },
+  {
+   "key": "teenpick",
+   "kind": "count",
+   "topic": "online",
+   "easy": true,
+   "name": "times a teenager picks up their phone in a day",
+   "value": 51,
+   "fact": "Times a teenager picks up their phone in a day: 51",
+   "src": "Common Sense Media",
+   "url": "https://www.commonsensemedia.org/press-releases/teens-are-bombarded-with-hundreds-of-notifications-a-day",
+   "extra": true
+  },
+  {
+   "key": "teenpickmax",
+   "kind": "count",
+   "topic": "online",
+   "easy": true,
+   "name": "times the worst teenager in a phone study picked it up in one day",
+   "value": 498,
+   "fact": "Times the worst teenager in a phone study picked it up in one day: 498",
+   "src": "Common Sense Media",
+   "url": "https://www.commonsensemedia.org/press-releases/teens-are-bombarded-with-hundreds-of-notifications-a-day",
+   "extra": true
+  },
+  {
+   "key": "teenschool",
+   "kind": "time",
+   "topic": "online",
+   "easy": true,
+   "name": "a teenager on their phone while they should be in class, per day",
+   "value": 2580,
+   "fact": "A teenager on their phone while they should be in class, per day: 43 min",
+   "src": "Common Sense Media",
+   "url": "https://www.commonsensemedia.org/press-releases/teens-are-bombarded-with-hundreds-of-notifications-a-day",
+   "extra": true
+  },
+  {
+   "key": "unreadem",
+   "kind": "count",
+   "topic": "online",
+   "easy": true,
+   "name": "unread emails the average American is ignoring",
+   "value": 1044,
+   "fact": "Unread emails the average American is ignoring: 1,044",
+   "src": "All About Cookies",
+   "url": "https://allaboutcookies.org/digital-clutter",
+   "extra": true
+  },
+  {
+   "key": "exwallow",
+   "kind": "time",
+   "topic": "life",
+   "easy": true,
+   "name": "lying around feeling sorry for yourself after a breakup",
+   "value": 345600,
+   "fact": "Lying around feeling sorry for yourself after a breakup: 4 days",
+   "src": "Yelp Eat24 survey on Bustle",
+   "url": "https://www.bustle.com/p/how-long-does-it-take-to-get-over-someone-the-average-person-spends-18-months-recovering-from-a-breakup-38846",
+   "extra": true
+  },
+  {
+   "key": "excry",
+   "kind": "time",
+   "topic": "life",
+   "easy": true,
+   "name": "crying over your ex until the tears run out",
+   "value": 3628800,
+   "fact": "Crying over your ex until the tears run out: 6 weeks",
+   "src": "Yelp Eat24 survey on Best Life",
+   "url": "https://bestlifeonline.com/how-long-to-get-over-a-relationship-news/",
+   "extra": true
+  },
+  {
+   "key": "exnumber",
+   "kind": "time",
+   "topic": "life",
+   "easy": true,
+   "name": "the wait before you finally delete your ex’s number",
+   "value": 3931200,
+   "fact": "The wait before you finally delete your ex’s number: 6.5 weeks",
+   "src": "Yelp Eat24 survey on Bustle",
+   "url": "https://www.bustle.com/p/how-long-does-it-take-to-get-over-someone-the-average-person-spends-18-months-recovering-from-a-breakup-38846",
+   "extra": true
+  },
+  {
+   "key": "genzphone",
+   "kind": "time",
+   "topic": "online",
+   "easy": true,
+   "name": "Gen Z staring at their phone per day",
+   "value": 23220,
+   "fact": "Gen Z staring at their phone per day: 6 h 27 min",
+   "src": "Harmony Healthcare IT",
+   "url": "https://www.harmonyhit.com/phone-screen-time-statistics/",
+   "extra": true
+  },
+  {
+   "key": "phoneyear",
+   "kind": "time",
+   "topic": "online",
+   "easy": true,
+   "name": "the average adult staring at their phone, in one year",
+   "value": 7603200,
+   "fact": "The average adult staring at their phone, in one year: 88 days",
+   "src": "Dazed",
+   "url": "https://www.dazeddigital.com/life-culture/article/66669/1/we-spend-88-days-a-year-on-our-phones-addiction-mental-health-loneliness",
+   "extra": true
+  },
+  {
+   "key": "aldoko",
+   "kind": "time",
+   "topic": "sport",
+   "easy": true,
+   "name": "Conor McGregor knocking out José Aldo to become champion",
+   "value": 13,
+   "fact": "Conor McGregor knocking out José Aldo to become champion: 13 s",
+   "src": "Wikipedia: Conor McGregor",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393120593",
+   "extra": true
+  },
+  {
+   "key": "ronaldow",
+   "kind": "money",
+   "topic": "wealth",
+   "easy": true,
+   "name": "what Cristiano Ronaldo is worth",
+   "value": 1200000000,
+   "fact": "What Cristiano Ronaldo is worth: $1.2 billion",
+   "src": "Wikipedia: Cristiano Ronaldo",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393266995",
+   "extra": true
+  },
+  {
+   "key": "ronaldoig",
+   "kind": "count",
+   "topic": "online",
+   "easy": true,
+   "name": "people following Cristiano Ronaldo on Instagram",
+   "value": 650000000,
+   "fact": "People following Cristiano Ronaldo on Instagram: 650 million",
+   "src": "Wikipedia: Cristiano Ronaldo",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393266995",
+   "extra": true
+  },
+  {
+   "key": "cagecars",
+   "kind": "count",
+   "topic": "wealth",
+   "easy": true,
+   "name": "cars Nicolas Cage bought on one shopping spree before going broke",
+   "value": 22,
+   "fact": "Cars Nicolas Cage bought on one shopping spree before going broke: 22",
+   "src": "Wikipedia: Nicolas Cage",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390386866",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "cage40",
+   "kind": "money",
+   "topic": "wealth",
+   "easy": true,
+   "name": "what Nicolas Cage earned in the year his money trouble blew up",
+   "value": 40000000,
+   "fact": "What Nicolas Cage earned in the year his money trouble blew up: $40 million",
+   "src": "Wikipedia: Nicolas Cage",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390386866",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "tatewar",
+   "kind": "money",
+   "topic": "online",
+   "name": "what Andrew Tate charges to join his men’s club, The War Room",
+   "value": 8000,
+   "fact": "What Andrew Tate charges to join his men’s club, The War Room: $8,000",
+   "src": "Wikipedia: Andrew Tate",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393140977",
+   "extra": true
+  },
+  {
+   "key": "tatemonth",
+   "kind": "money",
+   "topic": "online",
+   "easy": true,
+   "name": "what Andrew Tate’s websites made in a month",
+   "value": 5000000,
+   "fact": "What Andrew Tate’s websites made in a month: $5 million",
+   "src": "Wikipedia: Andrew Tate",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393140977",
+   "extra": true
+  },
+  {
+   "key": "loganzoo",
+   "kind": "money",
+   "topic": "crypto",
+   "name": "what Logan Paul’s dead crypto game never paid back to buyers",
+   "value": 1500000,
+   "fact": "What Logan Paul’s dead crypto game never paid back to buyers: $1.5 million",
+   "src": "Wikipedia: Logan Paul",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391069450",
+   "extra": true
+  },
+  {
+   "key": "logandead",
+   "kind": "money",
+   "topic": "online",
+   "easy": true,
+   "name": "what Logan Paul gave to charity after filming a dead body",
+   "value": 1000000,
+   "fact": "What Logan Paul gave to charity after filming a dead body: $1 million",
+   "src": "Wikipedia: Logan Paul",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391069450",
+   "extra": true
+  },
+  {
+   "key": "yakuzanow",
+   "kind": "count",
+   "topic": "crime",
+   "name": "full members of the Japanese mafia left in 2025",
+   "value": 9400,
+   "fact": "Full members of the Japanese mafia left in 2025: 9,400",
+   "src": "Wikipedia: Yakuza",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392233222",
+   "extra": true
+  },
+  {
+   "key": "yakuzapeak",
+   "kind": "count",
+   "topic": "crime",
+   "name": "gangsters in the Japanese mafia at its peak",
+   "value": 184100,
+   "fact": "Gangsters in the Japanese mafia at its peak: 184,100",
+   "src": "Wikipedia: Yakuza",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392233222",
+   "extra": true
+  },
+  {
+   "key": "jakeboxing",
+   "kind": "money",
+   "topic": "sport",
+   "easy": true,
+   "name": "what Jake Paul made from boxing in 2021",
+   "value": 38000000,
+   "fact": "What Jake Paul made from boxing in 2021: $38 million",
+   "src": "Wikipedia: Jake Paul",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393279626",
+   "modes": [
+    "net"
+   ],
+   "extra": true
+  },
+  {
+   "key": "jakecourse",
+   "kind": "money",
+   "topic": "online",
+   "easy": true,
+   "name": "what Jake Paul charged fans for a course on becoming an influencer",
+   "value": 7,
+   "fact": "What Jake Paul charged fans for a course on becoming an influencer: $7",
+   "src": "Wikipedia: Jake Paul",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393279626",
+   "extra": true
+  },
+  {
+   "key": "speedflash",
+   "kind": "count",
+   "topic": "online",
+   "easy": true,
+   "name": "people watching live when IShowSpeed’s penis slipped out on stream",
+   "value": 25000,
+   "fact": "People watching live when IShowSpeed’s penis slipped out on stream: 25,000",
+   "src": "Wikipedia: IShowSpeed",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393334357",
+   "modes": [
+    "adult"
+   ],
+   "extra": true
+  },
+  {
+   "key": "speedjenny",
+   "kind": "count",
+   "topic": "online",
+   "easy": true,
+   "name": "people watching IShowSpeed play a sex mod for Minecraft until he got banned",
+   "value": 96000,
+   "fact": "People watching IShowSpeed play a sex mod for Minecraft until he got banned: 96,000",
+   "src": "Wikipedia: IShowSpeed",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393334357",
+   "modes": [
+    "adult",
+    "play"
+   ],
+   "extra": true
+  },
+  {
+   "key": "speedsubs",
+   "kind": "count",
+   "topic": "online",
+   "easy": true,
+   "name": "IShowSpeed’s YouTube subscribers",
+   "value": 63900000,
+   "fact": "IShowSpeed’s YouTube subscribers: 63.9 million",
+   "src": "Wikipedia: IShowSpeed",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393334357",
+   "extra": true
+  },
+  {
+   "key": "kaisubs25",
+   "kind": "count",
+   "topic": "online",
+   "easy": true,
+   "name": "people paying for Kai Cenat’s stream at his record in 2025",
+   "value": 1000000,
+   "fact": "People paying for Kai Cenat’s stream at his record in 2025: 1 million",
+   "src": "Wikipedia: Kai Cenat",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393284043",
+   "extra": true
+  },
+  {
+   "key": "pewsubs",
+   "kind": "count",
+   "topic": "online",
+   "easy": true,
+   "name": "people still subscribed to PewDiePie",
+   "value": 109000000,
+   "fact": "People still subscribed to PewDiePie: 109 million",
+   "src": "Wikipedia: PewDiePie",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392641865",
+   "extra": true
+  },
+  {
+   "key": "beastbaguette",
+   "kind": "count",
+   "topic": "online",
+   "easy": true,
+   "name": "views on MrBeast flying to Paris for a baguette",
+   "value": 1500000000,
+   "fact": "Views on MrBeast flying to Paris for a baguette: 1.5 billion",
+   "src": "Wikipedia: MrBeast",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393175253",
+   "extra": true
+  },
+  {
+   "key": "beastsponsor",
+   "kind": "money",
+   "topic": "online",
+   "easy": true,
+   "name": "the sponsor money MrBeast gave a homeless person in 2017",
+   "value": 10000,
+   "fact": "The sponsor money MrBeast gave a homeless person in 2017: $10,000",
+   "src": "Wikipedia: MrBeast",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393175253",
+   "extra": true
+  },
+  {
+   "key": "dellikes",
+   "kind": "count",
+   "topic": "online",
+   "name": "likes that got Belle Delphine to troll everyone with a Pornhub account",
+   "value": 1800000,
+   "fact": "Likes that got Belle Delphine to troll everyone with a Pornhub account: 1.8 million",
+   "src": "Wikipedia: Belle Delphine",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391941877",
+   "modes": [
+    "adult"
+   ],
+   "extra": true
+  },
+  {
+   "key": "delpee",
+   "kind": "money",
+   "topic": "online",
+   "easy": true,
+   "name": "the price of a copycat’s jar of “gamer girl pee”",
+   "value": 10000,
+   "fact": "The price of a copycat’s jar of “gamer girl pee”: $10,000",
+   "src": "Wikipedia: Belle Delphine",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391941877",
+   "modes": [
+    "adult"
+   ],
+   "extra": true
+  },
+  {
+   "key": "delof",
+   "kind": "money",
+   "topic": "online",
+   "easy": true,
+   "name": "what Belle Delphine makes a month on OnlyFans",
+   "value": 1200000,
+   "fact": "What Belle Delphine makes a month on OnlyFans: $1.2 million",
+   "src": "Wikipedia: Belle Delphine",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391941877",
+   "modes": [
+    "adult"
+   ],
+   "extra": true
+  },
+  {
+   "key": "ashdelete",
+   "kind": "money",
+   "topic": "online",
+   "name": "what Ashley Madison charged cheaters to “delete” their data, and didn’t",
+   "value": 19,
+   "fact": "What Ashley Madison charged cheaters to “delete” their data, and didn’t: $19",
+   "src": "Wikipedia: Ashley Madison",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390239063",
+   "modes": [
+    "adult"
+   ],
+   "extra": true
+  },
+  {
+   "key": "ashfake",
+   "kind": "count",
+   "topic": "online",
+   "name": "women really using cheating site Ashley Madison, a study said",
+   "value": 12000,
+   "fact": "Women really using cheating site Ashley Madison, a study said: 12,000",
+   "src": "Wikipedia: Ashley Madison",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390239063",
+   "modes": [
+    "adult"
+   ],
+   "extra": true
+  },
+  {
+   "key": "ashsue",
+   "kind": "money",
+   "topic": "crime",
+   "name": "what users sued Ashley Madison for after hackers exposed the cheaters",
+   "value": 576000000,
+   "fact": "What users sued Ashley Madison for after hackers exposed the cheaters: $576 million",
+   "src": "Wikipedia: Ashley Madison",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390239063",
+   "modes": [
+    "adult"
+   ],
+   "extra": true
+  },
+  {
+   "key": "mswati",
+   "kind": "count",
+   "topic": "love",
+   "easy": true,
+   "name": "wives the king of Eswatini has",
+   "value": 15,
+   "fact": "Wives the king of Eswatini has: 15",
+   "src": "Wikipedia: Polygamy",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392063954",
+   "extra": true
+  },
+  {
+   "key": "childgroom",
+   "kind": "count",
+   "topic": "rights",
+   "easy": true,
+   "name": "boys and men alive who were married off as children",
+   "value": 115000000,
+   "fact": "Boys and men alive who were married off as children: 115 million",
+   "src": "Wikipedia: Child marriage",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392649476",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "yerecords",
+   "kind": "count",
+   "topic": "music",
+   "easy": true,
+   "name": "records Kanye West has sold",
+   "value": 160000000,
+   "fact": "Records Kanye West has sold: 160 million",
+   "src": "Wikipedia: Kanye West",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392997879",
+   "extra": true
+  },
+  {
+   "key": "workdead",
+   "kind": "count",
+   "topic": "work",
+   "easy": true,
+   "name": "people worldwide who died from working too much in 2016",
+   "value": 745194,
+   "fact": "People worldwide who died from working too much in 2016: 745,194",
+   "src": "Wikipedia: Karoshi",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392968509",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "hostage",
+   "kind": "time",
+   "topic": "crime",
+   "name": "the bank robbery that gave us the term Stockholm syndrome",
+   "value": 432000,
+   "fact": "The bank robbery that gave us the term Stockholm syndrome: 5 days",
+   "src": "Wikipedia: Norrmalmstorg robbery",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390317103",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "loughlinj",
+   "kind": "time",
+   "topic": "crime",
+   "easy": true,
+   "name": "a Full House star’s prison time for cheating her daughters into college",
+   "value": 5259600,
+   "fact": "A Full House star’s prison time for cheating her daughters into college: 2 months",
+   "src": "Wikipedia: Lori Loughlin",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391339709",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "singerm",
+   "kind": "money",
+   "topic": "crime",
+   "easy": true,
+   "name": "what rich parents paid one man to cheat their kids into college",
+   "value": 25000000,
+   "fact": "What rich parents paid one man to cheat their kids into college: $25 million",
+   "src": "Wikipedia: 2019 college admissions bribery scandal",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387374333",
+   "extra": true
+  },
+  {
+   "key": "onecoin",
+   "kind": "money",
+   "topic": "crypto",
+   "name": "what the “Cryptoqueen” scam took in with a coin that didn’t exist",
+   "value": 4000000000,
+   "fact": "What the “Cryptoqueen” scam took in with a coin that didn’t exist: $4 billion",
+   "src": "Wikipedia: OneCoin",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387733432",
+   "extra": true
+  },
+  {
+   "key": "tswind",
+   "kind": "money",
+   "topic": "crime",
+   "easy": true,
+   "name": "what the Tinder Swindler conned out of people",
+   "value": 10000000,
+   "fact": "What the Tinder Swindler conned out of people: $10 million",
+   "src": "Wikipedia: Simon Leviev",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1378797828",
+   "modes": [
+    "net"
+   ],
+   "extra": true
+  },
+  {
+   "key": "tswindj",
+   "kind": "time",
+   "topic": "crime",
+   "easy": true,
+   "name": "the Tinder Swindler’s prison sentence in Israel",
+   "value": 39447000,
+   "fact": "The Tinder Swindler’s prison sentence in Israel: 15 months",
+   "src": "Wikipedia: Simon Leviev",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1378797828",
+   "modes": [
+    "net"
+   ],
+   "extra": true
+  },
+  {
+   "key": "copeland",
+   "kind": "money",
+   "topic": "faith",
+   "name": "what American TV preacher Kenneth Copeland is worth",
+   "value": 300000000,
+   "fact": "What American TV preacher Kenneth Copeland is worth: $300 million",
+   "src": "Wikipedia: Kenneth Copeland",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387473656",
+   "extra": true
+  },
+  {
+   "key": "osteenh",
+   "kind": "money",
+   "topic": "faith",
+   "name": "the value of American TV preacher Joel Osteen’s house",
+   "value": 10500000,
+   "fact": "The value of American TV preacher Joel Osteen’s house: $10.5 million",
+   "src": "Wikipedia: Joel Osteen",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389306620",
+   "extra": true
+  },
+  {
+   "key": "jeffswives",
+   "kind": "count",
+   "topic": "love",
+   "name": "wives American cult leader Warren Jeffs had",
+   "value": 78,
+   "fact": "Wives American cult leader Warren Jeffs had: 78",
+   "src": "Wikipedia: Warren Jeffs",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389878884",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "breatharian",
+   "kind": "money",
+   "topic": "faith",
+   "easy": true,
+   "name": "the price of a course that teaches you to live without food",
+   "value": 100000,
+   "fact": "The price of a course that teaches you to live without food: $100,000",
+   "src": "Wikipedia: Inedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391189873",
+   "extra": true
+  },
+  {
+   "key": "heardset",
+   "kind": "money",
+   "topic": "love",
+   "easy": true,
+   "name": "what Johnny Depp paid Amber Heard in the divorce",
+   "value": 7000000,
+   "fact": "What Johnny Depp paid Amber Heard in the divorce: $7 million",
+   "src": "Wikipedia: Depp v. Heard",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392810188",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "cagem",
+   "kind": "time",
+   "topic": "love",
+   "easy": true,
+   "name": "Nicolas Cage’s marriage in Las Vegas before he wanted out",
+   "value": 345600,
+   "fact": "Nicolas Cage’s marriage in Las Vegas before he wanted out: 4 days",
+   "src": "Wikipedia: Nicolas Cage",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390386866",
+   "modes": [
+    "show"
+   ],
+   "extra": true
   }
  ]
 }
