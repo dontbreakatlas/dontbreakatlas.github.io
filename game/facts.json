@@ -25809,6 +25809,485 @@
    "src": "Wikipedia: Demi Moore",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388849960",
    "extra": true
+  },
+  {
+   "key": "midbear",
+   "kind": "money",
+   "topic": "screen",
+   "easy": true,
+   "name": "what the bear costume from Midsommar sold for",
+   "value": 4760,
+   "fact": "What the bear costume from Midsommar sold for: $4,760",
+   "src": "Wikipedia: Midsommar",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387613590",
+   "extra": true
+  },
+  {
+   "key": "midmallet",
+   "kind": "money",
+   "topic": "screen",
+   "easy": true,
+   "name": "what the mallet that crushes skulls in Midsommar sold for",
+   "value": 10000,
+   "fact": "What the mallet that crushes skulls in Midsommar sold for: $10,000",
+   "src": "Wikipedia: Midsommar",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387613590",
+   "extra": true
+  },
+  {
+   "key": "evcheap",
+   "kind": "money",
+   "topic": "death",
+   "easy": true,
+   "name": "what a climber paid the company she died with on Mount Everest",
+   "value": 40000,
+   "fact": "What a climber paid the company she died with on Mount Everest: $40,000",
+   "src": "Wikipedia: Mount Everest",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392692180",
+   "extra": true
+  },
+  {
+   "key": "jackiecl",
+   "kind": "money",
+   "topic": "fashion",
+   "easy": true,
+   "name": "what the US president’s wife spent on clothes in 1961",
+   "value": 145446,
+   "fact": "What the US president’s wife spent on clothes in 1961: $145,446",
+   "src": "Wikipedia: Jacqueline Kennedy Onassis",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388970196",
+   "extra": true
+  },
+  {
+   "key": "rhcpdrug",
+   "kind": "money",
+   "topic": "music",
+   "easy": true,
+   "name": "recording money the Red Hot Chili Peppers saved for heroin and cocaine",
+   "value": 2000,
+   "fact": "Recording money the Red Hot Chili Peppers saved for heroin and cocaine: $2,000",
+   "src": "Wikipedia: Red Hot Chili Peppers",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388601990",
+   "modes": [
+    "show",
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "gypsycash",
+   "kind": "money",
+   "topic": "crime",
+   "easy": true,
+   "name": "cash Gypsy Rose and her boyfriend took from her murdered mom’s house",
+   "value": 4400,
+   "fact": "Cash Gypsy Rose and her boyfriend took from her murdered mom’s house: $4,400",
+   "src": "Wikipedia: Gypsy-Rose Blanchard",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388546557",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "omeglesue",
+   "kind": "money",
+   "topic": "online",
+   "easy": true,
+   "name": "the lawsuit that Omegle was facing when it shut down",
+   "value": 22000000,
+   "fact": "The lawsuit that Omegle was facing when it shut down: $22 million",
+   "src": "Wikipedia: Omegle",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384396238",
+   "modes": [
+    "net",
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "kendfyre",
+   "kind": "money",
+   "topic": "online",
+   "easy": true,
+   "name": "what Kendall Jenner got for one Instagram post about the Fyre scam",
+   "value": 275000,
+   "fact": "What Kendall Jenner got for one Instagram post about the Fyre scam: $275,000",
+   "src": "Wikipedia: Kendall Jenner",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388610764",
+   "extra": true
+  },
+  {
+   "key": "cobaguit",
+   "kind": "money",
+   "topic": "music",
+   "easy": true,
+   "name": "Kurt Cobain’s guitar from the Smells Like Teen Spirit video",
+   "value": 4500000,
+   "fact": "Kurt Cobain’s guitar from the Smells Like Teen Spirit video: $4.5 million",
+   "src": "Wikipedia: Kurt Cobain",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388767586",
+   "extra": true
+  },
+  {
+   "key": "aronpay",
+   "kind": "money",
+   "topic": "space",
+   "easy": true,
+   "name": "Neil Armstrong’s yearly salary, the best paid astronaut",
+   "value": 21653,
+   "fact": "Neil Armstrong’s yearly salary, the best paid astronaut: $21,653",
+   "src": "Wikipedia: Neil Armstrong",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1385856532",
+   "extra": true
+  },
+  {
+   "key": "pleaseman",
+   "kind": "money",
+   "topic": "money",
+   "easy": true,
+   "name": "what Halsey had in the bank when she bought four Red Bulls",
+   "value": 9,
+   "fact": "What Halsey had in the bank when she bought four Red Bulls: $9",
+   "src": "Wikipedia: Halsey (singer)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389130113",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "zelbribe",
+   "kind": "money",
+   "topic": "power",
+   "easy": true,
+   "name": "what a president offered Zelenskyy for control over his TV shows",
+   "value": 100000000,
+   "fact": "What a president offered Zelenskyy for control over his TV shows: $100 million",
+   "src": "Wikipedia: Volodymyr Zelenskyy",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387969757",
+   "extra": true
+  },
+  {
+   "key": "fridarec",
+   "kind": "money",
+   "topic": "art",
+   "easy": true,
+   "name": "the most ever paid for a painting by a woman",
+   "value": 54700000,
+   "fact": "The most ever paid for a painting by a woman: $54.7 million",
+   "src": "Wikipedia: Frida Kahlo",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388022055",
+   "extra": true
+  },
+  {
+   "key": "carternude",
+   "kind": "money",
+   "topic": "sex",
+   "easy": true,
+   "name": "Aaron Carter’s price for one nude photo",
+   "value": 50,
+   "fact": "Aaron Carter’s price for one nude photo: $50",
+   "src": "Wikipedia: Aaron Carter",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387444671",
+   "extra": true
+  },
+  {
+   "key": "hoganboot",
+   "kind": "money",
+   "topic": "sport",
+   "easy": true,
+   "name": "the boots Hulk Hogan wore against The Rock",
+   "value": 1037000,
+   "fact": "The boots Hulk Hogan wore against The Rock: $1.04 million",
+   "src": "Wikipedia: Hulk Hogan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387668071",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "peleshirt",
+   "kind": "money",
+   "topic": "sport",
+   "easy": true,
+   "name": "the shirt Pelé wore in his first World Cup final",
+   "value": 4900000,
+   "fact": "The shirt Pelé wore in his first World Cup final: $4.9 million",
+   "src": "Wikipedia: Pelé",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387328868",
+   "extra": true
+  },
+  {
+   "key": "chapwife",
+   "kind": "time",
+   "topic": "crime",
+   "easy": true,
+   "name": "how long John Lennon’s killer gets alone with his wife in a prison trailer",
+   "value": 158400,
+   "fact": "How long John Lennon’s killer gets alone with his wife in a prison trailer: 44 h",
+   "src": "Wikipedia: Mark David Chapman",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388869562",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "carrieblood",
+   "kind": "time",
+   "topic": "screen",
+   "easy": true,
+   "name": "an actress covered in fake blood for the new Carrie series",
+   "value": 1036800,
+   "fact": "An actress covered in fake blood for the new Carrie series: 12 days",
+   "src": "Wikipedia: Carrie (TV series)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389272004",
+   "extra": true
+  },
+  {
+   "key": "sinssub",
+   "kind": "count",
+   "topic": "sex",
+   "easy": true,
+   "name": "people subscribed to porn star Johnny Sins on YouTube",
+   "value": 2100000,
+   "fact": "People subscribed to porn star Johnny Sins on YouTube: 2.1 million",
+   "src": "Wikipedia: Johnny Sins",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387844758",
+   "modes": [
+    "net"
+   ],
+   "extra": true
+  },
+  {
+   "key": "titanwat",
+   "kind": "time",
+   "topic": "death",
+   "easy": true,
+   "name": "how long people lasted in the ice water after the Titanic sank",
+   "value": 1800,
+   "fact": "How long people lasted in the ice water after the Titanic sank: 30 min",
+   "src": "Wikipedia: Sinking of the Titanic",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387239557",
+   "extra": true
+  },
+  {
+   "key": "galitz",
+   "kind": "count",
+   "topic": "food",
+   "easy": true,
+   "name": "calories an actor ate per day to become He-Man",
+   "value": 4000,
+   "fact": "Calories an actor ate per day to become He-Man: 4,000",
+   "src": "Wikipedia: Nicholas Galitzine",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388510087",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "gacypaint",
+   "kind": "count",
+   "topic": "art",
+   "easy": true,
+   "name": "paintings the serial killer clown John Wayne Gacy made",
+   "value": 2500,
+   "fact": "Paintings the serial killer clown John Wayne Gacy made: 2,500",
+   "src": "Wikipedia: John Wayne Gacy",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388318602",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "gacywage",
+   "kind": "money",
+   "topic": "work",
+   "easy": true,
+   "name": "what the serial killer clown paid teenage boys per hour",
+   "value": 5,
+   "fact": "What the serial killer clown paid teenage boys per hour: $5",
+   "src": "Wikipedia: John Wayne Gacy",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388318602",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "popefol",
+   "kind": "count",
+   "topic": "faith",
+   "easy": true,
+   "name": "people who followed Pope Francis on Instagram in under 12 hours",
+   "value": 1000000,
+   "fact": "People who followed Pope Francis on Instagram in under 12 hours: 1 million",
+   "src": "Wikipedia: Pope Francis",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392923975",
+   "modes": [
+    "net"
+   ],
+   "extra": true
+  },
+  {
+   "key": "warholmar",
+   "kind": "money",
+   "topic": "art",
+   "easy": true,
+   "name": "Andy Warhol’s painting of Marilyn Monroe",
+   "value": 195000000,
+   "fact": "Andy Warhol’s painting of Marilyn Monroe: $195 million",
+   "src": "Wikipedia: Andy Warhol",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388982777",
+   "extra": true
+  },
+  {
+   "key": "mcgfight",
+   "kind": "money",
+   "topic": "sport",
+   "easy": true,
+   "name": "what Conor McGregor made for losing to Floyd Mayweather",
+   "value": 130000000,
+   "fact": "What Conor McGregor made for losing to Floyd Mayweather: $130 million",
+   "src": "Wikipedia: Conor McGregor",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393120593",
+   "extra": true
+  },
+  {
+   "key": "bpboseman",
+   "kind": "money",
+   "topic": "screen",
+   "easy": true,
+   "name": "what Chadwick Boseman got for Black Panther",
+   "value": 2000000,
+   "fact": "What Chadwick Boseman got for Black Panther: $2 million",
+   "src": "Wikipedia: Black Panther (film)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388585210",
+   "extra": true
+  },
+  {
+   "key": "heated",
+   "kind": "money",
+   "topic": "screen",
+   "easy": true,
+   "name": "the cost to show one episode of Heated Rivalry",
+   "value": 600000,
+   "fact": "The cost to show one episode of Heated Rivalry: $600,000",
+   "src": "Wikipedia: Heated Rivalry",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388259169",
+   "extra": true
+  },
+  {
+   "key": "dalairan",
+   "kind": "count",
+   "topic": "faith",
+   "easy": true,
+   "name": "silver dollars a warlord wanted to let the Dalai Lama go as a child",
+   "value": 100000,
+   "fact": "Silver dollars a warlord wanted to let the Dalai Lama go as a child: 100,000",
+   "src": "Wikipedia: 14th Dalai Lama",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388574454",
+   "extra": true
+  },
+  {
+   "key": "vegasbull",
+   "kind": "count",
+   "topic": "death",
+   "easy": true,
+   "name": "bullets the Las Vegas shooter fired at a concert",
+   "value": 1058,
+   "fact": "Bullets the Las Vegas shooter fired at a concert: 1,058",
+   "src": "Wikipedia: 2017 Las Vegas shooting",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389169190",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "walkcars",
+   "kind": "money",
+   "topic": "money",
+   "easy": true,
+   "name": "Paul Walker’s 21 cars, all together",
+   "value": 2330000,
+   "fact": "Paul Walker’s 21 cars, all together: $2.33 million",
+   "src": "Wikipedia: Paul Walker",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388474991",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "newmwatch",
+   "kind": "money",
+   "topic": "wealth",
+   "easy": true,
+   "name": "the watch of actor Paul Newman",
+   "value": 17500000,
+   "fact": "The watch of actor Paul Newman: $17.5 million",
+   "src": "Wikipedia: Paul Newman",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388936596",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "marsbrkn",
+   "kind": "money",
+   "topic": "music",
+   "easy": true,
+   "name": "what Bruno Mars got for the song that saved him when he was broke",
+   "value": 20000,
+   "fact": "What Bruno Mars got for the song that saved him when he was broke: $20,000",
+   "src": "Wikipedia: Bruno Mars",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388497698",
+   "extra": true
+  },
+  {
+   "key": "marsfine",
+   "kind": "money",
+   "topic": "crime",
+   "easy": true,
+   "name": "Bruno Mars’ fine for getting caught with cocaine",
+   "value": 2000,
+   "fact": "Bruno Mars’ fine for getting caught with cocaine: $2,000",
+   "src": "Wikipedia: Bruno Mars",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388497698",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "everestc",
+   "kind": "time",
+   "topic": "death",
+   "easy": true,
+   "name": "how long an Everest climber climbed before her oxygen ran out",
+   "value": 97200,
+   "fact": "How long an Everest climber climbed before her oxygen ran out: 27 h",
+   "src": "Wikipedia: Mount Everest",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392692180",
+   "extra": true
+  },
+  {
+   "key": "lebwage",
+   "kind": "money",
+   "topic": "money",
+   "easy": true,
+   "name": "the lowest legal pay in Lebanon per month after its money crashed",
+   "value": 17,
+   "fact": "The lowest legal pay in Lebanon per month after its money crashed: $17",
+   "src": "Wikipedia: Lebanon",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388788612",
+   "extra": true
   }
  ]
 }

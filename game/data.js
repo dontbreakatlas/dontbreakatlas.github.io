@@ -4,7 +4,7 @@ window.RATIO_DATA = (function (topics, modes, kinds, rows) {
     var f = { key: r[0], kind: kinds[r[1]], topic: topics[r[2]], name: r[4], value: r[5], fact: r[4][0].toUpperCase() + r[4].slice(1) + ': ' + r[6], src: r[7][0] === '=' ? 'Wikipedia: ' + r[7].slice(1) : r[7], url: typeof r[8] === 'number' ? 'https://en.wikipedia.org/w/index.php?oldid=' + r[8] : r[8] };
     if (r[3] === 1) f.easy = true; if (r[3] === 2) f.hard = true; if (r[9]) f.modes = r[9].split('').map(function (i) { return modes[i]; }); return f;
   }) };
-})(["dating","sex","sport","faith","rights","hardship","health","space","wealth","animals","play","tech","nature","body","history","online","crypto","food","bathroom","farm","power","music","screen","love","crime","death","books","drink","gross","science","transport","fashion","home","gambling","money","sleep","art","building","school","humans","maths","life","travel","brands","music,screen","death show","power net","party"], ["net","show","play","adult","dark"], ["count","money","time","size","weight","speed"], [
+})(["dating","sex","sport","faith","rights","hardship","health","space","wealth","animals","play","tech","nature","body","history","online","crypto","food","bathroom","farm","power","music","screen","love","crime","death","books","drink","gross","science","transport","fashion","home","gambling","money","sleep","art","building","school","humans","maths","life","travel","brands","music,screen","death show","power net","party","work"], ["net","show","play","adult","dark"], ["count","money","time","size","weight","speed"], [
 ["tinderpay",0,0,0,"people paying for Tinder",9000000,"9 million","=Tinder (app)",1391276045],
 ["onlyfans",0,1,1,"OnlyFans accounts",370000000,"370 million","=OnlyFans",1391899625],
 ["final",0,2,0,"people who watched the 2022 World Cup final on TV",1500000000,"1.5 billion","=2022 FIFA World Cup final",1388111039],
@@ -2009,5 +2009,41 @@ window.RATIO_DATA = (function (topics, modes, kinds, rows) {
 ["parkjail",2,20,1,"the prison sentence for a South Korean president who was corrupt",757382400,"24 years","=South Korea",1388628553],
 ["snlnow",1,22,1,"what a new Saturday Night Live star got per episode in the 90s",5000,"$5,000","=Saturday Night Live",1388931133],
 ["bluestu",2,1,1,"Bonnie Blue’s copycat sleeping with 75 students",172800,"48 h","=Bonnie Blue",1383088141,"3"],
-["demistrip",1,22,1,"what Demi Moore got to play a stripper, a record for a woman",12500000,"$12.5 million","=Demi Moore",1388849960]
+["demistrip",1,22,1,"what Demi Moore got to play a stripper, a record for a woman",12500000,"$12.5 million","=Demi Moore",1388849960],
+["midbear",1,22,1,"what the bear costume from Midsommar sold for",4760,"$4,760","=Midsommar",1387613590],
+["midmallet",1,22,1,"what the mallet that crushes skulls in Midsommar sold for",10000,"$10,000","=Midsommar",1387613590],
+["evcheap",1,25,1,"what a climber paid the company she died with on Mount Everest",40000,"$40,000","=Mount Everest",1392692180],
+["jackiecl",1,31,1,"what the US president’s wife spent on clothes in 1961",145446,"$145,446","=Jacqueline Kennedy Onassis",1388970196],
+["rhcpdrug",1,21,1,"recording money the Red Hot Chili Peppers saved for heroin and cocaine",2000,"$2,000","=Red Hot Chili Peppers",1388601990,"14"],
+["gypsycash",1,24,1,"cash Gypsy Rose and her boyfriend took from her murdered mom’s house",4400,"$4,400","=Gypsy-Rose Blanchard",1388546557,"4"],
+["omeglesue",1,15,1,"the lawsuit that Omegle was facing when it shut down",22000000,"$22 million","=Omegle",1384396238,"04"],
+["kendfyre",1,15,1,"what Kendall Jenner got for one Instagram post about the Fyre scam",275000,"$275,000","=Kendall Jenner",1388610764],
+["cobaguit",1,21,1,"Kurt Cobain’s guitar from the Smells Like Teen Spirit video",4500000,"$4.5 million","=Kurt Cobain",1388767586],
+["aronpay",1,7,1,"Neil Armstrong’s yearly salary, the best paid astronaut",21653,"$21,653","=Neil Armstrong",1385856532],
+["pleaseman",1,34,1,"what Halsey had in the bank when she bought four Red Bulls",9,"$9","=Halsey (singer)",1389130113,"1"],
+["zelbribe",1,20,1,"what a president offered Zelenskyy for control over his TV shows",100000000,"$100 million","=Volodymyr Zelenskyy",1387969757],
+["fridarec",1,36,1,"the most ever paid for a painting by a woman",54700000,"$54.7 million","=Frida Kahlo",1388022055],
+["carternude",1,1,1,"Aaron Carter’s price for one nude photo",50,"$50","=Aaron Carter",1387444671],
+["hoganboot",1,2,1,"the boots Hulk Hogan wore against The Rock",1037000,"$1.04 million","=Hulk Hogan",1387668071,"1"],
+["peleshirt",1,2,1,"the shirt Pelé wore in his first World Cup final",4900000,"$4.9 million","=Pelé",1387328868],
+["chapwife",2,24,1,"how long John Lennon’s killer gets alone with his wife in a prison trailer",158400,"44 h","=Mark David Chapman",1388869562,"4"],
+["carrieblood",2,22,1,"an actress covered in fake blood for the new Carrie series",1036800,"12 days","=Carrie (TV series)",1389272004],
+["sinssub",0,1,1,"people subscribed to porn star Johnny Sins on YouTube",2100000,"2.1 million","=Johnny Sins",1387844758,"0"],
+["titanwat",2,25,1,"how long people lasted in the ice water after the Titanic sank",1800,"30 min","=Sinking of the Titanic",1387239557],
+["galitz",0,17,1,"calories an actor ate per day to become He-Man",4000,"4,000","=Nicholas Galitzine",1388510087,"1"],
+["gacypaint",0,36,1,"paintings the serial killer clown John Wayne Gacy made",2500,"2,500","=John Wayne Gacy",1388318602,"4"],
+["gacywage",1,48,1,"what the serial killer clown paid teenage boys per hour",5,"$5","=John Wayne Gacy",1388318602,"4"],
+["popefol",0,3,1,"people who followed Pope Francis on Instagram in under 12 hours",1000000,"1 million","=Pope Francis",1392923975,"0"],
+["warholmar",1,36,1,"Andy Warhol’s painting of Marilyn Monroe",195000000,"$195 million","=Andy Warhol",1388982777],
+["mcgfight",1,2,1,"what Conor McGregor made for losing to Floyd Mayweather",130000000,"$130 million","=Conor McGregor",1393120593],
+["bpboseman",1,22,1,"what Chadwick Boseman got for Black Panther",2000000,"$2 million","=Black Panther (film)",1388585210],
+["heated",1,22,1,"the cost to show one episode of Heated Rivalry",600000,"$600,000","=Heated Rivalry",1388259169],
+["dalairan",0,3,1,"silver dollars a warlord wanted to let the Dalai Lama go as a child",100000,"100,000","=14th Dalai Lama",1388574454],
+["vegasbull",0,25,1,"bullets the Las Vegas shooter fired at a concert",1058,"1,058","=2017 Las Vegas shooting",1389169190,"4"],
+["walkcars",1,34,1,"Paul Walker’s 21 cars, all together",2330000,"$2.33 million","=Paul Walker",1388474991,"1"],
+["newmwatch",1,8,1,"the watch of actor Paul Newman",17500000,"$17.5 million","=Paul Newman",1388936596,"1"],
+["marsbrkn",1,21,1,"what Bruno Mars got for the song that saved him when he was broke",20000,"$20,000","=Bruno Mars",1388497698],
+["marsfine",1,24,1,"Bruno Mars’ fine for getting caught with cocaine",2000,"$2,000","=Bruno Mars",1388497698,"1"],
+["everestc",2,25,1,"how long an Everest climber climbed before her oxygen ran out",97200,"27 h","=Mount Everest",1392692180],
+["lebwage",1,34,1,"the lowest legal pay in Lebanon per month after its money crashed",17,"$17","=Lebanon",1388788612]
 ]);
