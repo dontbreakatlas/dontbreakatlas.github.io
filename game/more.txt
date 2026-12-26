@@ -1607,7 +1607,6 @@ money|diam39|money|diamonds sold in the US in 1939, before the famous ads|230000
 *money|psychmon|life|what rich clients paid one psychic per month to always pick up the phone|9000|Wikipedia: Fortune-telling|https://en.wikipedia.org/w/index.php?oldid=1384335151|
 *money|keanuno|screen|what Keanu Reeves turned down to not make Speed 2|12000000|Wikipedia: Keanu Reeves|https://en.wikipedia.org/w/index.php?oldid=1388388716|
 *money|keanumat|screen|what Keanu Reeves earned from the Matrix movies|250000000|Wikipedia: Keanu Reeves|https://en.wikipedia.org/w/index.php?oldid=1388388716|
-*money|googlefine|crime|the biggest fine Google got from the EU for being a bully|4125000000|Wikipedia: Google|https://en.wikipedia.org/w/index.php?oldid=1389019067|
 *money|bigfootfk|crime|what a man made touring America with a fake dead Bigfoot|60000|Wikipedia: Bigfoot|https://en.wikipedia.org/w/index.php?oldid=1392904691|
 *time|cokelast|body|a cocaine high, snorted|60 min|Wikipedia: Cocaine|https://en.wikipedia.org/w/index.php?oldid=1392641309|adult,dark
 *time|deathrow39|crime|the longest any American waited on death row, until he just died|39 years|Wikipedia: Death row|https://en.wikipedia.org/w/index.php?oldid=1382953754|
@@ -1623,10 +1622,7 @@ money|diam39|money|diamonds sold in the US in 1939, before the famous ads|230000
 *money|castropay|power|what dictator Fidel Castro said he earned a month|40|Wikipedia: Fidel Castro|https://en.wikipedia.org/w/index.php?oldid=1388929597|
 *money|terrorwar|power|what the wars after 9/11 cost|8000000000000|Wikipedia: September 11 attacks|https://en.wikipedia.org/w/index.php?oldid=1388853100|dark
 *count|draftcan|power|Americans who ran to Canada to not fight in Vietnam|125000|Wikipedia: Vietnam War|https://en.wikipedia.org/w/index.php?oldid=1388680119|
-*money|covidbill|body|the hospital bill of an American man who didn’t want the Covid vaccine|811929|Wikipedia: Vaccine hesitancy|https://en.wikipedia.org/w/index.php?oldid=1388389491|dark
 *money|pandafood|animals|feeding two pandas for a year at a zoo in Scotland|107000|Wikipedia: Panda diplomacy|https://en.wikipedia.org/w/index.php?oldid=1387936414|
-*money|pandasent|animals|keeping two pandas for a year in Finland, until they were sent back|1500000|Wikipedia: Panda diplomacy|https://en.wikipedia.org/w/index.php?oldid=1387936414|
-*money|notdad|love|child support a British man paid before finding out the girl wasn’t his|38000|Wikipedia: Paternity fraud|https://en.wikipedia.org/w/index.php?oldid=1387936867|dark
 *money|uberhack|crime|what Uber paid hackers to keep quiet about your stolen data|100000|Wikipedia: Uber|https://en.wikipedia.org/w/index.php?oldid=1387121228|net
 *time|bohvidt|music|filming the Bohemian Rhapsody music video|3 h|Wikipedia: Queen (band)|https://en.wikipedia.org/w/index.php?oldid=1393269949|
 *money|elviskill|crime|what somebody wanted to not murder Elvis|50000|Wikipedia: Elvis Presley|https://en.wikipedia.org/w/index.php?oldid=1392723416|show

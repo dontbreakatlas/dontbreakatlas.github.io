@@ -24157,18 +24157,6 @@
    "extra": true
   },
   {
-   "key": "googlefine",
-   "kind": "money",
-   "topic": "crime",
-   "easy": true,
-   "name": "the biggest fine Google got from the EU for being a bully",
-   "value": 4125000000,
-   "fact": "The biggest fine Google got from the EU for being a bully: $4.13 billion",
-   "src": "Wikipedia: Google",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1389019067",
-   "extra": true
-  },
-  {
    "key": "bigfootfk",
    "kind": "money",
    "topic": "crime",
@@ -24368,21 +24356,6 @@
    "extra": true
   },
   {
-   "key": "covidbill",
-   "kind": "money",
-   "topic": "body",
-   "easy": true,
-   "name": "the hospital bill of an American man who didn’t want the Covid vaccine",
-   "value": 811929,
-   "fact": "The hospital bill of an American man who didn’t want the Covid vaccine: $811,929",
-   "src": "Wikipedia: Vaccine hesitancy",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1388389491",
-   "modes": [
-    "dark"
-   ],
-   "extra": true
-  },
-  {
    "key": "pandafood",
    "kind": "money",
    "topic": "animals",
@@ -24392,33 +24365,6 @@
    "fact": "Feeding two pandas for a year at a zoo in Scotland: $107,000",
    "src": "Wikipedia: Panda diplomacy",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1387936414",
-   "extra": true
-  },
-  {
-   "key": "pandasent",
-   "kind": "money",
-   "topic": "animals",
-   "easy": true,
-   "name": "keeping two pandas for a year in Finland, until they were sent back",
-   "value": 1500000,
-   "fact": "Keeping two pandas for a year in Finland, until they were sent back: $1.5 million",
-   "src": "Wikipedia: Panda diplomacy",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1387936414",
-   "extra": true
-  },
-  {
-   "key": "notdad",
-   "kind": "money",
-   "topic": "love",
-   "easy": true,
-   "name": "child support a British man paid before finding out the girl wasn’t his",
-   "value": 38000,
-   "fact": "Child support a British man paid before finding out the girl wasn’t his: $38,000",
-   "src": "Wikipedia: Paternity fraud",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1387936867",
-   "modes": [
-    "dark"
-   ],
    "extra": true
   },
   {
