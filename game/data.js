@@ -2225,6 +2225,17 @@ window.RATIO_DATA = (function (topics, modes, kinds, rows) {
 ["womstop",2,1,1,"a woman reaching orgasm, timed by 645 women",804.6,"13.41 min","Journal of Sexual Medicine","https://pubmed.ncbi.nlm.nih.gov/32044258/"],
 ["closefr",2,41,1,"hanging out with someone before you’re close friends",720000,"200 h","University of Kansas","https://news.ku.edu/2018/03/06/study-reveals-number-hours-it-takes-make-friend"],
 ["rusdead",0,50,1,"Russian soldiers killed in Ukraine by 2026, says a US think tank",325000,"325,000","PBS","https://www.pbs.org/newshour/world/report-warns-combined-casualties-in-russias-war-on-ukraine-could-soon-hit-2-million"],
-["cruisefall",0,42,1,"people who went overboard on cruise ships, 2009 to 2019",212,"212","NZ Herald","https://nzherald.co.nz/travel/how-do-people-fall-off-a-cruise-ship/BNERMZ2GBBBAFGP2UIJEEMLUMY"],
-["nappies",0,41,1,"diapers a baby fills before it learns to use the toilet",7100,"7,100","LoveToKnow","https://baby.lovetoknow.com/baby-care/how-many-diapers-does-baby-use-year"]
+["nappies",0,41,1,"diapers a baby fills before it learns to use the toilet",7100,"7,100","LoveToKnow","https://baby.lovetoknow.com/baby-care/how-many-diapers-does-baby-use-year"],
+["wear7",0,31,1,"times people wear a piece of clothing before throwing it out",7,"7","Yahoo News","https://news.yahoo.com/fast-fashion-why-everyone-talking-130000658.html"],
+["buy68",0,31,1,"pieces of clothing the average person buys per year",68,"68","Yahoo News","https://news.yahoo.com/fast-fashion-why-everyone-talking-130000658.html"],
+["jeanwater",4,31,1,"water it takes to make one pair of jeans",3781,"3,781 kg","World Bank","https://www.worldbank.org/en/news/feature/2019/09/23/costo-moda-medio-ambiente"],
+["desertcl",4,31,1,"clothes nobody wanted, dumped in a desert in Chile per year",39000000,"39,000 tonnes","RTÉ","https://www.rte.ie/news/2021/1108/1258514-climate-change-fast-fashion-chile"],
+["medsea",0,25,1,"migrants who died or vanished in the Mediterranean, 2014 to 2025",33000,"33,000","Al Jazeera","https://aljazeera.com/news/2026/4/7/mediterranean-migrant-deaths-mounting-towards-1000-in-2026-un"],
+["vegans",0,17,1,"vegans in the world",79000000,"79 million","Sentient Media","https://sentientmedia.org/increase-in-veganism/"],
+["germcath",0,3,1,"Germans who quit the Catholic Church in 2025",307117,"307,117","The Pillar","https://www.pillarcatholic.com/p/german-church-exits-fall-mass-attendance"],
+["worklife",2,41,1,"the average person at work in their whole life",324000000,"90,000 h","Business Insider","https://www.businessinsider.nl/disturbing-facts-about-your-job-2011-2/"],
+["hagwon",1,38,1,"what Korean parents paid for extra lessons after school in 2024",20200000000,"$20.2 billion","The Korea Times","https://www.koreatimes.co.kr/southkorea/education/20260104/private-education-spending-surges-over-60-despite-shrinking-student-population"],
+["gptmsg",0,11,1,"messages people send ChatGPT per day",2500000000,"2.5 billion","Digital Trends","https://www.digitaltrends.com/computing/you-can-literally-save-the-planet-by-being-less-polite-to-ai-bots-like-chatgpt-and-gemini/"],
+["unusedvac",0,41,1,"vacation days Americans had and didn’t take in 2017",705000000,"705 million","Culture Trip","https://theculturetrip.com/north-america/usa/articles/americans-wasted-705-million-paid-vacation-days-last-year"],
+["bridesmd",1,23,1,"being somebody’s bridesmaid in the US",1324,"$1,324","Priceonomics","https://priceonomics.com/?p=326"]
 ]);
