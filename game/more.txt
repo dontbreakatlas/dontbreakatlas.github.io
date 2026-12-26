@@ -1878,3 +1878,32 @@ money|diam39|money|diamonds sold in the US in 1939, before the famous ads|230000
 *time|menloo|bathroom|a man on the toilet per week|95 min|HuffPost UK|https://huffingtonpost.co.uk/entry/why-men-spendso-much-time-in-bathroom_uk_66d076fbe4b02e9516060c8f|
 *time|womenloo|bathroom|a woman on the toilet per week|55 min|HuffPost UK|https://huffingtonpost.co.uk/entry/why-men-spendso-much-time-in-bathroom_uk_66d076fbe4b02e9516060c8f|
 *time|eatdecide|love|a couple deciding where to order food from|17 min|Best Life|https://bestlifeonline.com/couples-fight-food/|
+*time|searchlost|life|looking for stuff you lost, per year|17 h|Life360|https://www.life360.com/blog/most-commonly-lost-items|
+time|affairw|love|the affair of a young woman who cheats|75 days|Sex and Psychology|https://www.sexandpsychology.com/blog/2021/1/22/when-affairs-lead-to-breakup-and-when-they-dont/|
+time|affairm|love|the affair of a young man who cheats|53 days|Sex and Psychology|https://www.sexandpsychology.com/blog/2021/1/22/when-affairs-lead-to-breakup-and-when-they-dont/|
+*time|washsec|bathroom|people washing their hands after the toilet, watched in secret|6 s|Live Science|https://www.livescience.com/37326-bathroom-hand-washing-habits.html|
+*time|awksil|life|a silence before the conversation gets awkward|4 s|NBC News|https://www.nbcnews.com/health/body-odd/four-seconds-all-it-takes-silence-get-awkward-flna1C6437340|
+*time|sexstop|sex|sex, from going in to finishing, timed by 500 couples|5.4 min|The Conversation|https://theconversation.com/health-check-how-long-does-sex-normally-last-56432|
+*count|sheetman|bathroom|times a single British man changes his bed sheets per year|4|CBC|https://amp.cbc.ca/news/world/single-men-swap-bed-sheets-4-times-a-year-study-suggests-1.1321335|
+*count|chickday|food|chickens killed for food in the world per day|202000000|The Humane League|https://thehumaneleague.org/article/how-many-chickens-are-killed-in-the-uk-each-day|
+*time|innocyr|crime|innocent people sat in US prisons before being cleared in 2024|13.5 years|MSU Today|https://msutoday.msu.edu/news/2025/04/msu-professors-report-reveals-nearly-150-exonerations-in-2024|
+*money|dogclone|animals|cloning your dead dog|50000|Fortune|https://fortune.com/2018/02/28/cost-to-clone-pet-barbra-streisand|
+time|fakebusy|life|American workers pretending to be busy in December, per day|1.6 h|Resume.io|https://resume.io/blog/fake-busy-december|
+*time|babysleep|health|sleep new parents lose in the baby’s first year|44 days|Marie Claire|https://marieclaire.co.uk/life/sex-and-relationships/study-new-parents-lose-days-sleep-699983|
+money|sbuxkeep|brands|gift card money Starbucks kept in 2021 because nobody used it|181000000|PYMNTS|https://www.pymnts.com/earnings/2022/starbucks-claims-181m-in-revenue-from-unused-gift-cards-and-loyalty-credits/|
+*money|ofday|sex|what Americans spend on OnlyFans per day|7900000|Business Matters|https://bmmagazine.co.uk/in-business/americans-onlyfans-spending-2025-creator-economy/|
+money|gymunused|wealth|what Americans pay per year for gyms they never go to|397000000|Finder|https://www.finder.com/blog/unused-gym-memberships|
+*count|tindsww|dating|swipes a woman on Tinder does per day|150|The Bold Italic|https://thebolditalic.com/the-two-worlds-of-tinder-f1c34e800db4|
+*count|tindswm|dating|swipes a man on Tinder does per day|125|The Bold Italic|https://thebolditalic.com/the-two-worlds-of-tinder-f1c34e800db4|
+*time|divmar|love|a marriage in England that ends in divorce|13 years|ONS|https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/divorce/bulletins/divorcesinenglandandwales/2024and2025/pdf|
+*count|gayillegal|rights|countries where being gay with someone is illegal|65|GCN|https://gcn.ie/?p=219207|
+count|blaslaw|rights|countries where insulting a religion is a crime|91|Humanists UK|https://humanists.uk/2025/01/30/most-people-worldwide-live-under-blasphemy-laws-freedom-of-thought-report/|
+count|airrage|travel|flights for every one where a passenger loses it|480|IATA|https://www.iata.org/en/iata-repository/pressroom/fact-sheets/fact-sheet---unruly-passengers/|
+*count|autocr|power|dictatorships and other countries without real democracy|92|V-Dem|https://www.v-dem.net/documents/75/V-Dem_Institute_Democracy_Report_2026_lowres.pdf|
+*count|femday|death|women and girls killed by a partner or relative per day in 2025|129|United Nations|https://news.un.org/en/story/2026/11/1168863|
+*count|copkill|death|people killed by US police in 2025|1314|Stateline|https://stateline.org/2026/04/01/fatal-police-violence-may-have-declined-for-the-first-time-in-years/|
+*count|stepshk|health|steps the average person in Hong Kong takes per day|6880|CBS News|https://www.cbsnews.com/news/which-countries-most-walking-least-walking|
+*count|stepsind|health|steps the average person in Indonesia takes per day|3513|CBS News|https://www.cbsnews.com/news/which-countries-most-walking-least-walking|
+*money|petcost|animals|what Americans spend on Halloween costumes for their pets per year|1000000000|Audacy|https://www.audacy.com/national/news/us-to-spend-1b-on-pet-costumes|
+*count|tripfake|travel|fake reviews Tripadvisor caught in 2024|2700000|NBC|https://www.nbcdfw.com/news/business/money-report/heres-how-many-fake-reviews-tripadvisor-found-on-its-website-in-2024/3848901/|
+*money|dogcost|animals|one dog, from puppy to grave|34550|Money|https://money.com/cost-of-a-dog-lifetime/|
