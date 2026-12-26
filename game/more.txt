@@ -34,7 +34,7 @@ count|metapw|online|passwords Meta stored where its own staff could read them|60
 *count|podkids|online|calls about young kids eating laundry pods in about two years|7000|Wikipedia: Consumption of Tide Pods|https://en.wikipedia.org/w/index.php?oldid=1387276236|dark
 *time|fbout|online|the day Facebook, Instagram and WhatsApp all went down|6 h|Wikipedia: 2021 Facebook outage|https://en.wikipedia.org/w/index.php?oldid=1383714435|
 *count|cstrike|tech|PCs that got the blue screen in the 2024 CrowdStrike crash|8500000|Wikipedia: 2024 CrowdStrike-related IT outages|https://en.wikipedia.org/w/index.php?oldid=1391623128|dark
-count|dumpbtc|crypto|bitcoins on the hard drive a Welshman threw away by accident|8000|Wikipedia: Bitcoin buried in Newport landfill|https://en.wikipedia.org/w/index.php?oldid=1383225030|
+count|dumpbtc|crypto|bitcoins on the hard drive a Welshman threw away, now buried in a landfill|8000|Wikipedia: Bitcoin buried in Newport landfill|https://en.wikipedia.org/w/index.php?oldid=1383225030|
 *money|juicero1|tech|the juicer Juicero, no better than your own hands, when it came out|699|Wikipedia: Juicero|https://en.wikipedia.org/w/index.php?oldid=1390496337|
 money|quibi|screen|what the 10-minute-show app Quibi raised before it died|1750000000|Wikipedia: Quibi|https://en.wikipedia.org/w/index.php?oldid=1390719455|net
 *money|glass|tech|Google Glass when it came out|1500|Wikipedia: Google Glass|https://en.wikipedia.org/w/index.php?oldid=1391268255|
@@ -606,7 +606,7 @@ size|bungeeh|play|the highest bungee jump, from a helicopter|9000 ft|Wikipedia: 
 *money|operg|play|what the inventor of Operation got for the game|500|Wikipedia: Operation (game)|https://en.wikipedia.org/w/index.php?oldid=1389761298|
 *count|trivs|play|Trivial Pursuit games sold|100000000|Wikipedia: Trivial Pursuit|https://en.wikipedia.org/w/index.php?oldid=1388872663|
 !count|chessbx|play|people watching YouTubers play chess and box in one match|315000|Wikipedia: Chess boxing|https://en.wikipedia.org/w/index.php?oldid=1391727999|net,sport
-*money|roulall|play|what a man who sold everything he owned bet on red|135300|Wikipedia: Roulette|https://en.wikipedia.org/w/index.php?oldid=1391132204|gambling
+*money|roulall|play|what a man bet on red in Las Vegas in 2004 after selling everything he owned|135300|Wikipedia: Roulette|https://en.wikipedia.org/w/index.php?oldid=1391132204|gambling
 !money|puttyd|play|what the Silly Putty guy borrowed to start selling it|147|Wikipedia: Silly Putty|https://en.wikipedia.org/w/index.php?oldid=1380235623|
 *count|puttys|play|eggs of Silly Putty sold|300000000|Wikipedia: Silly Putty|https://en.wikipedia.org/w/index.php?oldid=1380235623|
 *count|razors|play|Razor scooters sold in the first six months|5000000|Wikipedia: Razor (scooter)|https://en.wikipedia.org/w/index.php?oldid=1373382361|sport
