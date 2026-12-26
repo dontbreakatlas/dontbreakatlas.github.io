@@ -24703,6 +24703,650 @@
    "src": "Wikipedia: Billie Eilish",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388888693",
    "extra": true
+  },
+  {
+   "key": "shatstone",
+   "kind": "money",
+   "topic": "gross",
+   "easy": true,
+   "name": "what a casino paid for the Star Trek captain’s kidney stone",
+   "value": 25000,
+   "fact": "What a casino paid for the Star Trek captain’s kidney stone: $25,000",
+   "src": "Wikipedia: William Shatner",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388905822",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "carreycable",
+   "kind": "money",
+   "topic": "screen",
+   "easy": true,
+   "name": "what Jim Carrey got for The Cable Guy, a record for a comedian",
+   "value": 20000000,
+   "fact": "What Jim Carrey got for The Cable Guy, a record for a comedian: $20 million",
+   "src": "Wikipedia: Jim Carrey",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388122065",
+   "extra": true
+  },
+  {
+   "key": "metapass",
+   "kind": "money",
+   "topic": "crime",
+   "easy": true,
+   "name": "Meta’s fine for keeping your password where its staff could read it",
+   "value": 101000000,
+   "fact": "Meta’s fine for keeping your password where its staff could read it: $101 million",
+   "src": "Wikipedia: Instagram",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392548599",
+   "modes": [
+    "net"
+   ],
+   "extra": true
+  },
+  {
+   "key": "kidmanch",
+   "kind": "money",
+   "topic": "screen",
+   "easy": true,
+   "name": "what Nicole Kidman earned for one Chanel perfume ad",
+   "value": 12000000,
+   "fact": "What Nicole Kidman earned for one Chanel perfume ad: $12 million",
+   "src": "Wikipedia: Nicole Kidman",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388924815",
+   "extra": true
+  },
+  {
+   "key": "alifine",
+   "kind": "money",
+   "topic": "crime",
+   "easy": true,
+   "name": "Muhammad Ali’s fine for refusing to go to war",
+   "value": 10000,
+   "fact": "Muhammad Ali’s fine for refusing to go to war: $10,000",
+   "src": "Wikipedia: Muhammad Ali",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388639014",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "alijail",
+   "kind": "time",
+   "topic": "crime",
+   "easy": true,
+   "name": "Muhammad Ali’s prison sentence for refusing to go to war",
+   "value": 157788000,
+   "fact": "Muhammad Ali’s prison sentence for refusing to go to war: 5 years",
+   "src": "Wikipedia: Muhammad Ali",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388639014",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "hemswthor",
+   "kind": "money",
+   "topic": "screen",
+   "easy": true,
+   "name": "what Chris Hemsworth got upfront for the fourth Thor movie",
+   "value": 20000000,
+   "fact": "What Chris Hemsworth got upfront for the fourth Thor movie: $20 million",
+   "src": "Wikipedia: Thor: Love and Thunder",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389205194",
+   "extra": true
+  },
+  {
+   "key": "trumpacc",
+   "kind": "count",
+   "topic": "power",
+   "easy": true,
+   "name": "women who have accused Donald Trump of sexual misconduct",
+   "value": 28,
+   "fact": "Women who have accused Donald Trump of sexual misconduct: 28",
+   "src": "Wikipedia: Donald Trump",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393124749",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "xvideosm",
+   "kind": "count",
+   "topic": "sex",
+   "easy": true,
+   "name": "page views on the porn site XVideos in a month in 2012",
+   "value": 100000000000,
+   "fact": "Page views on the porn site XVideos in a month in 2012: 100 billion",
+   "src": "Wikipedia: XVideos",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389031159",
+   "extra": true
+  },
+  {
+   "key": "epvirgin",
+   "kind": "money",
+   "topic": "crime",
+   "easy": true,
+   "name": "what Epstein’s estate paid the islands where he kept his private island",
+   "value": 105000000,
+   "fact": "What Epstein’s estate paid the islands where he kept his private island: $105 million",
+   "src": "Wikipedia: Jeffrey Epstein",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393341435",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "swankunis",
+   "kind": "count",
+   "topic": "body",
+   "easy": true,
+   "name": "calories Mila Kunis ate per day to play a ballerina",
+   "value": 1200,
+   "fact": "Calories Mila Kunis ate per day to play a ballerina: 1,200",
+   "src": "Wikipedia: Mila Kunis",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388430834",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "kanyedent",
+   "kind": "money",
+   "topic": "crime",
+   "easy": true,
+   "name": "what a dentist charged Kanye West per month for drugs, a lawsuit says",
+   "value": 50000,
+   "fact": "What a dentist charged Kanye West per month for drugs, a lawsuit says: $50,000",
+   "src": "Wikipedia: Kanye West",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392997879",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "culkin2",
+   "kind": "money",
+   "topic": "screen",
+   "easy": true,
+   "name": "what the kid from Home Alone got for the second movie",
+   "value": 4500000,
+   "fact": "What the kid from Home Alone got for the second movie: $4.5 million",
+   "src": "Wikipedia: Macaulay Culkin",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388359565",
+   "extra": true
+  },
+  {
+   "key": "carey28",
+   "kind": "money",
+   "topic": "music",
+   "easy": true,
+   "name": "what a record label paid to get rid of Mariah Carey",
+   "value": 28000000,
+   "fact": "What a record label paid to get rid of Mariah Carey: $28 million",
+   "src": "Wikipedia: Mariah Carey",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388989728",
+   "extra": true
+  },
+  {
+   "key": "buffpay",
+   "kind": "money",
+   "topic": "money",
+   "easy": true,
+   "name": "billionaire Warren Buffett’s own yearly salary",
+   "value": 100000,
+   "fact": "Billionaire Warren Buffett’s own yearly salary: $100,000",
+   "src": "Wikipedia: Warren Buffett",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388784296",
+   "extra": true
+  },
+  {
+   "key": "daliask",
+   "kind": "money",
+   "topic": "art",
+   "easy": true,
+   "name": "what painter Salvador Dalí wanted per hour to act in a Dune movie",
+   "value": 100000,
+   "fact": "What painter Salvador Dalí wanted per hour to act in a Dune movie: $100,000",
+   "src": "Wikipedia: Dune (novel)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388199402",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "polarmin",
+   "kind": "money",
+   "topic": "screen",
+   "easy": true,
+   "name": "the cost of one minute of The Polar Express",
+   "value": 1000000,
+   "fact": "The cost of one minute of The Polar Express: $1 million",
+   "src": "Wikipedia: The Polar Express (film)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388943907",
+   "extra": true
+  },
+  {
+   "key": "huangjack",
+   "kind": "money",
+   "topic": "fashion",
+   "easy": true,
+   "name": "what Nvidia boss Jensen Huang’s leather jacket sold for",
+   "value": 960000,
+   "fact": "What Nvidia boss Jensen Huang’s leather jacket sold for: $960,000",
+   "src": "Wikipedia: Jensen Huang",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389002014",
+   "modes": [
+    "net"
+   ],
+   "extra": true
+  },
+  {
+   "key": "monroesue",
+   "kind": "money",
+   "topic": "screen",
+   "easy": true,
+   "name": "what Marilyn Monroe’s movie studio sued her for after firing her",
+   "value": 750000,
+   "fact": "What Marilyn Monroe’s movie studio sued her for after firing her: $750,000",
+   "src": "Wikipedia: Marilyn Monroe",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388340073",
+   "extra": true
+  },
+  {
+   "key": "jpscam",
+   "kind": "money",
+   "topic": "crypto",
+   "easy": true,
+   "name": "what Jake Paul was accused of scamming his fans out of with crypto",
+   "value": 2200000,
+   "fact": "What Jake Paul was accused of scamming his fans out of with crypto: $2.2 million",
+   "src": "Wikipedia: Jake Paul",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393279626",
+   "modes": [
+    "net"
+   ],
+   "extra": true
+  },
+  {
+   "key": "tatumdance",
+   "kind": "money",
+   "topic": "screen",
+   "easy": true,
+   "name": "what Channing Tatum got for dancing in a Ricky Martin video",
+   "value": 400,
+   "fact": "What Channing Tatum got for dancing in a Ricky Martin video: $400",
+   "src": "Wikipedia: Channing Tatum",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389053748",
+   "extra": true
+  },
+  {
+   "key": "tobeymom",
+   "kind": "money",
+   "topic": "life",
+   "easy": true,
+   "name": "what Tobey Maguire’s mom offered him to take a drama class",
+   "value": 100,
+   "fact": "What Tobey Maguire’s mom offered him to take a drama class: $100",
+   "src": "Wikipedia: Tobey Maguire",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383962928",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "hairnude",
+   "kind": "money",
+   "topic": "sex",
+   "easy": true,
+   "name": "the bonus for getting naked on stage in the musical Hair",
+   "value": 50,
+   "fact": "The bonus for getting naked on stage in the musical Hair: $50",
+   "src": "Wikipedia: Diane Keaton",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388495772",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "devil2",
+   "kind": "money",
+   "topic": "screen",
+   "easy": true,
+   "name": "what each star of The Devil Wears Prada 2 got upfront",
+   "value": 12500000,
+   "fact": "What each star of The Devil Wears Prada 2 got upfront: $12.5 million",
+   "src": "Wikipedia: Anne Hathaway",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389007739",
+   "extra": true
+  },
+  {
+   "key": "brandosup",
+   "kind": "money",
+   "topic": "screen",
+   "easy": true,
+   "name": "what Marlon Brando got for 10 minutes in Superman",
+   "value": 3700000,
+   "fact": "What Marlon Brando got for 10 minutes in Superman: $3.7 million",
+   "src": "Wikipedia: Raoni Metuktire",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1379259495",
+   "extra": true
+  },
+  {
+   "key": "prattep",
+   "kind": "money",
+   "topic": "screen",
+   "easy": true,
+   "name": "what Chris Pratt gets per episode of The Terminal List",
+   "value": 2000000,
+   "fact": "What Chris Pratt gets per episode of The Terminal List: $2 million",
+   "src": "Wikipedia: Chris Pratt",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388354013",
+   "extra": true
+  },
+  {
+   "key": "britxf",
+   "kind": "money",
+   "topic": "screen",
+   "easy": true,
+   "name": "what Britney Spears got to be a judge on The X Factor",
+   "value": 15000000,
+   "fact": "What Britney Spears got to be a judge on The X Factor: $15 million",
+   "src": "Wikipedia: Britney Spears",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393332170",
+   "extra": true
+  },
+  {
+   "key": "kirkpay",
+   "kind": "money",
+   "topic": "power",
+   "easy": true,
+   "name": "what Charlie Kirk’s organization paid him a year",
+   "value": 325000,
+   "fact": "What Charlie Kirk’s organization paid him a year: $325,000",
+   "src": "Wikipedia: Charlie Kirk",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389123993",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "tatelost",
+   "kind": "count",
+   "topic": "online",
+   "easy": true,
+   "name": "Instagram followers Andrew Tate lost overnight when he got banned",
+   "value": 4700000,
+   "fact": "Instagram followers Andrew Tate lost overnight when he got banned: 4.7 million",
+   "src": "Wikipedia: Andrew Tate",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393140977",
+   "extra": true
+  },
+  {
+   "key": "anthbook",
+   "kind": "money",
+   "topic": "tech",
+   "easy": true,
+   "name": "what an AI company paid authors for training on pirated books",
+   "value": 1500000000,
+   "fact": "What an AI company paid authors for training on pirated books: $1.5 billion",
+   "src": "Wikipedia: Anthropic",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389101430",
+   "extra": true
+  },
+  {
+   "key": "jordansec",
+   "kind": "money",
+   "topic": "love",
+   "easy": true,
+   "name": "what Michael Jordan is said to have paid a woman to keep quiet",
+   "value": 250000,
+   "fact": "What Michael Jordan is said to have paid a woman to keep quiet: $250,000",
+   "src": "Wikipedia: Michael Jordan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389011650",
+   "extra": true
+  },
+  {
+   "key": "jordjers",
+   "kind": "money",
+   "topic": "sport",
+   "easy": true,
+   "name": "what Michael Jordan’s sweaty jersey from the 1998 Finals sold for",
+   "value": 14000000,
+   "fact": "What Michael Jordan’s sweaty jersey from the 1998 Finals sold for: $14 million",
+   "src": "Wikipedia: Michael Jordan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389011650",
+   "extra": true
+  },
+  {
+   "key": "cagecastle",
+   "kind": "money",
+   "topic": "money",
+   "easy": true,
+   "name": "what Nicolas Cage got for his German castle when he went broke",
+   "value": 2500000,
+   "fact": "What Nicolas Cage got for his German castle when he went broke: $2.5 million",
+   "src": "Wikipedia: Nicolas Cage",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390386866",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "oldcigar",
+   "kind": "money",
+   "topic": "screen",
+   "easy": true,
+   "name": "cigars Gary Oldman smoked to play Churchill until he got sick",
+   "value": 20000,
+   "fact": "Cigars Gary Oldman smoked to play Churchill until he got sick: $20,000",
+   "src": "Wikipedia: Gary Oldman",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388469175",
+   "extra": true
+  },
+  {
+   "key": "oldmakeup",
+   "kind": "time",
+   "topic": "screen",
+   "easy": true,
+   "name": "Gary Oldman in the makeup chair to play Churchill",
+   "value": 720000,
+   "fact": "Gary Oldman in the makeup chair to play Churchill: 200 h",
+   "src": "Wikipedia: Gary Oldman",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388469175",
+   "extra": true
+  },
+  {
+   "key": "doomtrail",
+   "kind": "count",
+   "topic": "screen",
+   "easy": true,
+   "name": "views on the last Avengers: Doomsday trailer in one day",
+   "value": 563000000,
+   "fact": "Views on the last Avengers: Doomsday trailer in one day: 563 million",
+   "src": "Wikipedia: Avengers: Doomsday",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389114004",
+   "extra": true
+  },
+  {
+   "key": "mkxham",
+   "kind": "count",
+   "topic": "sex",
+   "easy": true,
+   "name": "views on Mia Khalifa’s videos on one porn site, years after she quit",
+   "value": 780000000,
+   "fact": "Views on Mia Khalifa’s videos on one porn site, years after she quit: 780 million",
+   "src": "Wikipedia: XHamster",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389060530",
+   "extra": true
+  },
+  {
+   "key": "pescino",
+   "kind": "count",
+   "topic": "screen",
+   "easy": true,
+   "name": "times Joe Pesci was asked to do The Irishman before he said yes",
+   "value": 50,
+   "fact": "Times Joe Pesci was asked to do The Irishman before he said yes: 50",
+   "src": "Wikipedia: Joe Pesci",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387480596",
+   "extra": true
+  },
+  {
+   "key": "hollandcal",
+   "kind": "count",
+   "topic": "body",
+   "easy": true,
+   "name": "calories Tom Holland ate per day to play a starving sailor",
+   "value": 500,
+   "fact": "Calories Tom Holland ate per day to play a starving sailor: 500",
+   "src": "Wikipedia: Tom Holland",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388963586",
+   "extra": true
+  },
+  {
+   "key": "catrept",
+   "kind": "count",
+   "topic": "animals",
+   "easy": true,
+   "name": "lizards and other reptiles stray cats kill in Australia in a year",
+   "value": 466000000,
+   "fact": "Lizards and other reptiles stray cats kill in Australia in a year: 466 million",
+   "src": "Wikipedia: Cat",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393094082",
+   "extra": true
+  },
+  {
+   "key": "nazidead",
+   "kind": "count",
+   "topic": "death",
+   "easy": true,
+   "name": "people the Nazis murdered, by one historian’s count",
+   "value": 20900000,
+   "fact": "People the Nazis murdered, by one historian’s count: 20.9 million",
+   "src": "Wikipedia: Adolf Hitler",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391686340",
+   "extra": true
+  },
+  {
+   "key": "devpika",
+   "kind": "count",
+   "topic": "online",
+   "easy": true,
+   "name": "people who begged for Danny DeVito to be the voice of Detective Pikachu",
+   "value": 40000,
+   "fact": "People who begged for Danny DeVito to be the voice of Detective Pikachu: 40,000",
+   "src": "Wikipedia: Danny DeVito",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388485203",
+   "modes": [
+    "show",
+    "play"
+   ],
+   "extra": true
+  },
+  {
+   "key": "beanfb",
+   "kind": "count",
+   "topic": "online",
+   "easy": true,
+   "name": "people following Mr. Bean on Facebook",
+   "value": 94000000,
+   "fact": "People following Mr. Bean on Facebook: 94 million",
+   "src": "Wikipedia: Rowan Atkinson",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388216904",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "issorb",
+   "kind": "time",
+   "topic": "space",
+   "easy": true,
+   "name": "the space station flying around the whole Earth once",
+   "value": 5580,
+   "fact": "The space station flying around the whole Earth once: 93 min",
+   "src": "Wikipedia: International Space Station",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393169729",
+   "extra": true
+  },
+  {
+   "key": "sfeggs",
+   "kind": "count",
+   "topic": "body",
+   "easy": true,
+   "name": "eggs an actress ate per day to play Chun-Li",
+   "value": 12,
+   "fact": "Eggs an actress ate per day to play Chun-Li: 12",
+   "src": "Wikipedia: Street Fighter (2026 film)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389242904",
+   "modes": [
+    "show",
+    "play"
+   ],
+   "extra": true
+  },
+  {
+   "key": "portball",
+   "kind": "time",
+   "topic": "body",
+   "easy": true,
+   "name": "Natalie Portman’s ballet training before Black Swan",
+   "value": 15778800,
+   "fact": "Natalie Portman’s ballet training before Black Swan: 6 months",
+   "src": "Wikipedia: Natalie Portman",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388431347",
+   "extra": true
+  },
+  {
+   "key": "cubaransom",
+   "kind": "money",
+   "topic": "power",
+   "easy": true,
+   "name": "what Cuba got in food and medicine for giving captured fighters back to the US",
+   "value": 53000000,
+   "fact": "What Cuba got in food and medicine for giving captured fighters back to the US: $53 million",
+   "src": "Wikipedia: John F. Kennedy",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388281234",
+   "extra": true
+  },
+  {
+   "key": "pornpir",
+   "kind": "money",
+   "topic": "sex",
+   "easy": true,
+   "name": "what the porn industry loses to piracy in a year",
+   "value": 2000000000,
+   "fact": "What the porn industry loses to piracy in a year: $2 billion",
+   "src": "Wikipedia: Pornography",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388601048",
+   "extra": true
+  },
+  {
+   "key": "indmed",
+   "kind": "count",
+   "topic": "money",
+   "easy": true,
+   "name": "people in India who get poor from hospital bills every year",
+   "value": 55000000,
+   "fact": "People in India who get poor from hospital bills every year: 55 million",
+   "src": "Wikipedia: India",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388721626",
+   "extra": true
   }
  ]
 }
