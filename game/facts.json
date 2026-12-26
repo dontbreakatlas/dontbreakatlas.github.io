@@ -24092,6 +24092,686 @@
    "src": "Wikipedia: Coffin",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392430255",
    "extra": true
+  },
+  {
+   "key": "caponebnt",
+   "kind": "money",
+   "topic": "crime",
+   "easy": true,
+   "name": "what a rival offered anybody who’d kill Al Capone",
+   "value": 25000,
+   "fact": "What a rival offered anybody who’d kill Al Capone: $25,000",
+   "src": "Wikipedia: Al Capone",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387687741",
+   "extra": true
+  },
+  {
+   "key": "shoplift",
+   "kind": "money",
+   "topic": "crime",
+   "easy": true,
+   "name": "what shoplifters stole from US stores per day in 2001",
+   "value": 25000000,
+   "fact": "What shoplifters stole from US stores per day in 2001: $25 million",
+   "src": "Wikipedia: Shoplifting",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384178002",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "psychmon",
+   "kind": "money",
+   "topic": "life",
+   "easy": true,
+   "name": "what rich clients paid one psychic per month to always pick up the phone",
+   "value": 9000,
+   "fact": "What rich clients paid one psychic per month to always pick up the phone: $9,000",
+   "src": "Wikipedia: Fortune-telling",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384335151",
+   "extra": true
+  },
+  {
+   "key": "keanuno",
+   "kind": "money",
+   "topic": "screen",
+   "easy": true,
+   "name": "what Keanu Reeves turned down to not make Speed 2",
+   "value": 12000000,
+   "fact": "What Keanu Reeves turned down to not make Speed 2: $12 million",
+   "src": "Wikipedia: Keanu Reeves",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388388716",
+   "extra": true
+  },
+  {
+   "key": "keanumat",
+   "kind": "money",
+   "topic": "screen",
+   "easy": true,
+   "name": "what Keanu Reeves earned from the Matrix movies",
+   "value": 250000000,
+   "fact": "What Keanu Reeves earned from the Matrix movies: $250 million",
+   "src": "Wikipedia: Keanu Reeves",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388388716",
+   "extra": true
+  },
+  {
+   "key": "googlefine",
+   "kind": "money",
+   "topic": "crime",
+   "easy": true,
+   "name": "the biggest fine Google got from the EU for being a bully",
+   "value": 4125000000,
+   "fact": "The biggest fine Google got from the EU for being a bully: $4.13 billion",
+   "src": "Wikipedia: Google",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389019067",
+   "extra": true
+  },
+  {
+   "key": "bigfootfk",
+   "kind": "money",
+   "topic": "crime",
+   "easy": true,
+   "name": "what a man made touring America with a fake dead Bigfoot",
+   "value": 60000,
+   "fact": "What a man made touring America with a fake dead Bigfoot: $60,000",
+   "src": "Wikipedia: Bigfoot",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392904691",
+   "extra": true
+  },
+  {
+   "key": "cokelast",
+   "kind": "time",
+   "topic": "body",
+   "easy": true,
+   "name": "a cocaine high, snorted",
+   "value": 3600,
+   "fact": "A cocaine high, snorted: 60 min",
+   "src": "Wikipedia: Cocaine",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392641309",
+   "modes": [
+    "adult",
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "deathrow39",
+   "kind": "time",
+   "topic": "crime",
+   "easy": true,
+   "name": "the longest any American waited on death row, until he just died",
+   "value": 1230746400,
+   "fact": "The longest any American waited on death row, until he just died: 39 years",
+   "src": "Wikipedia: Death row",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1382953754",
+   "extra": true
+  },
+  {
+   "key": "povday",
+   "kind": "count",
+   "topic": "death",
+   "easy": true,
+   "name": "people who die from being poor every day",
+   "value": 50000,
+   "fact": "People who die from being poor every day: 50,000",
+   "src": "Wikipedia: Poverty",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388781743",
+   "extra": true
+  },
+  {
+   "key": "roomrej",
+   "kind": "time",
+   "topic": "screen",
+   "easy": true,
+   "name": "Paramount rejecting The Room, the best worst movie ever",
+   "value": 86400,
+   "fact": "Paramount rejecting The Room, the best worst movie ever: 24 h",
+   "src": "Wikipedia: The Room",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388696176",
+   "extra": true
+  },
+  {
+   "key": "sbuxbonus",
+   "kind": "money",
+   "topic": "money",
+   "easy": true,
+   "name": "the starting bonus for the new Starbucks boss",
+   "value": 10000000,
+   "fact": "The starting bonus for the new Starbucks boss: $10 million",
+   "src": "Wikipedia: Starbucks",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393140102",
+   "extra": true
+  },
+  {
+   "key": "geincar",
+   "kind": "money",
+   "topic": "crime",
+   "easy": true,
+   "name": "what serial killer Ed Gein’s car sold for at an auction",
+   "value": 760,
+   "fact": "What serial killer Ed Gein’s car sold for at an auction: $760",
+   "src": "Wikipedia: Ed Gein",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384960962",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "letinj",
+   "kind": "time",
+   "topic": "death",
+   "easy": true,
+   "name": "dying by lethal injection",
+   "value": 420,
+   "fact": "Dying by lethal injection: 7 min",
+   "src": "Wikipedia: Lethal injection",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388584847",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "letroom",
+   "kind": "money",
+   "topic": "death",
+   "easy": true,
+   "name": "the cost of building a room for lethal injections in California",
+   "value": 850000,
+   "fact": "The cost of building a room for lethal injections in California: $850,000",
+   "src": "Wikipedia: Lethal injection",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388584847",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "danefood",
+   "kind": "weight",
+   "topic": "food",
+   "easy": true,
+   "name": "food thrown away in Denmark in a year",
+   "value": 700000000,
+   "fact": "Food thrown away in Denmark in a year: 700,000 tonnes",
+   "src": "Wikipedia: Food loss and waste",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388343998",
+   "extra": true
+  },
+  {
+   "key": "princeand",
+   "kind": "money",
+   "topic": "crime",
+   "easy": true,
+   "name": "what a woman says Epstein paid her to have sex with Prince Andrew",
+   "value": 15000,
+   "fact": "What a woman says Epstein paid her to have sex with Prince Andrew: $15,000",
+   "src": "Wikipedia: Andrew Mountbatten-Windsor",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387506752",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "clintspk",
+   "kind": "money",
+   "topic": "power",
+   "easy": true,
+   "name": "what Bill Clinton got for one speech after being president",
+   "value": 100000,
+   "fact": "What Bill Clinton got for one speech after being president: $100,000",
+   "src": "Wikipedia: Bill Clinton",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388333992",
+   "extra": true
+  },
+  {
+   "key": "castropay",
+   "kind": "money",
+   "topic": "power",
+   "easy": true,
+   "name": "what dictator Fidel Castro said he earned a month",
+   "value": 40,
+   "fact": "What dictator Fidel Castro said he earned a month: $40",
+   "src": "Wikipedia: Fidel Castro",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388929597",
+   "extra": true
+  },
+  {
+   "key": "terrorwar",
+   "kind": "money",
+   "topic": "power",
+   "easy": true,
+   "name": "what the wars after 9/11 cost",
+   "value": 8000000000000,
+   "fact": "What the wars after 9/11 cost: $8 trillion",
+   "src": "Wikipedia: September 11 attacks",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388853100",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "draftcan",
+   "kind": "count",
+   "topic": "power",
+   "easy": true,
+   "name": "Americans who ran to Canada to not fight in Vietnam",
+   "value": 125000,
+   "fact": "Americans who ran to Canada to not fight in Vietnam: 125,000",
+   "src": "Wikipedia: Vietnam War",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388680119",
+   "extra": true
+  },
+  {
+   "key": "covidbill",
+   "kind": "money",
+   "topic": "body",
+   "easy": true,
+   "name": "the hospital bill of an American man who didn’t want the Covid vaccine",
+   "value": 811929,
+   "fact": "The hospital bill of an American man who didn’t want the Covid vaccine: $811,929",
+   "src": "Wikipedia: Vaccine hesitancy",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388389491",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "pandafood",
+   "kind": "money",
+   "topic": "animals",
+   "easy": true,
+   "name": "feeding two pandas for a year at a zoo in Scotland",
+   "value": 107000,
+   "fact": "Feeding two pandas for a year at a zoo in Scotland: $107,000",
+   "src": "Wikipedia: Panda diplomacy",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387936414",
+   "extra": true
+  },
+  {
+   "key": "pandasent",
+   "kind": "money",
+   "topic": "animals",
+   "easy": true,
+   "name": "keeping two pandas for a year in Finland, until they were sent back",
+   "value": 1500000,
+   "fact": "Keeping two pandas for a year in Finland, until they were sent back: $1.5 million",
+   "src": "Wikipedia: Panda diplomacy",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387936414",
+   "extra": true
+  },
+  {
+   "key": "notdad",
+   "kind": "money",
+   "topic": "love",
+   "easy": true,
+   "name": "child support a British man paid before finding out the girl wasn’t his",
+   "value": 38000,
+   "fact": "Child support a British man paid before finding out the girl wasn’t his: $38,000",
+   "src": "Wikipedia: Paternity fraud",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387936867",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "uberhack",
+   "kind": "money",
+   "topic": "crime",
+   "easy": true,
+   "name": "what Uber paid hackers to keep quiet about your stolen data",
+   "value": 100000,
+   "fact": "What Uber paid hackers to keep quiet about your stolen data: $100,000",
+   "src": "Wikipedia: Uber",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387121228",
+   "modes": [
+    "net"
+   ],
+   "extra": true
+  },
+  {
+   "key": "bohvidt",
+   "kind": "time",
+   "topic": "music",
+   "easy": true,
+   "name": "filming the Bohemian Rhapsody music video",
+   "value": 10800,
+   "fact": "Filming the Bohemian Rhapsody music video: 3 h",
+   "src": "Wikipedia: Queen (band)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393269949",
+   "extra": true
+  },
+  {
+   "key": "elviskill",
+   "kind": "money",
+   "topic": "crime",
+   "easy": true,
+   "name": "what somebody wanted to not murder Elvis",
+   "value": 50000,
+   "fact": "What somebody wanted to not murder Elvis: $50,000",
+   "src": "Wikipedia: Elvis Presley",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392723416",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "arithera",
+   "kind": "money",
+   "topic": "music",
+   "easy": true,
+   "name": "therapy Ariana Grande gave away to her fans",
+   "value": 2000000,
+   "fact": "Therapy Ariana Grande gave away to her fans: $2 million",
+   "src": "Wikipedia: Ariana Grande",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389083706",
+   "extra": true
+  },
+  {
+   "key": "fiftytape",
+   "kind": "money",
+   "topic": "crime",
+   "easy": true,
+   "name": "what 50 Cent had to pay for posting somebody’s sex tape",
+   "value": 5000000,
+   "fact": "What 50 Cent had to pay for posting somebody’s sex tape: $5 million",
+   "src": "Wikipedia: 50 Cent",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388738586",
+   "modes": [
+    "show",
+    "net"
+   ],
+   "extra": true
+  },
+  {
+   "key": "deppwine",
+   "kind": "money",
+   "topic": "life",
+   "easy": true,
+   "name": "what Johnny Depp’s managers said he spent on wine a month",
+   "value": 30000,
+   "fact": "What Johnny Depp’s managers said he spent on wine a month: $30,000",
+   "src": "Wikipedia: Johnny Depp",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388500176",
+   "extra": true
+  },
+  {
+   "key": "deppdebt",
+   "kind": "money",
+   "topic": "money",
+   "easy": true,
+   "name": "the debt Johnny Depp said his managers left him in",
+   "value": 40000000,
+   "fact": "The debt Johnny Depp said his managers left him in: $40 million",
+   "src": "Wikipedia: Johnny Depp",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388500176",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "rockfirst",
+   "kind": "money",
+   "topic": "screen",
+   "easy": true,
+   "name": "what The Rock got paid for his first leading role",
+   "value": 5500000,
+   "fact": "What The Rock got paid for his first leading role: $5.5 million",
+   "src": "Wikipedia: Dwayne Johnson",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388964205",
+   "extra": true
+  },
+  {
+   "key": "shrekredo",
+   "kind": "money",
+   "topic": "screen",
+   "easy": true,
+   "name": "what it cost to redo Shrek with the Scottish accent",
+   "value": 4000000,
+   "fact": "What it cost to redo Shrek with the Scottish accent: $4 million",
+   "src": "Wikipedia: Shrek",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392685131",
+   "extra": true
+  },
+  {
+   "key": "gtahack",
+   "kind": "money",
+   "topic": "play",
+   "easy": true,
+   "name": "what a teenager’s GTA VI leak cost its maker",
+   "value": 5000000,
+   "fact": "What a teenager’s GTA VI leak cost its maker: $5 million",
+   "src": "Wikipedia: Grand Theft Auto VI",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389213446",
+   "extra": true
+  },
+  {
+   "key": "gta5day",
+   "kind": "money",
+   "topic": "play",
+   "easy": true,
+   "name": "what GTA V made in its first 24 hours",
+   "value": 815000000,
+   "fact": "What GTA V made in its first 24 hours: $815 million",
+   "src": "Wikipedia: Grand Theft Auto V",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389023658",
+   "extra": true
+  },
+  {
+   "key": "barbmint",
+   "kind": "money",
+   "topic": "money",
+   "easy": true,
+   "name": "what a first Barbie still in its box sold for",
+   "value": 3552,
+   "fact": "What a first Barbie still in its box sold for: $3,552",
+   "src": "Wikipedia: Barbie",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388462702",
+   "extra": true
+  },
+  {
+   "key": "apemint",
+   "kind": "money",
+   "topic": "crypto",
+   "easy": true,
+   "name": "the price of a Bored Ape when they came out",
+   "value": 190,
+   "fact": "The price of a Bored Ape when they came out: $190",
+   "src": "Wikipedia: Bored Ape",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393148327",
+   "extra": true
+  },
+  {
+   "key": "apepeak",
+   "kind": "money",
+   "topic": "crypto",
+   "easy": true,
+   "name": "the average price of a Bored Ape when everybody lost their mind",
+   "value": 344000,
+   "fact": "The average price of a Bored Ape when everybody lost their mind: $344,000",
+   "src": "Wikipedia: Bored Ape",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393148327",
+   "extra": true
+  },
+  {
+   "key": "anonmin",
+   "kind": "time",
+   "topic": "crime",
+   "easy": true,
+   "name": "a truck driver hacking with Anonymous before getting caught for it",
+   "value": 60,
+   "fact": "A truck driver hacking with Anonymous before getting caught for it: 1 min",
+   "src": "Wikipedia: Anonymous (hacker group)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388487716",
+   "extra": true
+  },
+  {
+   "key": "flapwarn",
+   "kind": "time",
+   "topic": "play",
+   "easy": true,
+   "name": "the warning before Flappy Bird’s maker deleted his own game",
+   "value": 79200,
+   "fact": "The warning before Flappy Bird’s maker deleted his own game: 22 h",
+   "src": "Wikipedia: Flappy Bird",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388597853",
+   "extra": true
+  },
+  {
+   "key": "phelpscal",
+   "kind": "count",
+   "topic": "sport",
+   "easy": true,
+   "name": "calories a day Michael Phelps ate, according to the myth",
+   "value": 12000,
+   "fact": "Calories a day Michael Phelps ate, according to the myth: 12,000",
+   "src": "Wikipedia: Michael Phelps",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388362055",
+   "extra": true
+  },
+  {
+   "key": "slapview",
+   "kind": "count",
+   "topic": "online",
+   "easy": true,
+   "name": "views on the uncensored Oscars slap in one day",
+   "value": 50000000,
+   "fact": "Views on the uncensored Oscars slap in one day: 50 million",
+   "src": "Wikipedia: Will Smith–Chris Rock slapping incident",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392510338",
+   "extra": true
+  },
+  {
+   "key": "tpus",
+   "kind": "count",
+   "topic": "home",
+   "easy": true,
+   "name": "rolls of toilet paper one American uses in a year",
+   "value": 141,
+   "fact": "Rolls of toilet paper one American uses in a year: 141",
+   "src": "Wikipedia: Toilet paper",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392193706",
+   "extra": true
+  },
+  {
+   "key": "sharkyr",
+   "kind": "count",
+   "topic": "death",
+   "easy": true,
+   "name": "people killed by sharks in a year",
+   "value": 4.3,
+   "fact": "People killed by sharks in a year: 4.3",
+   "src": "Wikipedia: Shark attack",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1381160609",
+   "extra": true
+  },
+  {
+   "key": "ceciltr",
+   "kind": "money",
+   "topic": "animals",
+   "easy": true,
+   "name": "what an American dentist paid to kill Cecil the lion",
+   "value": 50000,
+   "fact": "What an American dentist paid to kill Cecil the lion: $50,000",
+   "src": "Wikipedia: Trophy hunting",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392845327",
+   "extra": true
+  },
+  {
+   "key": "messijail",
+   "kind": "time",
+   "topic": "crime",
+   "easy": true,
+   "name": "the prison sentence Lionel Messi got and never had to serve",
+   "value": 55225800,
+   "fact": "The prison sentence Lionel Messi got and never had to serve: 21 months",
+   "src": "Wikipedia: Lionel Messi",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388745754",
+   "extra": true
+  },
+  {
+   "key": "maraban",
+   "kind": "time",
+   "topic": "sport",
+   "easy": true,
+   "name": "Diego Maradona’s ban for cocaine",
+   "value": 39447000,
+   "fact": "Diego Maradona’s ban for cocaine: 15 months",
+   "src": "Wikipedia: Diego Maradona",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388252469",
+   "extra": true
+  },
+  {
+   "key": "hiccup2",
+   "kind": "time",
+   "topic": "gross",
+   "easy": true,
+   "name": "the time between two hiccups for a man who had them for years",
+   "value": 2,
+   "fact": "The time between two hiccups for a man who had them for years: 2 s",
+   "src": "Wikipedia: Hiccup",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386622023",
+   "extra": true
+  },
+  {
+   "key": "nessiew",
+   "kind": "time",
+   "topic": "life",
+   "easy": true,
+   "name": "a man who sat by Loch Ness looking for the monster",
+   "value": 820497600,
+   "fact": "A man who sat by Loch Ness looking for the monster: 26 years",
+   "src": "Wikipedia: Loch Ness Monster",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391361945",
+   "extra": true
+  },
+  {
+   "key": "churchpay",
+   "kind": "money",
+   "topic": "faith",
+   "easy": true,
+   "name": "what the Catholic Church had paid sexual abuse victims by 2017",
+   "value": 276000000,
+   "fact": "What the Catholic Church had paid sexual abuse victims by 2017: $276 million",
+   "src": "Wikipedia: Catholic Church sexual abuse cases",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388767114",
+   "modes": [
+    "dark"
+   ],
+   "extra": true
+  },
+  {
+   "key": "cremus",
+   "kind": "count",
+   "topic": "death",
+   "easy": true,
+   "name": "people cremated in the US in a year",
+   "value": 1000000,
+   "fact": "People cremated in the US in a year: 1 million",
+   "src": "Wikipedia: Cremation",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392466244",
+   "extra": true
+  },
+  {
+   "key": "billiefol",
+   "kind": "count",
+   "topic": "online",
+   "easy": true,
+   "name": "followers Billie Eilish gained in one day",
+   "value": 8000000,
+   "fact": "Followers Billie Eilish gained in one day: 8 million",
+   "src": "Wikipedia: Billie Eilish",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388888693",
+   "extra": true
   }
  ]
 }
