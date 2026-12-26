@@ -27383,30 +27383,6 @@
    "extra": true
   },
   {
-   "key": "fartreal",
-   "kind": "count",
-   "topic": "body",
-   "easy": true,
-   "name": "farts a day, counted by smart underwear that can’t be lied to",
-   "value": 32,
-   "fact": "Farts a day, counted by smart underwear that can’t be lied to: 32",
-   "src": "BBC Science Focus",
-   "url": "https://www.sciencefocus.com/future-technology/fart-detecting-underwear",
-   "extra": true
-  },
-  {
-   "key": "fartmax",
-   "kind": "count",
-   "topic": "body",
-   "easy": true,
-   "name": "farts in one day by the worst person in a smart underwear study",
-   "value": 59,
-   "fact": "Farts in one day by the worst person in a smart underwear study: 59",
-   "src": "Smithsonian Magazine",
-   "url": "https://www.smithsonianmag.com/smart-news/how-many-times-a-day-do-you-fart-this-smart-underwear-can-keep-track-and-figuring-out-a-baseline-is-important-for-science-180988198/",
-   "extra": true
-  },
-  {
    "key": "fartman",
    "kind": "time",
    "topic": "love",
@@ -27507,9 +27483,9 @@
    "kind": "count",
    "topic": "gross",
    "easy": true,
-   "name": "people in US hospitals in 10 years with something stuck up their butt",
+   "name": "hospital visits in the US in 10 years for getting something stuck up your butt",
    "value": 38948,
-   "fact": "People in US hospitals in 10 years with something stuck up their butt: 38,948",
+   "fact": "Hospital visits in the US in 10 years for getting something stuck up your butt: 38,948",
    "src": "PubMed",
    "url": "https://www.pubmed.gov/37060632/",
    "extra": true
@@ -27620,18 +27596,6 @@
    "fact": "What a kid costs its American parents before turning 18: $303,418",
    "src": "LendingTree",
    "url": "https://www.lendingtree.com/debt-consolidation/raising-a-child-study/?stream=top",
-   "extra": true
-  },
-  {
-   "key": "gptattach",
-   "kind": "count",
-   "topic": "tech",
-   "easy": true,
-   "name": "people getting way too attached to ChatGPT in one week",
-   "value": 1200000,
-   "fact": "People getting way too attached to ChatGPT in one week: 1.2 million",
-   "src": "Platformer",
-   "url": "https://www.platformer.news/openai-mental-health-research-chatgpt-suicide-delusions/",
    "extra": true
   },
   {

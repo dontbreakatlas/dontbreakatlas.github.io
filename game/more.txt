@@ -1851,8 +1851,6 @@ money|diam39|money|diamonds sold in the US in 1939, before the famous ads|230000
 *money|doraltrp|money|what Donald Trump put into his Miami golf resort|379000000|Wikipedia: Trump National Doral Miami|https://en.wikipedia.org/w/index.php?oldid=1383574871|
 *money|doralw|money|what Donald Trump’s Miami golf resort was really worth after he fixed it up|297000000|Wikipedia: Trump National Doral Miami|https://en.wikipedia.org/w/index.php?oldid=1383574871|
 *time|ugandah|home|housework a woman in Uganda does per day|9 h|Wikipedia: Uganda|https://en.wikipedia.org/w/index.php?oldid=1388996822|
-*count|fartreal|body|farts a day, counted by smart underwear that can’t be lied to|32|BBC Science Focus|https://www.sciencefocus.com/future-technology/fart-detecting-underwear|
-*count|fartmax|body|farts in one day by the worst person in a smart underwear study|59|Smithsonian Magazine|https://www.smithsonianmag.com/smart-news/how-many-times-a-day-do-you-fart-this-smart-underwear-can-keep-track-and-figuring-out-a-baseline-is-important-for-science-180988198/|
 *time|fartman|love|a man waiting before he farts in front of his new partner|6.5 months|iHeart, Seniorliving.com survey|https://www.iheart.com/content/2018-09-27-is-your-partner-turned-on-by-your-farts|
 *time|fartwoman|love|a woman waiting before she farts in front of her new partner|1.3 years|iHeart, Seniorliving.com survey|https://www.iheart.com/content/2018-09-27-is-your-partner-turned-on-by-your-farts|
 *time|ilythink|love|a man dating someone before he first thinks about saying “I love you”|70 days|Abertay University|https://www.abertay.ac.uk/news/2022/international-research-reveals-men-say-i-love-you-first/|
@@ -1861,7 +1859,7 @@ money|diam39|money|diamonds sold in the US in 1939, before the famous ads|230000
 *time|exbond|love|getting halfway over your ex, says a 2025 study|4.18 years|Vice|https://www.vice.com/en/article/heres-how-long-it-takes-to-truly-get-over-your-ex/|
 *count|bodyman|sex|people the average British man says he has slept with|14|University of Glasgow|https://www.gla.ac.uk/schools/healthwellbeing/research/mrccsosocialandpublichealthsciencesunit/news/archive/2018/headline_598913_en.html|
 *count|bodywoman|sex|people the average British woman says she has slept with|7|University of Glasgow|https://www.gla.ac.uk/schools/healthwellbeing/research/mrccsosocialandpublichealthsciencesunit/news/archive/2018/headline_598913_en.html|
-*count|buttstuck|gross|people in US hospitals in 10 years with something stuck up their butt|38948|PubMed|https://www.pubmed.gov/37060632/|
+*count|buttstuck|gross|hospital visits in the US in 10 years for getting something stuck up your butt|38948|PubMed|https://www.pubmed.gov/37060632/|
 *count|phoneloo|bathroom|phones British people drop in the toilet per day|5500|Direct Line|https://www.directlinegroup.co.uk/en/news/brand-news/2025/toilet-troubles---p745-million-flushed-away-.html|
 *count|eatwhere|love|times a couple argues about where to eat per year|156|Best Life|https://bestlifeonline.com/couples-fight-food|
 *count|moneyfight|love|times a couple argues about money per year|58|iHeart|https://993thefox.iheart.com/content/2025-02-12-the-average-couple-argues-about-money-58-times-a-year|
@@ -1871,7 +1869,6 @@ money|diam39|money|diamonds sold in the US in 1939, before the famous ads|230000
 *money|bachel|love|what going to a friend’s bachelorette party costs you|1300|The Knot|https://www.theknot.com/content/bachelorette-party-weekend-cost|
 *money|wedgo|love|what it costs you just to be a guest at somebody’s wedding|610|The Knot|https://www.theknot.com/content/wedding-guest-cost|
 *money|kid18|life|what a kid costs its American parents before turning 18|303418|LendingTree|https://www.lendingtree.com/debt-consolidation/raising-a-child-study/?stream=top|
-*count|gptattach|tech|people getting way too attached to ChatGPT in one week|1200000|Platformer|https://www.platformer.news/openai-mental-health-research-chatgpt-suicide-delusions/|
 *count|exec2025|death|people executed in 2025, without counting China|2707|Amnesty International|https://www.amnesty.org/en/latest/news/2026/05/death-penalty-in-2025-facts-and-figures/|dark
 *count|execiran|death|people Iran executed in 2025|2159|Amnesty International|https://www.amnesty.org/en/latest/news/2026/05/death-penalty-in-2025-facts-and-figures/|dark
 *count|bblyear|body|people who got a bigger butt from surgery in 2022|820762|ISAPS|https://www.isaps.org/media/qqkp40py/global-survey-2022-press-release.pdf|
