@@ -1973,7 +1973,7 @@ count|idfdead|war|Israeli soldiers killed in three years of war since October 7|
 *count|euroboy|power|countries that skipped Eurovision 2026 because Israel was in it|5|Axios|https://www.axios.com/2025/12/11/eurovison-2026-israel-boycott-iceland-fifth-country|
 money|aipacbow|power|what a pro-Israel group spent on getting one US politician voted out|14600000|JNS|https://www.jns.org/campaign-spending-at-pro-israel-political-action-committees-up-in-2024/|
 *count|palsigns|rights|arrests in one day in London over a banned pro-Palestine group|522|Al Jazeera|https://www.aljazeera.com/news/2025/8/10/uk-police-arrested-522-people-at-palestine-action-protests-in-london|
-*count|kirkmem|death|people who filled a stadium for Charlie Kirk’s memorial|70000|Fox News|https://www.foxnews.com/politics/charlie-kirk-honored-90k-one-largest-memorials-private-citizen|
+*count|kirkmem|death|people who came to Charlie Kirk’s memorial|90000|Fox News|https://www.foxnews.com/politics/charlie-kirk-honored-90k-one-largest-memorials-private-citizen|
 *count|kirkpun|rights|Americans fired or punished for what they said about Charlie Kirk’s death|600|Reuters on AOL|https://www.aol.com/articles/charlie-kirk-purge-600-americans-201142349.html|
 *time|kimmeloff|rights|Jimmy Kimmel kicked off TV for what he said about Charlie Kirk’s killing|6 days|TMZ|https://www.tmz.com/2025/09/23/jimmy-kimmel-returns-to-live-after-suspension/|
 *count|kimmelback|power|people watching Jimmy Kimmel’s first show after getting kicked off TV|6300000|AOL|https://www.aol.com/articles/night-monologue-shocking-suspension-reinstatement-103046283.html|
@@ -2010,7 +2010,7 @@ money|palarmy|war|the most the US Army can hand Palantir in one 10-year deal|100
 *money|palkarp|wealth|how much richer the boss of spy company Palantir got in 2024|6800000000|Fortune|https://fortune.com/2025/05/05/palantir-ceo-pay-alex-karp/|
 *count|lavender|war|men in Gaza an Israeli AI marked as targets, says +972 Magazine|37000|Al Jazeera|https://www.aljazeera.com/news/2024/4/4/ai-assisted-genocide-israel-reportedly-used-database-for-gaza-kill-lists|
 *time|lavsec|war|a soldier checking one AI-picked target in Gaza, says +972 Magazine|20 s|The Week|https://theweek.com/politics/the-age-of-ai-warfare|
-*count|clearv|rights|photos one AI company took off the internet so police can find your face|30000000000|PetaPixel|https://petapixel.com/2023/03/29/clearview-ai-has-scraped-more-than-30-billion-photos-from-social-media|
+*count|clearv|rights|photos an AI company had taken off the internet for police by late 2023|40000000000|Biometric Update|https://www.biometricupdate.com/202311/clearview-ai-tops-40-billion-reference-images-in-facial-recognition-database
 *count|flockcam|rights|license plates AI cameras scan in the US per month|20000000000|Jalopnik|https://www.jalopnik.com/2255575/unimaginably-huge-number-20-billion-pictures-flock-cameras-month/|
 *count|settlers|war|Israelis living in West Bank settlements in 2026|541085|Jewish Virtual Library|https://jewishvirtuallibrary.org/politics-wing/peace-process/other-58/facts-about-jewish-settlements-in-the-west-bank|
 *count|gazabuild|war|buildings in Gaza destroyed in two years of war|123464|United Nations|https://www.un.org/unispal/document/unosat-gaza-strip-damage-assessment-31oct25/|
@@ -2022,3 +2022,22 @@ money|palarmy|war|the most the US Army can hand Palantir in one 10-year deal|100
 *count|fakecases|crime|US court cases with AI-made garbage in the papers by June 2026|1058|University of North Carolina|https://library.law.unc.edu/2026/06/handling-hallucinations-a-reflection/|
 *count|wrongface|rights|known cases of US police arresting the wrong person because of AI|16|Fox News|https://www.foxnews.com/us/grandmother-sues-alleged-ai-facial-recognition-error-led-months-jail-experts-sound-alarm|
 *count|eyescan|tech|people who let the ChatGPT boss’s other company scan their eyes|17500000|Gizmodo|https://gizmodo.com/sam-altmans-creepy-orb-startup-has-only-scanned-2-percent-of-its-ideal-number-of-eyeballs-2000684282|
+*count|boatkill|war|people the US killed by bombing “drug boats” by Christmas 2026|259|Stars and Stripes|https://www.stripes.com/theaters/americas/2026-12-23/us-strike-drug-boat-kills-2-23842517.html|
+*money|ballroom|power|the price Trump gives for his new White House ballroom|400000000|ABC7|https://abc7.com/post/trump-defends-400m-price-tag-white-house-ballroom-construction-project/19051646/|
+*money|trumpcry|wealth|what Trump made from his family’s crypto in 2025|1400000000|Khaleej Times|https://www.khaleejtimes.com/americas/donald-trump-earn-14-billion-cryptocurrency-investment-2025|
+*count|icedead|death|people who died locked up by ICE in its deadliest year ever|37|Bloomberg Government|https://news.bgov.com/immigration/immigrant-deaths-in-ice-custody-nearly-double-as-oversight-wanes|
+*count|uycotton|rights|Uyghurs China sent to pick cotton by force, says a US think tank|570000|Hong Kong Free Press|https://hongkongfp.com/2020/12/15/over-570000-uighurs-forced-to-pick-cotton-in-chinas-xinjiang-report/|
+count|fasher|war|people killed in three days in a Sudan city the news barely showed you|6000|Anadolu|https://aa.com.tr/en/world/factbox-3-years-of-war-the-human-cost-in-sudan/3906054|
+*count|swebomb|crime|bombings in Sweden in 2024|317|The European Conservative|https://europeanconservative.com/articles/news/swedens-gang-crisis-bombings-teen-hitmen-and-a-nation-on-edge/|
+*money|yeswas|brands|the swastika T-shirt Kanye West sold after his Super Bowl ad|20|AOL|https://www.aol.com/kanye-west-selling-20-t-181820338.html|
+*count|frpriest|crime|victims of French Catholic priests since 1950, says the Church’s own inquiry|216000|CBS News|https://www.cbsnews.com/news/france-catholic-church-sexual-abuse-minors-inquiry-finds-216000-victims/|
+*money|rusbonus|war|what Russia pays you for signing up to fight in Ukraine|14300|AOL|https://www.aol.com/articles/russia-offers-cash-bonuses-frees-051857798.html|
+*money|aipitt|love|what a woman sent a fake AI Brad Pitt who said he had cancer|850000|Yahoo News|https://www.yahoo.com/news/woman-says-she-lost-850-160536768.html|
+*count|gazafood|war|people killed in Gaza trying to get food in two months, says the UN|1054|NPR|https://www.npr.org/2025/07/23/nx-s1-5477365/israel-gaza-aid-casualties|
+*count|eurodrop|music|viewers Eurovision lost the year five countries quit over Israel|35000000|Türkiye Today|https://www.turkiyetoday.com/culture/eurovision-2026-tv-audience-falls-by-35m-amid-boycott-over-israel-3221390|
+*count|nsowa|rights|people an Israeli spy company hacked through WhatsApp|1400|Amnesty International|https://www.amnesty.org/en/latest/news/2025/05/ruling-against-nso-group-in-whatsapp-case-a-momentous-win/|
+count|idfdodge|war|people caught dodging the Israeli army in 2025|41127|Ynet|https://www.ynetnews.com/article/rjf1neqkxe|
+*money|columb|power|what Columbia University paid Trump’s government after its Gaza protests|221000000|Yahoo News|https://www.yahoo.com/news/articles/columbia-agrees-221-million-settlement-004849615.html|
+*money|aisinger|music|the record deal for a singer who is AI|3000000|iHeart|https://www.iheart.com/content/2025-09-24-an-ai-artist-just-signs-a-3-million-deal|
+*count|grokhome|tech|homes you could power with Elon Musk’s AI computer in Memphis|100000|Yahoo News|https://www.yahoo.com/news/unpacking-elon-musks-xai-supercomputer-100204089.html|
+*money|antichr|faith|a ticket to the Palantir billionaire’s talks about the Antichrist|100|Luma|https://luma.com/do6chah5|
