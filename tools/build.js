@@ -31,10 +31,10 @@ html = once(html, '<link rel="stylesheet" href="style.css">', `<link rel="styles
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 ${SITE === '/' ? '' : `<meta property="og:url" content="${SITE}">\n<link rel="canonical" href="${SITE}">\n`}<meta name="twitter:card" content="summary_large_image">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; media-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">`);
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob: https://dontbreakatlas.goatcounter.com; media-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">`);
 html = once(html, '    <button type="button" id="restart">Change mode</button>\n', '    <button type="button" id="restart">Change mode</button>\n    <button type="button" id="getapp" hidden>Get the app</button>\n    <p class="small" id="apphow" hidden></p>\n');
 html = once(html, '  </div>\n</div>\n<p id="say"', '    <p class="small" id="legal"><a href="about.html">Credits and privacy</a></p>\n  </div>\n</div>\n<p id="say"');
-html = once(html, '<script src="game.js"></script>\n', '<script src="game.js"></script>\n<script src="app.js"></script>\n');
+html = once(html, '<script src="game.js"></script>\n', '<script src="game.js"></script>\n<script src="count.js"></script>\n<script src="app.js"></script>\n');
 fs.writeFileSync(path.join(out, 'index.html'), html);
 
 // The app works without internet: everything is kept on the phone, and swapped as a whole when anything here has changed.

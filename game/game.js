@@ -236,6 +236,7 @@ async function lock() {
   phase = 'rolling'; rush = false; clearTimeout(numT); numT = 0; setNumbers(guess); $('slider').disabled = $('lock').disabled = $('side').disabled = true; $('note').textContent = '';
   if (!tiltNow()) save.dir = dir; // it leans the way of your first miss, and never back
   save.got.push(got); if (save.play && save.play.day) save.daily = { day: save.play.day, ids: save.ids, got: save.got, dir: save.dir }; store(); // saved straight away, so a reload carries on from here
+  if (save.got.length === 1) dispatchEvent(new CustomEvent('atlas', { detail: 'game-started' })); if (done()) dispatchEvent(new CustomEvent('atlas', { detail: 'game-finished' }));
   showValues(); FX.play.lock(); await wait(350); if (me !== turn) return;
   const landed = () => {
     if (!save.answers) return; body.classList.add('reveal'); ghost = knob.x; real = true; knob.to = xAt(log); setNumbers(r); showValues(true);
