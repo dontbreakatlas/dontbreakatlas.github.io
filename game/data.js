@@ -2317,5 +2317,22 @@ window.RATIO_DATA = (function (topics, modes, kinds, rows) {
 ["columb",1,20,1,"what Columbia University paid Trump’s government after its Gaza protests",221000000,"$221 million","Yahoo News","https://www.yahoo.com/news/articles/columbia-agrees-221-million-settlement-004849615.html"],
 ["aisinger",1,21,1,"the record deal for a singer who is AI",3000000,"$3 million","iHeart","https://www.iheart.com/content/2025-09-24-an-ai-artist-just-signs-a-3-million-deal"],
 ["grokhome",0,11,1,"homes you could power with Elon Musk’s AI computer in Memphis",100000,"100,000","Yahoo News","https://www.yahoo.com/news/unpacking-elon-musks-xai-supercomputer-100204089.html"],
-["antichr",1,3,1,"a ticket to the Palantir billionaire’s talks about the Antichrist",100,"$100","Luma","https://luma.com/do6chah5"]
+["antichr",1,3,1,"a ticket to the Palantir billionaire’s talks about the Antichrist",100,"$100","Luma","https://luma.com/do6chah5"],
+["futjobs",0,11,0,"jobs that will be gone by 2030, says the World Economic Forum",92000000,"92 million","World Economic Forum","https://www.weforum.org/publications/the-future-of-jobs-report-2025/in-full/2-jobs-outlook/"],
+["futkorea",0,23,1,"people left in South Korea in 2100, says the UN",22000000,"22 million","Our World in Data","https://ourworldindata.org/south-koreas-population-is-set-to-shrink-what-would-it-take-to-stop-the-decline"],
+["futclimate",0,12,1,"people driven from home by the climate by 2050 at worst, says the World Bank",216000000,"216 million","World Bank","https://www.worldbank.org/en/news/press-release/2021/09/13/climate-change-could-force-216-million-people-to-migrate-within-their-own-countries-by-2050"],
+["futheat",0,12,1,"people living in extreme heat by 2050, says Oxford University",3790000000,"3.79 billion","University of Oxford","https://www.ox.ac.uk/news/2026-01-26-global-population-living-extreme-heat-double-2050"],
+["futhome",2,32,1,"the age Americans are when they finally buy their first home",1262304000,"40 years","Axios","https://www.axios.com/2025/11/04/homebuyer-age-first-time"],
+["futhome81",2,32,1,"the age Americans bought their first home in 1981",915170400,"29 years","Yahoo Finance","https://finance.yahoo.com/news/average-first-time-buyer-40-215000638.html"],
+["futscreen",2,15,1,"how much of their life Gen Z will spend looking at a phone",754226640,"23.9 years","WhistleOut","https://www.whistleout.com/CellPhones/Guides/screen-time-survey"],
+["futsuperbug",0,6,0,"people killed by 2050 by germs no medicine works on anymore, says a forecast",39000000,"39 million","Wellcome","https://wellcome.org/insights/articles/new-forecasts-reveal-39-million-deaths-will-be-directly-attributable-bacterial"],
+["futbrain",4,13,1,"the plastic sitting in your brain right now, says a 2025 study",0.007,"7 g","Smithsonian","https://www.smithsonianmag.com/smart-news/the-human-brain-may-contain-as-much-as-a-spoons-worth-of-microplastics-new-research-suggests-180985995/"],
+["futeyes",0,13,1,"people who will need glasses to see far by 2050, says a study",4760000000,"4.76 billion","UNSW Sydney","https://newsroom.unsw.edu.au/news/science-tech/nearly-5-billion-people-be-short-sighted-2050"],
+["futlonely",0,6,1,"people killed by loneliness a year, says the World Health Organization",871000,"871,000","WHO","https://who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death"],
+["futrobots",0,11,1,"robots that look like people by 2050, says a bank",1000000000,"1 billion","Morgan Stanley","https://www.morganstanley.com/insights/articles/humanoid-robot-market-5-trillion-by-2050"],
+["futdebt",1,8,1,"what every American owes if they split the country’s debt, babies too",117279,"$117,279","US Congress","https://www.jec.senate.gov/public/vendor/_accounts/JEC-R/debt/Monthly%20Debt%20Update.html"],
+["futretire",2,20,1,"the age you get to retire in Denmark from 2040",2209032000,"70 years","Yahoo News","https://www.yahoo.com/news/denmark-raises-retirement-age-70-154224979.html"],
+["futdement",0,6,1,"people who will have dementia by 2050, says a forecast",153000000,"153 million","Institute for Health Metrics","https://healthdata.org/news-events/newsroom/news-releases/lancet-public-health-global-dementia-cases-set-triple-2050"],
+["futtuvalu",0,12,0,"people a year Australia takes in from an island country that’s sinking",280,"280","Smithsonian","https://www.smithsonianmag.com/smart-news/more-than-one-third-of-tuvalus-population-has-applied-for-a-climate-visa-to-relocate-to-australia-180986902/"],
+["qatardie",0,25,1,"foreign workers who died in Qatar in the 10 years after it got the World Cup",6500,"6,500","UPI","https://www.upi.com/Top_News/World-News/2022/11/29/qatar-world-cup-migrant-worker-death-toll/2201669755799/"]
 ]);

@@ -2010,7 +2010,7 @@ money|palarmy|war|the most the US Army can hand Palantir in one 10-year deal|100
 *money|palkarp|wealth|how much richer the boss of spy company Palantir got in 2024|6800000000|Fortune|https://fortune.com/2025/05/05/palantir-ceo-pay-alex-karp/|
 *count|lavender|war|men in Gaza an Israeli AI marked as targets, says +972 Magazine|37000|Al Jazeera|https://www.aljazeera.com/news/2024/4/4/ai-assisted-genocide-israel-reportedly-used-database-for-gaza-kill-lists|
 *time|lavsec|war|a soldier checking one AI-picked target in Gaza, says +972 Magazine|20 s|The Week|https://theweek.com/politics/the-age-of-ai-warfare|
-*count|clearv|rights|photos an AI company had taken off the internet for police by late 2023|40000000000|Biometric Update|https://www.biometricupdate.com/202311/clearview-ai-tops-40-billion-reference-images-in-facial-recognition-database
+*count|clearv|rights|photos an AI company had taken off the internet for police by late 2023|40000000000|Biometric Update|https://www.biometricupdate.com/202311/clearview-ai-tops-40-billion-reference-images-in-facial-recognition-database|
 *count|flockcam|rights|license plates AI cameras scan in the US per month|20000000000|Jalopnik|https://www.jalopnik.com/2255575/unimaginably-huge-number-20-billion-pictures-flock-cameras-month/|
 *count|settlers|war|Israelis living in West Bank settlements in 2026|541085|Jewish Virtual Library|https://jewishvirtuallibrary.org/politics-wing/peace-process/other-58/facts-about-jewish-settlements-in-the-west-bank|
 *count|gazabuild|war|buildings in Gaza destroyed in two years of war|123464|United Nations|https://www.un.org/unispal/document/unosat-gaza-strip-damage-assessment-31oct25/|
@@ -2041,3 +2041,20 @@ count|idfdodge|war|people caught dodging the Israeli army in 2025|41127|Ynet|htt
 *money|aisinger|music|the record deal for a singer who is AI|3000000|iHeart|https://www.iheart.com/content/2025-09-24-an-ai-artist-just-signs-a-3-million-deal|
 *count|grokhome|tech|homes you could power with Elon Musk’s AI computer in Memphis|100000|Yahoo News|https://www.yahoo.com/news/unpacking-elon-musks-xai-supercomputer-100204089.html|
 *money|antichr|faith|a ticket to the Palantir billionaire’s talks about the Antichrist|100|Luma|https://luma.com/do6chah5|
+count|futjobs|tech|jobs that will be gone by 2030, says the World Economic Forum|92000000|World Economic Forum|https://www.weforum.org/publications/the-future-of-jobs-report-2025/in-full/2-jobs-outlook/|
+*count|futkorea|love|people left in South Korea in 2100, says the UN|22000000|Our World in Data|https://ourworldindata.org/south-koreas-population-is-set-to-shrink-what-would-it-take-to-stop-the-decline|
+*count|futclimate|nature|people driven from home by the climate by 2050 at worst, says the World Bank|216000000|World Bank|https://www.worldbank.org/en/news/press-release/2021/09/13/climate-change-could-force-216-million-people-to-migrate-within-their-own-countries-by-2050|
+*count|futheat|nature|people living in extreme heat by 2050, says Oxford University|3790000000|University of Oxford|https://www.ox.ac.uk/news/2026-01-26-global-population-living-extreme-heat-double-2050|
+*time|futhome|home|the age Americans are when they finally buy their first home|40 years|Axios|https://www.axios.com/2025/11/04/homebuyer-age-first-time|
+*time|futhome81|home|the age Americans bought their first home in 1981|29 years|Yahoo Finance|https://finance.yahoo.com/news/average-first-time-buyer-40-215000638.html|
+*time|futscreen|online|how much of their life Gen Z will spend looking at a phone|23.9 years|WhistleOut|https://www.whistleout.com/CellPhones/Guides/screen-time-survey|
+count|futsuperbug|health|people killed by 2050 by germs no medicine works on anymore, says a forecast|39000000|Wellcome|https://wellcome.org/insights/articles/new-forecasts-reveal-39-million-deaths-will-be-directly-attributable-bacterial|
+*weight|futbrain|body|the plastic sitting in your brain right now, says a 2025 study|7 g|Smithsonian|https://www.smithsonianmag.com/smart-news/the-human-brain-may-contain-as-much-as-a-spoons-worth-of-microplastics-new-research-suggests-180985995/|
+*count|futeyes|body|people who will need glasses to see far by 2050, says a study|4760000000|UNSW Sydney|https://newsroom.unsw.edu.au/news/science-tech/nearly-5-billion-people-be-short-sighted-2050|
+*count|futlonely|health|people killed by loneliness a year, says the World Health Organization|871000|WHO|https://who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death|
+*count|futrobots|tech|robots that look like people by 2050, says a bank|1000000000|Morgan Stanley|https://www.morganstanley.com/insights/articles/humanoid-robot-market-5-trillion-by-2050|
+*money|futdebt|wealth|what every American owes if they split the country’s debt, babies too|117279|US Congress|https://www.jec.senate.gov/public/vendor/_accounts/JEC-R/debt/Monthly%20Debt%20Update.html|
+*time|futretire|power|the age you get to retire in Denmark from 2040|70 years|Yahoo News|https://www.yahoo.com/news/denmark-raises-retirement-age-70-154224979.html|
+*count|futdement|health|people who will have dementia by 2050, says a forecast|153000000|Institute for Health Metrics|https://healthdata.org/news-events/newsroom/news-releases/lancet-public-health-global-dementia-cases-set-triple-2050|
+count|futtuvalu|nature|people a year Australia takes in from an island country that’s sinking|280|Smithsonian|https://www.smithsonianmag.com/smart-news/more-than-one-third-of-tuvalus-population-has-applied-for-a-climate-visa-to-relocate-to-australia-180986902/|
+*count|qatardie|death|foreign workers who died in Qatar in the 10 years after it got the World Cup|6500|UPI|https://www.upi.com/Top_News/World-News/2022/11/29/qatar-world-cup-migrant-worker-death-toll/2201669755799/|
