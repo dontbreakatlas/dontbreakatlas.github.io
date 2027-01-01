@@ -29848,6 +29848,219 @@
    "src": "UPI",
    "url": "https://www.upi.com/Top_News/World-News/2022/11/29/qatar-world-cup-migrant-worker-death-toll/2201669755799/",
    "extra": true
+  },
+  {
+   "key": "doomrun",
+   "kind": "time",
+   "topic": "screen",
+   "easy": true,
+   "name": "watching the movie Avengers: Doomsday",
+   "value": 9000,
+   "fact": "Watching the movie Avengers: Doomsday: 150 min",
+   "src": "Wikipedia: Avengers: Doomsday",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1394417312",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "doomrdj",
+   "kind": "money",
+   "topic": "screen",
+   "easy": true,
+   "name": "what Robert Downey Jr. got to play the villain in Avengers: Doomsday",
+   "value": 50000000,
+   "fact": "What Robert Downey Jr. got to play the villain in Avengers: Doomsday: $50 million",
+   "src": "Wikipedia: Production of Avengers: Doomsday and Avengers: Secret Wars",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1394216223",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "doomcrit",
+   "kind": "count",
+   "topic": "screen",
+   "easy": true,
+   "name": "points out of 100 that critics gave Avengers: Doomsday",
+   "value": 38,
+   "fact": "Points out of 100 that critics gave Avengers: Doomsday: 38",
+   "src": "Wikipedia: Avengers: Doomsday",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1394417312",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "hpkids",
+   "kind": "count",
+   "topic": "screen",
+   "easy": true,
+   "name": "kids who tried out for Harry, Ron and Hermione in the new Harry Potter series",
+   "value": 40000,
+   "fact": "Kids who tried out for Harry, Ron and Hermione in the new Harry Potter series: 40,000",
+   "src": "Wikipedia: Harry Potter (TV series)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1394414843",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "hpshow",
+   "kind": "money",
+   "topic": "screen",
+   "easy": true,
+   "name": "the cost of the first season of the new Harry Potter series",
+   "value": 170000000,
+   "fact": "The cost of the first season of the new Harry Potter series: $170 million",
+   "src": "Wikipedia: Harry Potter (TV series)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1394414843",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "hpowl",
+   "kind": "count",
+   "topic": "screen",
+   "easy": true,
+   "name": "feathers on one robot owl in the new Harry Potter series",
+   "value": 36000,
+   "fact": "Feathers on one robot owl in the new Harry Potter series: 36,000",
+   "src": "Wikipedia: Harry Potter (TV series)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1394414843",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "hpteaser",
+   "kind": "count",
+   "topic": "screen",
+   "easy": true,
+   "name": "views on the new Harry Potter series’ first trailer in two days",
+   "value": 277000000,
+   "fact": "Views on the new Harry Potter series’ first trailer in two days: 277 million",
+   "src": "Wikipedia: Harry Potter (TV series)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1394414843",
+   "modes": [
+    "show",
+    "net"
+   ],
+   "extra": true
+  },
+  {
+   "key": "hpfirst",
+   "kind": "count",
+   "topic": "screen",
+   "easy": true,
+   "name": "people who watched episode one of the new Harry Potter series in three days",
+   "value": 46800000,
+   "fact": "People who watched episode one of the new Harry Potter series in three days: 46.8 million",
+   "src": "Wikipedia: Harry Potter (TV series)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1394414843",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "hptroll",
+   "kind": "size",
+   "topic": "screen",
+   "easy": true,
+   "name": "the troll built for the new Harry Potter series",
+   "value": 3.048,
+   "fact": "The troll built for the new Harry Potter series: 10 ft",
+   "src": "Wikipedia: Harry Potter (TV series)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1394414843",
+   "modes": [
+    "show"
+   ],
+   "extra": true
+  },
+  {
+   "key": "furyaj",
+   "kind": "count",
+   "topic": "sport",
+   "easy": true,
+   "name": "people who watched Anthony Joshua beat Tyson Fury on Netflix",
+   "value": 21000000,
+   "fact": "People who watched Anthony Joshua beat Tyson Fury on Netflix: 21 million",
+   "src": "Wikipedia: Tyson Fury vs. Anthony Joshua",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392730460",
+   "modes": [],
+   "extra": true
+  },
+  {
+   "key": "furylb",
+   "kind": "weight",
+   "topic": "sport",
+   "easy": true,
+   "name": "boxer Tyson Fury when he lost to Anthony Joshua",
+   "value": 122.4699399,
+   "fact": "Boxer Tyson Fury when he lost to Anthony Joshua: 270 lb",
+   "src": "Wikipedia: Tyson Fury vs. Anthony Joshua",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392730460",
+   "modes": [],
+   "extra": true
+  },
+  {
+   "key": "paulhits",
+   "kind": "count",
+   "topic": "sport",
+   "easy": true,
+   "name": "punches Jake Paul landed on Anthony Joshua before getting knocked out",
+   "value": 16,
+   "fact": "Punches Jake Paul landed on Anthony Joshua before getting knocked out: 16",
+   "src": "Wikipedia: Anthony Joshua",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1394017730",
+   "modes": [
+    "net"
+   ],
+   "extra": true
+  },
+  {
+   "key": "buffhouse",
+   "kind": "money",
+   "topic": "wealth",
+   "easy": true,
+   "name": "the house billionaire Warren Buffett bought in 1958 and never left",
+   "value": 31500,
+   "fact": "The house billionaire Warren Buffett bought in 1958 and never left: $31,500",
+   "src": "Wikipedia: Warren Buffett",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393956641",
+   "extra": true
+  },
+  {
+   "key": "buffdead",
+   "kind": "money",
+   "topic": "wealth",
+   "easy": true,
+   "name": "what Warren Buffett was worth when he died",
+   "value": 157500000000,
+   "fact": "What Warren Buffett was worth when he died: $157.5 billion",
+   "src": "Wikipedia: Warren Buffett",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393956641",
+   "extra": true
+  },
+  {
+   "key": "bufflunch",
+   "kind": "money",
+   "topic": "wealth",
+   "easy": true,
+   "name": "a lunch with billionaire Warren Buffett, auctioned in 2012",
+   "value": 3500000,
+   "fact": "A lunch with billionaire Warren Buffett, auctioned in 2012: $3.5 million",
+   "src": "Wikipedia: Warren Buffett",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393956641",
+   "extra": true
   }
  ]
 }

@@ -2058,3 +2058,18 @@ count|futsuperbug|health|people killed by 2050 by germs no medicine works on any
 *count|futdement|health|people who will have dementia by 2050, says a forecast|153000000|Institute for Health Metrics|https://healthdata.org/news-events/newsroom/news-releases/lancet-public-health-global-dementia-cases-set-triple-2050|
 count|futtuvalu|nature|people a year Australia takes in from an island country that’s sinking|280|Smithsonian|https://www.smithsonianmag.com/smart-news/more-than-one-third-of-tuvalus-population-has-applied-for-a-climate-visa-to-relocate-to-australia-180986902/|
 *count|qatardie|death|foreign workers who died in Qatar in the 10 years after it got the World Cup|6500|UPI|https://www.upi.com/Top_News/World-News/2022/11/29/qatar-world-cup-migrant-worker-death-toll/2201669755799/|
+*time|doomrun|screen|watching the movie Avengers: Doomsday|150 min|Wikipedia: Avengers: Doomsday|https://en.wikipedia.org/w/index.php?oldid=1394417312|show
+*money|doomrdj|screen|what Robert Downey Jr. got to play the villain in Avengers: Doomsday|50000000|Wikipedia: Production of Avengers: Doomsday and Avengers: Secret Wars|https://en.wikipedia.org/w/index.php?oldid=1394216223|show
+*count|doomcrit|screen|points out of 100 that critics gave Avengers: Doomsday|38|Wikipedia: Avengers: Doomsday|https://en.wikipedia.org/w/index.php?oldid=1394417312|show
+*count|hpkids|screen|kids who tried out for Harry, Ron and Hermione in the new Harry Potter series|40000|Wikipedia: Harry Potter (TV series)|https://en.wikipedia.org/w/index.php?oldid=1394414843|show
+*money|hpshow|screen|the cost of the first season of the new Harry Potter series|170000000|Wikipedia: Harry Potter (TV series)|https://en.wikipedia.org/w/index.php?oldid=1394414843|show
+*count|hpowl|screen|feathers on one robot owl in the new Harry Potter series|36000|Wikipedia: Harry Potter (TV series)|https://en.wikipedia.org/w/index.php?oldid=1394414843|show
+*count|hpteaser|screen|views on the new Harry Potter series’ first trailer in two days|277000000|Wikipedia: Harry Potter (TV series)|https://en.wikipedia.org/w/index.php?oldid=1394414843|show,net
+*count|hpfirst|screen|people who watched episode one of the new Harry Potter series in three days|46800000|Wikipedia: Harry Potter (TV series)|https://en.wikipedia.org/w/index.php?oldid=1394414843|show
+*size|hptroll|screen|the troll built for the new Harry Potter series|10 ft|Wikipedia: Harry Potter (TV series)|https://en.wikipedia.org/w/index.php?oldid=1394414843|show
+*count|furyaj|sport|people who watched Anthony Joshua beat Tyson Fury on Netflix|21000000|Wikipedia: Tyson Fury vs. Anthony Joshua|https://en.wikipedia.org/w/index.php?oldid=1392730460|wild
+*weight|furylb|sport|boxer Tyson Fury when he lost to Anthony Joshua|270 lb|Wikipedia: Tyson Fury vs. Anthony Joshua|https://en.wikipedia.org/w/index.php?oldid=1392730460|wild
+*count|paulhits|sport|punches Jake Paul landed on Anthony Joshua before getting knocked out|16|Wikipedia: Anthony Joshua|https://en.wikipedia.org/w/index.php?oldid=1394017730|wild,net
+*money|buffhouse|wealth|the house billionaire Warren Buffett bought in 1958 and never left|31500|Wikipedia: Warren Buffett|https://en.wikipedia.org/w/index.php?oldid=1393956641|
+*money|buffdead|wealth|what Warren Buffett was worth when he died|157500000000|Wikipedia: Warren Buffett|https://en.wikipedia.org/w/index.php?oldid=1393956641|
+*money|bufflunch|wealth|a lunch with billionaire Warren Buffett, auctioned in 2012|3500000|Wikipedia: Warren Buffett|https://en.wikipedia.org/w/index.php?oldid=1393956641|
